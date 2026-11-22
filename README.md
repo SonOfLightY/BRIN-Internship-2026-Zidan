@@ -1,4 +1,7 @@
+
 <div align="center">
+
+<img src="assets/brin-logo.png" alt="Logo BRIN - Badan Riset dan Inovasi Nasional" width="380">
 
 # 🔬 BRIN Internship — 2026
 
