@@ -81,25 +81,49 @@ Ini merupakan **perhitungan nominal**, bukan hasil pengukuran. Kelayakan untuk m
 - Bus OLED bertuliskan `OLED{SDA SCL}` mengelompokkan sinyal I²C `OLED.SDA` dan `OLED.SCL`.
 - Net `BR_LEFT`, `BR_RIGHT`, `BR_TOP`, dan `BR_BOTTOM` dipakai dalam pola koneksi empat kelompok konektor load cell; **fungsi penggabungan sensor fisik dan jenis jembatan Wheatstone belum diverifikasi melalui pengujian**.
 
-## 7. Custom symbol dan footprint
 
-<details>
-<summary>ESP32-S3 DevKit — custom symbol</summary>
+## 7. Custom Symbol Development
 
-![Simbol ESP32-S3 yang dipakai](images/symbol-esp32.png)
+Pada tahap Advanced, digunakan dua simbol kustom dalam library `BRIN_Custom`, yaitu ESP32-S3 DevKit dan HX711 breakout. Kedua gambar ditampilkan langsung agar bentuk, label, dan penomoran pin dapat ditinjau.
 
-*Gambar 2. Custom symbol ESP32-S3 dengan penamaan GPIO dan pin dua sisi. Saat memasangkan ke footprint, setiap pin simbol harus cocok dengan nomor dan posisi pad carrier fisik.*
+### 7.1 ESP32-S3 DevKit — Custom Symbol
 
-</details>
+<p align="center">
+  <img src="images/symbol-esp32.png"
+       alt="Custom symbol ESP32-S3 DevKit pada KiCad Symbol Editor"
+       width="700">
+</p>
 
-<details>
-<summary>HX711 breakout — custom symbol</summary>
+*Gambar 2. Custom symbol ESP32-S3 dengan penamaan GPIO dan pin pada dua sisi. Nomor pin dan jenis electrical pin pada simbol perlu disesuaikan dengan pin fisik serta footprint board yang benar.*
 
-![Simbol HX711 yang dipakai](images/symbol-hx711.png)
+**Hal yang didokumentasikan:**
 
-*Gambar 3. Custom symbol HX711 termasuk E±, A±, B±, VCC, GND, DOUT dan SCK.*
+- Susunan pin GPIO, 3V3, 5V, GND, EN/RST, TX, dan RX.
+- Penamaan serta penomoran pin untuk memudahkan koneksi schematic.
+- Pengaturan tipe electrical pin sesuai peran masing-masing pin.
+- Pemeriksaan kesesuaian antara pin simbol dan pad footprint.
 
-</details>
+### 7.2 HX711 Breakout — Custom Symbol
+
+<p align="center">
+  <img src="images/symbol-hx711.png"
+       alt="Custom symbol HX711 Breakout pada KiCad Symbol Editor"
+       width="600">
+</p>
+
+*Gambar 3. Custom symbol HX711 dengan terminal E+, E−, A+, A−, B+, B−, VCC, GND, DT/DOUT, dan SCK.*
+
+**Hal yang didokumentasikan:**
+
+- Terminal eksitasi dan masukan diferensial load cell.
+- Antarmuka digital `DT/DOUT` dan `SCK` ke ESP32-S3.
+- Pin daya `VCC` dan `GND`.
+- Kecocokan nomor pin simbol dengan konektor/pad footprint HX711.
+
+> **Catatan pembuktian:** gambar menunjukkan desain simbol kustom yang digunakan di KiCad. Untuk mendokumentasikan proses pembuatannya secara lebih lengkap, sertakan file library asli `.kicad_sym`, riwayat revisi, atau tahapan pembuatan jika tersedia dan diizinkan untuk dipublikasikan.
+
+**Lihat juga:** [Advanced 02 — PCB Design & Routing](../02-PCB-Design/README.md) untuk pembahasan footprint dan tata letak PCB.
+
 
 ## 8. Electrical Rules Checker (ERC)
 
