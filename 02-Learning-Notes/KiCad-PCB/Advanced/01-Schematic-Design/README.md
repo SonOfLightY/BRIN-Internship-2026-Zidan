@@ -81,49 +81,72 @@ Ini merupakan **perhitungan nominal**, bukan hasil pengukuran. Kelayakan untuk m
 - Bus OLED bertuliskan `OLED{SDA SCL}` mengelompokkan sinyal I²C `OLED.SDA` dan `OLED.SCL`.
 - Net `BR_LEFT`, `BR_RIGHT`, `BR_TOP`, dan `BR_BOTTOM` dipakai dalam pola koneksi empat kelompok konektor load cell; **fungsi penggabungan sensor fisik dan jenis jembatan Wheatstone belum diverifikasi melalui pengujian**.
 
+## 7. Custom Symbol & Footprint Development
 
-## 7. Custom Symbol Development
-
-Pada tahap Advanced, digunakan dua simbol kustom dalam library `BRIN_Custom`, yaitu ESP32-S3 DevKit dan HX711 breakout. Kedua gambar ditampilkan langsung agar bentuk, label, dan penomoran pin dapat ditinjau.
+Pada tahap Advanced, rancangan menggunakan **custom symbol** dan **custom footprint** untuk ESP32-S3 DevKit dan HX711 breakout. Bagian ini menampilkan **keempat gambar secara langsung**, tanpa menu yang perlu diklik. Simbol menggambarkan hubungan logis antar-pin pada schematic, sedangkan footprint menunjukkan bentuk, posisi, dan nomor pad pada PCB.
 
 ### 7.1 ESP32-S3 DevKit — Custom Symbol
 
 <p align="center">
-  <img src="images/symbol-esp32.png"
-       alt="Custom symbol ESP32-S3 DevKit pada KiCad Symbol Editor"
-       width="700">
+  <img src="images/symbol-esp32.png" alt="Custom symbol ESP32-S3 DevKit di KiCad Symbol Editor" width="560">
 </p>
 
-*Gambar 2. Custom symbol ESP32-S3 dengan penamaan GPIO dan pin pada dua sisi. Nomor pin dan jenis electrical pin pada simbol perlu disesuaikan dengan pin fisik serta footprint board yang benar.*
+*Gambar 2. Custom symbol ESP32-S3 dengan label GPIO, catu daya, dan nomor pin pada dua sisi simbol.*
 
-**Hal yang didokumentasikan:**
+**Poin desain simbol:**
+- Memuat penamaan GPIO, `3V3`, `5V`, `GND`, `EN/RST`, `TX`, dan `RX`.
+- Mengatur nomor pin dan jenis electrical pin sesuai fungsi yang dimodelkan.
+- Menyediakan pemetaan logis untuk koneksi sensor, HX711, serta OLED pada schematic.
 
-- Susunan pin GPIO, 3V3, 5V, GND, EN/RST, TX, dan RX.
-- Penamaan serta penomoran pin untuk memudahkan koneksi schematic.
-- Pengaturan tipe electrical pin sesuai peran masing-masing pin.
-- Pemeriksaan kesesuaian antara pin simbol dan pad footprint.
-
-### 7.2 HX711 Breakout — Custom Symbol
+### 7.2 ESP32-S3 DevKit — Custom Footprint
 
 <p align="center">
-  <img src="images/symbol-hx711.png"
-       alt="Custom symbol HX711 Breakout pada KiCad Symbol Editor"
-       width="600">
+  <img src="../02-PCB-Design/images/footprint-esp32.png" alt="Custom footprint ESP32-S3 DevKit carrier di KiCad Footprint Editor" width="390">
 </p>
 
-*Gambar 3. Custom symbol HX711 dengan terminal E+, E−, A+, A−, B+, B−, VCC, GND, DT/DOUT, dan SCK.*
+*Gambar 3. Custom footprint carrier ESP32-S3 dengan dua deret pad through-hole serta penanda orientasi `PIN 1` dan `USB SIDE`.*
 
-**Hal yang didokumentasikan:**
+**Poin desain footprint:**
+- Dua baris pad through-hole mengikuti tata letak pin carrier dev board.
+- Penanda `PIN 1` dan `USB SIDE` membantu menentukan orientasi pemasangan.
+- Nomor pad dan posisi fisik harus diverifikasi terhadap model ESP32-S3 DevKit yang benar sebelum fabrikasi.
 
-- Terminal eksitasi dan masukan diferensial load cell.
-- Antarmuka digital `DT/DOUT` dan `SCK` ke ESP32-S3.
-- Pin daya `VCC` dan `GND`.
-- Kecocokan nomor pin simbol dengan konektor/pad footprint HX711.
+### 7.3 HX711 Breakout — Custom Symbol
 
-> **Catatan pembuktian:** gambar menunjukkan desain simbol kustom yang digunakan di KiCad. Untuk mendokumentasikan proses pembuatannya secara lebih lengkap, sertakan file library asli `.kicad_sym`, riwayat revisi, atau tahapan pembuatan jika tersedia dan diizinkan untuk dipublikasikan.
+<p align="center">
+  <img src="images/symbol-hx711.png" alt="Custom symbol HX711 Breakout di KiCad Symbol Editor" width="560">
+</p>
 
-**Lihat juga:** [Advanced 02 — PCB Design & Routing](../02-PCB-Design/README.md) untuk pembahasan footprint dan tata letak PCB.
+*Gambar 4. Custom symbol HX711 dengan `E+`, `E−`, `A+`, `A−`, `B+`, `B−`, `VCC`, `GND`, `DT/DOUT`, dan `SCK`.*
 
+**Poin desain simbol:**
+- Memisahkan jalur load cell, daya, dan komunikasi digital.
+- Memodelkan `DT/DOUT` sebagai sinyal data dan `SCK` sebagai sinyal clock.
+- Membantu pemeriksaan kesesuaian koneksi ke ESP32-S3 pada schematic.
+
+### 7.4 HX711 Breakout — Custom Footprint
+
+<p align="center">
+  <img src="../02-PCB-Design/images/footprint-hx711.png" alt="Custom footprint HX711 Breakout carrier di KiCad Footprint Editor" width="420">
+</p>
+
+*Gambar 5. Custom footprint carrier HX711 dengan sepuluh pad through-hole dan penanda terminal modul.*
+
+**Poin desain footprint:**
+- Penempatan pad disesuaikan dengan terminal breakout HX711 yang digunakan pada desain.
+- Nomor dan nama terminal harus cocok dengan pin custom symbol.
+- Ukuran, pitch, dan orientasi modul fisik tetap perlu dicocokkan sebelum perakitan.
+
+### 7.5 Hubungan Symbol dan Footprint
+
+| Modul | Custom symbol | Custom footprint |
+|:--|:--|:--|
+| **ESP32-S3 DevKit** | Representasi fungsi, GPIO, tipe pin, dan nomor pin | Representasi dua baris pad, jarak, dan orientasi pemasangan |
+| **HX711 breakout** | Representasi terminal load cell, daya, dan sinyal digital | Representasi posisi serta nomor pad pada carrier PCB |
+
+**Penting:** screenshot memperlihatkan desain simbol dan footprint kustom yang digunakan dalam proyek. Bukti proses pembuatan akan lebih kuat jika dilengkapi file library sumber `.kicad_sym` dan `.pretty/*.kicad_mod` (apabila hak publikasinya mengizinkan). Kesesuaian ukuran dengan modul fisik belum dibuktikan melalui pengujian perakitan.
+
+**Lihat juga:** [Advanced 02 — PCB Design & Routing](../02-PCB-Design/README.md) untuk analisis penempatan, routing, dan DRC.
 
 ## 8. Electrical Rules Checker (ERC)
 
