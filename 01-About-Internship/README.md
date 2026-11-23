@@ -1,3 +1,25 @@
+
+<div align="center">
+
+  <img src="../assets/profile-zidan.jpg"
+       alt="Zidan Fadil Yahya"
+       width="160">
+
+  <h1>Zidan Fadil Yahya</h1>
+
+  <p><strong>Computer Engineering Graduate</strong></p>
+
+  <p>Universitas Brawijaya</p>
+
+  <p>
+    Research Intern at BRIN<br>
+    Pusat Riset Elektronika (PRE)<br>
+    KST Serpong, Indonesia
+  </p>
+
+</div>
+
+
 # About Internship
 
 **Nama:** Zidan Fadil Yahya  
