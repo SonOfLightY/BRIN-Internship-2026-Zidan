@@ -21,8 +21,21 @@
 | Gerber | Set F/B Cu, mask, paste, silkscreen, outline dan PTH/NPTH | Keberadaan output tidak berarti papan telah dipesan atau diuji |
 | 3D | Pratinjau PCB KiCad tersedia | Model 3D komponen/modul tidak semuanya tersedia pada tampilan |
 
-## Status publikasi
 
-Sebelum mengunggah file desain native dan file manufaktur, pastikan hak distribusi dan izin penempatan di GitHub, khususnya elemen bernama `BRIN_Custom`. Dokumen dalam paket ini **tidak menyertakan** source `.kicad_*` maupun file Gerber asli; semuanya tetap berada di berkas yang sudah kamu kirim.
+## Project Source Files
+
+File asli proyek Advanced KiCad tersedia untuk mempelajari
+dan meninjau desain schematic serta PCB.
+
+- [Advanced KiCad Project Files](project-files/README.md)
+- [KiCad Source Files](project-files/source/)
+- [Gerber Manufacturing Files](project-files/manufacturing/gerber/)
+- [PCB Drill Files](project-files/manufacturing/drill/)
+
+**Software:** KiCad 10.0
+
+**Note:** The project files are provided for technical
+documentation and learning purposes. Physical hardware
+functionality and fabrication results have not been verified.
 
 [← Kembali ke KiCad Learning Hub](../README.md)
