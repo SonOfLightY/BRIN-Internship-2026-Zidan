@@ -1,9 +1,12 @@
 # Advanced 02 — PCB Design & Routing
 
+**🌐 Pilih Bahasa / Choose Language**  
+[🇮🇩 Bahasa Indonesia](README.md) · [🇬🇧 English](README.en.md)
+
 **Studi kasus:** ESP32-S3 carrier dengan HX711, dua HC-SR04, OLED SSD1306 I²C dan konektor load cell  
 **Penulis:** Zidan Fadil Yahya  
 **Aplikasi sumber:** KiCad 10.0 (`pcbnew`), output Gerber dihasilkan KiCad `10.0.8`  
-**Status:** desain dan berkas fabrikasi tersedia; foto PCB nyata serta uji elektronik belum tersedia.
+**Status:** Desain dan berkas fabrikasi tersedia; foto PCB nyata serta uji elektronik belum tersedia.
 
 [← Kembali ke Advanced](../README.md) · [Lihat Advanced Schematic](../01-Schematic-Design/README.md)
 
@@ -53,7 +56,7 @@ Dua baris pad through-hole memanjang untuk dev board. Di screenshot custom footp
 
 Footprint memuat 10 pad through-hole (E+, E−, A+, A−, B+, B−, VCC, GND, DOUT, SCK). Saluran B tidak digunakan pada schematic saat ini.
 
-**Poin audit:** di screenshot editor footprint terlihat placeholder `REF**` / `${REFERENCE}` yang merupakan tampilan pengeditan footprint. Pastikan penanda referensi dan silkscreen yang diekspor sesuai keinginan. Simpan library custom asli jika ingin mengeditnya kembali secara konsisten di komputer berbeda; geometri footprint sudah tertanam pada PCB yang ada.
+**Poin audit:** Di screenshot editor footprint terlihat placeholder `REF**` / `${REFERENCE}` yang merupakan tampilan pengeditan footprint. Pastikan penanda referensi dan silkscreen yang diekspor sesuai keinginan. Simpan library custom asli jika ingin mengeditnya kembali secara konsisten di komputer berbeda; geometri footprint sudah tertanam pada PCB yang ada.
 
 ## 5. Strategi penempatan dan routing
 
@@ -96,7 +99,7 @@ Berkas sumber yang dikirim mencakup:
 - **Drill:** `PTH.drl`, `NPTH.drl`.
 - **Gerber job metadata:** `job.gbrjob` (KiCad 10.0.8, dibuat 21 Nov 2026 pada data metadata).
 
-File tersebut **tidak disertakan dalam paket dokumentasi publik ini**. Jika telah dipastikan aman untuk dibagikan, letakkan file produksi secara terpisah pada folder `project-files/manufacturing/`. Selalu lakukan pengecekan Gerber Viewer sebelum mengirimkan ke fabrikator.
+Dalam dokumentasi sumber, file manufaktur tersebut dinyatakan **tidak disertakan dalam paket dokumentasi publik**. Jika telah dipastikan sesuai untuk dibagikan, file produksi dapat ditempatkan secara terpisah pada folder `project-files/manufacturing/`. Selalu lakukan pengecekan Gerber Viewer sebelum mengirimkannya ke fabrikator.
 
 ## 9. Checklist sebelum fabrikasi/pengujian
 
@@ -104,7 +107,13 @@ File tersebut **tidak disertakan dalam paket dokumentasi publik ini**. Jika tela
 - [x] File Gerber dan drill tersedia dari sumber pengguna.
 - [ ] Konfirmasi spesifikasi PCB dengan pabrik (ketebalan, solder mask, finishing, drill).
 - [ ] Konfirmasi *mechanical fit*, posisi USB, *keepout*, tinggi komponen dan toleransi custom footprint.
-- [ ] Konfirmasi sumber catu +5V_MAIN, jalur GND, perlindungan arus balik dan kesesuaian level sinyal.
+- [ ] Konfirmasi sumber catu `+5V_MAIN`, jalur GND, perlindungan arus balik dan kesesuaian level sinyal.
 - [ ] Konfirmasi hasil fabrikasi / solder / tes kontinuitas / tes fungsi ketika board nyata tersedia.
 
-> Rangkaian native dan Gerber dapat memiliki hak publikasi yang berbeda dari screenshot dan laporan pembelajaran. Periksa izin sebelum mengunggah sumber atau berkas manufaktur ke GitHub.
+## Catatan Kepemilikan dan Publikasi
+
+Repository ini merupakan portofolio pembelajaran dan pengembangan pribadi selama menjalani program magang di BRIN, bukan repository resmi lembaga. Dokumentasi yang dipublikasikan dibatasi pada materi pribadi.
+
+---
+
+[← Kembali ke Advanced](../README.md) · [Lihat Advanced Schematic](../01-Schematic-Design/README.md) · [Kembali ke KiCad Learning Hub](../../README.md)
