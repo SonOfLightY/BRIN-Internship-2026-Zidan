@@ -1,16 +1,19 @@
 # Fixed Station Gateway Backend
 
-**Local IoT telemetry ingestion and monitoring prototype**  
-**Development checkpoint:** 26 November 2026  
-**Context:** BRIN internship engineering work; personal documentation, not an official BRIN repository.
+**🌐 Pilih Bahasa / Select Language**  
+[🇮🇩 Bahasa Indonesia](README.md) · [🇬🇧 English](README.en.md)
 
-## Overview
+**Prototipe lokal untuk penerimaan, penyimpanan, dan pemantauan data telemetri IoT**  
+**Checkpoint pengembangan:** 26 November 2026  
+**Konteks:** Dokumentasi pengembangan pribadi selama magang di BRIN; bukan repository resmi BRIN.
 
-This project develops a local backend for simulated Fixed Station telemetry. A Python publisher sends dummy sensor readings over MQTT to Eclipse Mosquitto. A Python subscriber validates messages, writes them to PostgreSQL, and acknowledges MQTT messages after the storage operation succeeds or the message is intentionally rejected. Grafana reads the stored telemetry through a separate read-only database account.
+## Gambaran Umum
 
-The current integration is **software-based and local**. Physical sensors, ESP32, SIM800L, cellular connectivity, and production deployment have **not** been demonstrated by the source files in this repository.
+Proyek ini mengembangkan backend lokal untuk telemetri Fixed Station yang disimulasikan. Sebuah *publisher* Python mengirimkan data sensor dummy melalui MQTT ke Eclipse Mosquitto. *Subscriber* Python memvalidasi pesan, menyimpannya ke PostgreSQL, lalu melakukan *acknowledgement* MQTT setelah operasi penyimpanan berhasil atau pesan memang sengaja ditolak. Grafana membaca data telemetri tersimpan melalui akun database terpisah dengan hak akses hanya-baca (*read-only*).
 
-## Current architecture
+Integrasi saat ini **masih berbasis perangkat lunak dan berjalan secara lokal**. Penggunaan sensor fisik, ESP32, SIM800L, koneksi seluler, dan deployment produksi **belum dibuktikan** oleh source code dalam repository ini.
+
+## Arsitektur Saat Ini
 
 ```mermaid
 flowchart LR
@@ -20,33 +23,33 @@ flowchart LR
     D -->|Read-only queries| E[Grafana Dashboard]
 ```
 
-The planned future path replaces the dummy publisher with physical sensors, an ESP controller, and SIM800L cellular connectivity. That path is not a tested feature of this release.
+Pada pengembangan berikutnya, dummy publisher direncanakan diganti dengan sensor fisik, pengendali ESP, serta konektivitas seluler melalui SIM800L. Jalur tersebut **belum menjadi fitur yang teruji** pada versi ini.
 
-## Development status
+## Status Pengembangan
 
-| Area | Status | Evidence / limitation |
+| Area | Status | Bukti / batasan |
 |:--|:--|:--|
-| Local MQTT publisher and subscriber | Implemented | Code reviewed; previous local test reported |
-| JSON validation and MQTT topic checks | Implemented | `subscriber/telemetry_validator.py` |
-| PostgreSQL ingestion with duplicate/conflict handling | Implemented | `subscriber/database.py` |
-| Retry and manual QoS 1 acknowledgement | Implemented | `database_retry.py`, `mqtt_ingestion.py` |
-| Grafana monitoring dashboard | Implemented | 12-panel versioned JSON; checksum verified |
-| Database and MQTT failure-recovery testing | Previously reported | See `docs/testing.md`; not rerun during documentation review |
-| Physical gateway / SIM800L / production deployment | Planned | Not included in current code |
+| MQTT publisher dan subscriber lokal | Diimplementasikan | Kode telah ditinjau; pengujian lokal sebelumnya telah dilaporkan |
+| Validasi JSON dan pemeriksaan topik MQTT | Diimplementasikan | `subscriber/telemetry_validator.py` |
+| Penyimpanan PostgreSQL dengan penanganan duplikasi/konflik | Diimplementasikan | `subscriber/database.py` |
+| Retry dan manual acknowledgement MQTT QoS 1 | Diimplementasikan | `database_retry.py`, `mqtt_ingestion.py` |
+| Dashboard pemantauan Grafana | Diimplementasikan | JSON berisi 12 panel; checksum telah diverifikasi |
+| Pengujian pemulihan kegagalan database dan MQTT | Pernah dilaporkan | Lihat `docs/testing.md`; tidak dijalankan ulang saat peninjauan dokumentasi |
+| Gateway fisik / SIM800L / deployment produksi | Direncanakan | Belum termasuk dalam implementasi saat ini |
 
-**Important:** an MQTT publisher acknowledgement confirms broker acceptance at the MQTT protocol level; it does not confirm successful PostgreSQL storage. Subscriber logs and database checks are needed for end-to-end confirmation. A publisher sequence number can advance before a publish succeeds.
+**Penting:** *acknowledgement* yang diterima MQTT publisher menandakan penerimaan pesan oleh broker pada tingkat protokol MQTT, **bukan** keberhasilan penyimpanan di PostgreSQL. Keberhasilan alur menyeluruh perlu dikonfirmasi melalui log subscriber dan pemeriksaan database. Nomor urut pesan pada publisher juga dapat bertambah sebelum proses publikasi pesan berhasil.
 
-## Technology stack
+## Teknologi yang Digunakan
 
-- Windows, PowerShell, VS Code; Python 3.13.6 used in the previous development checkpoint.
-- Eclipse Mosquitto, MQTT 3.1.1, QoS 1 on `127.0.0.1:1883`.
-- PostgreSQL 18 and `psycopg` 3.x, local `fixed_station` database.
-- Grafana OSS 13.3.2, bound to `127.0.0.1:3000` in the included `custom.ini`.
-- `paho-mqtt`, `python-dotenv`, and Python standard-library modules.
+- Windows, PowerShell, VS Code; Python 3.13.6 digunakan pada checkpoint pengembangan sebelumnya.
+- Eclipse Mosquitto, MQTT 3.1.1, QoS 1 pada `127.0.0.1:1883`.
+- PostgreSQL 18 dan `psycopg` 3.x, dengan database lokal `fixed_station`.
+- Grafana OSS 13.3.2, menggunakan alamat `127.0.0.1:3000` berdasarkan `custom.ini` yang disertakan.
+- `paho-mqtt`, `python-dotenv`, dan modul standar Python.
 
-Dependency versions in `requirements.txt` are based on the previously reported local environment and require re-verification on the source laptop.
+Versi dependensi dalam `requirements.txt` berasal dari informasi lingkungan lokal yang dilaporkan sebelumnya dan masih perlu diverifikasi ulang pada laptop sumber.
 
-## Files
+## Struktur File
 
 ```text
 Fixed-Station-Gateway-Backend/
@@ -73,22 +76,22 @@ Fixed-Station-Gateway-Backend/
 └── CHANGELOG.md
 ```
 
-The runtime files `.env`, `.venv/`, publisher sequence state, logs, and caches are intentionally excluded.
+File runtime seperti `.env`, `.venv/`, status nomor urut publisher, log, dan cache sengaja tidak disertakan.
 
-## Run locally (Windows)
+## Menjalankan Secara Lokal (Windows)
 
-### Prerequisites
+### Prasyarat
 
-1. Python 3.13 (previously reported version: 3.13.6).
-2. Eclipse Mosquitto accessible on local TCP port 1883.
-3. PostgreSQL 18 with the **existing schema** `public.telemetry_messages` and `public.sensor_readings` and account `fixed_station_ingest`.
-4. Grafana 13 if dashboard visualization is needed.
+1. Python 3.13 (versi yang dilaporkan sebelumnya: 3.13.6).
+2. Eclipse Mosquitto dapat diakses melalui port TCP lokal 1883.
+3. PostgreSQL 18 dengan **skema yang sudah tersedia**, yaitu `public.telemetry_messages` dan `public.sensor_readings`, serta akun `fixed_station_ingest`.
+4. Grafana 13 jika ingin menggunakan visualisasi dashboard.
 
-**Database bootstrap is not fully reproducible from this archive:** no reviewed SQL schema/migration file was provided. Do not run the ingestion program against an empty database and expect it to create the tables.
+**Penyiapan database belum dapat direproduksi sepenuhnya hanya dari arsip ini:** file SQL schema/migration yang telah ditinjau belum disediakan. Program ingestion **tidak membuat tabel secara otomatis** ketika dijalankan pada database kosong.
 
-### Prepare Python environment
+### Menyiapkan lingkungan Python
 
-In VS Code PowerShell, with the current directory set to this project:
+Jalankan di PowerShell VS Code dengan direktori aktif berada pada folder proyek:
 
 ```powershell
 py -3.13 -m venv .venv
@@ -96,65 +99,73 @@ py -3.13 -m venv .venv
 python -m pip install -r requirements.txt
 ```
 
-### Configure private database credentials
+### Mengatur kredensial database secara privat
 
-`subscriber/database.py` reads credentials from:
+`subscriber/database.py` membaca kredensial dari lokasi:
 
 ```text
 %LOCALAPPDATA%\Fixed-Station-Gateway-Backend\.env
 ```
 
-It does **not** read `.env` in the project root. Create the private directory if necessary and copy `.env.example` there only if the target file does not already exist. Fill in the local credentials privately. Never commit or share this file.
+File tersebut **tidak** dibaca dari `.env` pada root proyek. Jika diperlukan, buat direktori privat tersebut dan salin `.env.example` ke sana **hanya jika file tujuan belum ada**. Isi kredensial lokal secara privat. Jangan melakukan commit atau membagikan file kredensial tersebut.
 
-### Start and test
+### Menjalankan dan menguji sistem
 
-Start the existing local Mosquitto and PostgreSQL services first. In separate PowerShell terminals, with the virtual environment active:
+Jalankan layanan Mosquitto dan PostgreSQL lokal terlebih dahulu. Gunakan terminal PowerShell terpisah dengan virtual environment aktif:
 
 ```powershell
-# Terminal 1: verify DB connectivity and permissions
+# Terminal 1: periksa konektivitas dan izin database
 python .\tests\test_db_connection.py
 
-# Terminal 1 or another terminal: start backend ingestion
+# Terminal 1 atau terminal lain: jalankan backend ingestion
 python .\subscriber\mqtt_ingestion.py
 
-# Terminal 2: select publisher mode interactively
+# Terminal 2: pilih mode publisher secara interaktif
 python .\publisher\dummy_publisher.py
 ```
 
-Publisher modes: manual, 10-second Fast Test, and 3,600-second Hourly. The publisher creates **simulated random values**, labels each message with a 30-second measurement window, and does not sample or average physical sensors over that window.
+Mode publisher yang tersedia: **Manual**, **Fast Test** setiap 10 detik, dan **Hourly** setiap 3.600 detik. Publisher menghasilkan **nilai acak hasil simulasi**, memberi label jendela pengukuran selama 30 detik pada setiap pesan, dan **tidak** melakukan pembacaan atau perataan nilai sensor fisik selama jendela tersebut.
 
-For isolated unit tests of retry behavior (database operations are mocked):
+Untuk menjalankan unit test khusus mekanisme retry (operasi database menggunakan *mock*):
 
 ```powershell
 python .\tests\test_database_retry.py
 ```
 
-Full setup, safety conditions, and troubleshooting are in [Local setup](docs/setup.md) and [Testing](docs/testing.md).
+Panduan penyiapan lengkap, kondisi keamanan, dan pemecahan masalah tersedia pada [Local setup](docs/setup.md) dan [Testing](docs/testing.md).
 
-## Grafana monitoring
+## Pemantauan Grafana
 
-The [Grafana dashboard export](grafana/dashboards/fixed_station_monitoring.json) defines **12 panels** and a dynamic `station_id` filter. Dashboard queries in this checkpoint select `data_type = 'dummy'`. The export uses `dashboard.grafana.app/v2` and is accompanied by a matching SHA256 file.
+File [ekspor dashboard Grafana](grafana/dashboards/fixed_station_monitoring.json) mendefinisikan **12 panel** dan filter `station_id` yang dinamis. Query dashboard pada checkpoint ini memilih data dengan kondisi `data_type = 'dummy'`. Ekspor menggunakan format `dashboard.grafana.app/v2` dan disertai file SHA256 dengan nilai yang telah dicocokkan.
 
-See [Grafana dashboard and recovery](docs/grafana.md). A sample data-source provisioning template is included but its automated provisioning has **not** been independently validated in this archive.
+Lihat [Grafana dashboard and recovery](docs/grafana.md). Tersedia pula contoh konfigurasi *provisioning* data source, tetapi proses provisioning otomatis **belum divalidasi secara independen** dalam arsip ini.
 
-## Further documentation
+## Dokumentasi Teknis Lanjutan
 
-- [Architecture and message lifecycle](docs/architecture.md)
-- [Telemetry payload and validation](docs/telemetry.md)
-- [Local setup and configuration](docs/setup.md)
-- [Grafana dashboard and recovery](docs/grafana.md)
-- [Testing, evidence, and limitations](docs/testing.md)
-- [Security and publication checklist](docs/security.md)
-- [Development checkpoint / changelog](CHANGELOG.md)
+- [Arsitektur dan siklus hidup pesan](docs/architecture.md)
+- [Format payload telemetri dan validasi](docs/telemetry.md)
+- [Penyiapan dan konfigurasi lokal](docs/setup.md)
+- [Dashboard Grafana dan pemulihan](docs/grafana.md)
+- [Pengujian, bukti, dan batasan](docs/testing.md)
+- [Keamanan dan daftar periksa publikasi](docs/security.md)
+- [Checkpoint pengembangan / changelog](CHANGELOG.md)
 
-## Known limitations
+*Catatan: file dokumentasi pada folder `docs/` masih menggunakan bahasa Inggris. Tautan di atas mengarah ke file yang saat ini tersedia; terjemahan dapat dibuat secara bertahap.*
 
-- Local-only MQTT and database connections; no MQTT authentication or TLS in the supplied source.
-- Database schema and provisioning scripts are not supplied.
-- `fixed_station` and `fixed_station_ingest` are currently required by subscriber startup checks.
-- The persistent MQTT session and DB recovery design were exercised in a previous local test, but broad failure coverage, broker restart behavior, and production durability are not established.
-- Hardware connectivity, cellular networking, physical sensor reading, and deployment are planned.
+## Batasan yang Diketahui
 
-## Author and scope
+- Koneksi MQTT dan database masih bersifat lokal; source code yang disertakan belum menggunakan autentikasi MQTT atau TLS.
+- SQL schema database dan skrip provisioning belum disediakan.
+- Nama `fixed_station` dan `fixed_station_ingest` saat ini diwajibkan oleh pemeriksaan awal pada subscriber.
+- Desain sesi MQTT persisten dan pemulihan database pernah diuji secara lokal, tetapi cakupan pengujian kegagalan yang lebih luas, perilaku saat broker restart, dan ketahanan untuk produksi belum dibuktikan.
+- Konektivitas hardware, jaringan seluler, pembacaan sensor fisik, dan deployment masih direncanakan.
 
-**Zidan Fadil Yahya** — Computer Engineering graduate, Universitas Brawijaya; PRE / OREI, BRIN internship 2026. This is a personal engineering development record. Publish only content that has been cleared for public release.
+## Penulis dan Ruang Lingkup
+
+**Zidan Fadil Yahya** — Lulusan Teknik Komputer, Universitas Brawijaya; peserta magang PRE / OREI, BRIN 2026. Dokumen ini merupakan catatan pengembangan engineering pribadi.
+
+### Catatan Kepemilikan dan Publikasi
+
+Repository ini merupakan portofolio pembelajaran dan pengembangan pribadi selama menjalani program magang di BRIN, bukan repository resmi lembaga. Dokumentasi yang dipublikasikan dibatasi pada materi pribadi.
+
+[← Kembali ke Engineering Projects](../README.md) · [Repository Utama](../../README.md)
