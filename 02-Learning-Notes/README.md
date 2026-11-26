@@ -1,14 +1,9 @@
-<div align="center">
-
-**🌐 Pilih Bahasa / Choose Language**
-
-**🇮🇩 [Bahasa Indonesia](README.md)** · 🇬🇧 [English](README.en.md)
-
-</div>
-
 # KiCad — Schematic & PCB Learning Hub
 
-Dokumentasi pembelajaran KiCad oleh **Zidan Fadil Yahya**. Berisi latihan pribadi selama periode pemagangan di lingkungan BRIN, KST Serpong, OREI; **bukan** repositori/dokumentasi resmi BRIN. Studi kasus Advanced berasal dari proyek skripsi pribadi sebagaimana nama berkas sumber.
+**🌐 Pilih Bahasa / Choose Language**  
+[🇮🇩 Bahasa Indonesia](README.md) · [🇬🇧 English](README.en.md)
+
+Dokumentasi pembelajaran KiCad oleh **Zidan Fadil Yahya**. Berisi latihan pribadi selama periode pemagangan di lingkungan BRIN, KST Serpong, OREI; **bukan** repositori atau dokumentasi resmi BRIN. Studi kasus Advanced berasal dari proyek skripsi pribadi sebagaimana nama berkas sumber.
 
 ## Learning Path
 
@@ -24,14 +19,20 @@ Dokumentasi pembelajaran KiCad oleh **Zidan Fadil Yahya**. Berisi latihan pribad
 - [KiCad-PCB — ringkasan jalur belajar](KiCad-PCB/README.md)
 - [Beginner — halaman indeks](KiCad-PCB/Beginner/README.md)
 - [Advanced — halaman indeks](KiCad-PCB/Advanced/README.md)
+- [Kembali ke repository utama](../README.md)
 
-## Status pengujian
+## Status Pengujian
 
-- **Beginner:** hasil ERC/DRC dan uji hardware belum diverifikasi di paket sebelumnya.
-- **Advanced:** screenshot ERC memperlihatkan **0 violations** dan **4 ignored tests**; screenshot DRC memperlihatkan **0 violations, 0 unconnected items, 0 schematic parity issues, 0 ignored tests**. Keduanya merupakan hasil pemeriksaan pada kondisi desain ketika screenshot diambil; belum membuktikan kinerja pada hardware fisik.
+| Proyek | ERC | DRC | Pengujian hardware fisik |
+|:--|:--|:--|:--|
+| **Beginner — LM393 Automatic Light Detector** | **Lulus** | **Lulus** | Belum dinyatakan terverifikasi |
+| **Advanced — ESP32-S3 Multi-Sensor Interface Board** | **Lulus** | **Lulus** | Belum dinyatakan terverifikasi |
 
-> **Kepemilikan dan publikasi:** pastikan izin atas sumber proyek, nama/library `BRIN_Custom`, hasil skripsi, serta penggunaan logo atau identitas lembaga sebelum menjadikan repositori publik. Repositori private juga merupakan penyimpanan pada pihak ketiga.
+- **Beginner:** pemeriksaan **ERC dan DRC telah lulus** sesuai konfirmasi pemilik proyek. Rincian angka hasil pemeriksaan tidak dicantumkan di halaman indeks ini.
+- **Advanced:** screenshot ERC memperlihatkan **0 violations** dan **4 ignored tests**; screenshot DRC memperlihatkan **0 violations, 0 unconnected items, 0 schematic parity issues, dan 0 ignored tests**. Hasil tersebut berlaku untuk kondisi desain ketika screenshot diambil.
 
----
+> **Catatan verifikasi:** Kelulusan ERC dan DRC menunjukkan bahwa desain telah melewati pemeriksaan aturan elektrik dan PCB pada kondisi yang diperiksa. Hal tersebut tidak dengan sendirinya membuktikan kinerja perangkat keras setelah fabrikasi dan perakitan.
 
-[← Kembali ke Repository Utama](../README.md)
+## Catatan Kepemilikan dan Publikasi
+
+Repository ini merupakan portofolio pembelajaran dan pengembangan pribadi selama menjalani program magang di BRIN, bukan repository resmi lembaga. Dokumentasi yang dipublikasikan dibatasi pada materi pribadi.
