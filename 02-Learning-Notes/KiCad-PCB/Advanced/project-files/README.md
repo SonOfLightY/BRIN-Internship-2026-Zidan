@@ -1,36 +1,52 @@
-# Advanced KiCad — Original Project Files
+# Advanced KiCad — Berkas Proyek Asli
 
-**Project:** ESP32-S3 multisensor carrier board (studi kasus dari skripsi pribadi)  
-**EDA:** KiCad 10.0  
-**Maintainer:** Zidan Fadil Yahya
+**🌐 Pilih Bahasa / Choose Language**  
+[🇮🇩 Bahasa Indonesia](README.md) · [🇬🇧 English](README.en.md)
 
-[← Advanced Overview](../README.md) · [Advanced Schematic](../01-Schematic-Design/README.md) · [Advanced PCB](../02-PCB-Design/README.md)
+**Proyek:** ESP32-S3 multisensor carrier board (studi kasus dari skripsi pribadi)  
+**Perangkat lunak EDA:** KiCad 10.0  
+**Pengelola:** Zidan Fadil Yahya
 
-## Source files
+[← Ringkasan Advanced](../README.md) · [Advanced Schematic](../01-Schematic-Design/README.md) · [Advanced PCB](../02-PCB-Design/README.md)
 
-The `source/` directory contains three native KiCad files with the **same original basename**:
+## Berkas sumber
 
-- `.kicad_pro` — project settings
-- `.kicad_sch` — editable schematic
-- `.kicad_pcb` — editable PCB layout
+Folder [`source/`](source/) berisi tiga berkas native KiCad dengan **nama dasar (*basename*) asli yang sama**:
 
-To open: download the `source/` directory, keep the three files together, then open the `.kicad_pro` file with KiCad 10.0.
+- `.kicad_pro` — pengaturan proyek
+- `.kicad_sch` — schematic yang dapat diedit
+- `.kicad_pcb` — layout PCB yang dapat diedit
 
-## Manufacturing outputs
+**Cara membuka:** Unduh isi folder `source/`, pertahankan ketiga berkas dalam satu folder, kemudian buka berkas `.kicad_pro` menggunakan KiCad 10.0.
 
-- `manufacturing/gerber/` — F.Cu, B.Cu, solder mask, paste, silkscreen, Edge.Cuts and Gerber job file
-- `manufacturing/drill/` — PTH and NPTH drill files
+## Keluaran manufaktur
 
-These files document **fabrication preparation only**, not a manufactured PCB or a passing physical test. Review all generated files, hole sizes, design constraints, and board stackup with the intended PCB manufacturer before ordering.
+- [`manufacturing/gerber/`](manufacturing/gerber/) — berkas F.Cu, B.Cu, solder mask, paste, silkscreen, Edge.Cuts, serta Gerber job
+- [`manufacturing/drill/`](manufacturing/drill/) — berkas pengeboran PTH dan NPTH
 
-## Custom library note
+Berkas tersebut hanya mendokumentasikan **persiapan fabrikasi**, bukan bukti bahwa PCB telah diproduksi atau lulus pengujian fisik. Sebelum melakukan pemesanan, periksa kembali seluruh berkas hasil ekspor, ukuran lubang, batasan desain, dan susunan lapisan PCB (*board stackup*) bersama produsen PCB yang akan digunakan.
 
-The source schematic embeds the custom symbols used in the design; the PCB file embeds the placed footprint definitions. The original, reusable `BRIN_Custom.kicad_sym` symbol library and `.pretty/*.kicad_mod` files were **not provided as independent files** in this package. They should be added only if available and authorized for distribution. The `BRIN_Custom` library name does not mean this is an official BRIN repository.
+## Catatan custom library
 
-## Validation status
+File schematic menyimpan simbol kustom yang digunakan pada desain, sedangkan file PCB menyimpan definisi footprint yang sudah ditempatkan. Library simbol asli yang dapat digunakan kembali, yaitu `BRIN_Custom.kicad_sym`, dan berkas `.pretty/*.kicad_mod` **tidak disertakan sebagai berkas terpisah** dalam paket ini.
 
-Evidence of Advanced ERC (0 reported violations; 4 ignored tests) and DRC (0 reported violations, 0 unconnected, 0 schematic parity) is in the linked documentation. These are results from previously supplied screenshots; this package was **not independently re-checked** with the KiCad ERC or DRC engines.
+Berkas library tersebut dapat ditambahkan apabila tersedia dan dapat didistribusikan. Penggunaan nama library `BRIN_Custom` **tidak berarti proyek ini merupakan repository resmi BRIN**.
 
-## Publication reminder
+## Status validasi
 
-This project is documented as personal academic learning. Check copyright, any institutional rules, embedded metadata, and design ownership before publishing source and fabrication files in a **public** repository. A previous public version or clone cannot be reliably recalled by switching back to private.
+Bukti pemeriksaan Advanced terdapat pada dokumentasi yang ditautkan:
+
+| Pemeriksaan | Hasil yang terdokumentasi | Catatan |
+|:--|:--|:--|
+| **ERC** | **Lulus:** 0 pelanggaran dilaporkan; 4 *ignored tests* | Empat aturan pengujian diabaikan dalam konfigurasi saat screenshot diambil |
+| **DRC** | **Lulus:** 0 pelanggaran, 0 *unconnected items*, 0 masalah *schematic parity* | Hasil berdasarkan screenshot sebelumnya |
+
+Hasil tersebut berasal dari screenshot yang telah disertakan sebelumnya. **Paket berkas ini belum diperiksa ulang secara independen** menggunakan mesin ERC atau DRC KiCad. Hasil tersebut juga bukan bukti pengujian hardware fisik.
+
+## Catatan Kepemilikan dan Publikasi
+
+Repository ini merupakan portofolio pembelajaran dan pengembangan pribadi selama menjalani program magang di BRIN, bukan repository resmi lembaga. Dokumentasi yang dipublikasikan dibatasi pada materi pribadi.
+
+---
+
+[← Kembali ke Advanced](../README.md) · [Kembali ke Learning Hub](../../README.md)
