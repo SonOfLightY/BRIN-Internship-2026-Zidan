@@ -1,36 +1,34 @@
+# Proyek Rekayasa (Engineering Projects)
 
-# Engineering Projects
+**🌐 Pilih Bahasa / Choose Language**  
+[🇮🇩 Bahasa Indonesia](README.md) · [🇬🇧 English](README.en.md)
 
-This directory contains engineering projects developed and documented during my internship at the National Research and Innovation Agency (BRIN), Pusat Riset Elektronika (PRE), KST Serpong.
+Direktori ini berisi proyek rekayasa dan dokumentasi pengembangan pribadi yang dikerjakan selama menjalani program magang di Badan Riset dan Inovasi Nasional (BRIN), Pusat Riset Elektronika (PRE), KST Serpong.
 
-The projects cover electronic circuit design, embedded systems, IoT communication, backend development, data processing, and monitoring systems.
+Proyek-proyek yang didokumentasikan mencakup perancangan rangkaian elektronika, *embedded systems*, komunikasi IoT, pengembangan backend, pengolahan data, dan sistem pemantauan.
 
-Only personal projects or materials approved for publication are included.
+## Indeks Proyek
 
-## Project Index
-
-| No. | Project | Category | Development Status |
+| No. | Proyek | Kategori | Status Pengembangan |
 |:---:|:---|:---|:---|
-| 01 | [Fixed Station Gateway Backend](Fixed-Station-Gateway-Backend/README.md) | IoT Backend & Data Processing | Local Prototype |
-| 02 | SIM800L Gateway Carrier Board | PCB Design & IoT Communication | PCB Prototype V0.2 |
+| 01 | [Fixed Station Gateway Backend](Fixed-Station-Gateway-Backend/README.md) | Backend IoT & Pengolahan Data | Prototipe Lokal |
+| 02 | SIM800L Gateway Carrier Board | Desain PCB & Komunikasi IoT | Prototipe PCB V0.2 |
 
 ---
 
 ## 01. Fixed Station Gateway Backend
 
-**Category:** IoT Backend, Data Acquisition & Monitoring
+**Kategori:** Backend IoT, Akuisisi Data & Pemantauan  
+**Status:** Prototipe Lokal — Dalam Pengembangan  
+**Checkpoint Pengembangan:** 26 November 2026
 
-**Status:** Local Prototype — Work in Progress
+### Gambaran Umum
 
-**Development Checkpoint:** November 26, 2026
+Fixed Station Gateway Backend merupakan prototipe backend IoT lokal yang dikembangkan untuk menerima, memvalidasi, menyimpan, dan memvisualisasikan data telemetri.
 
-### Overview
+Pada tahap pengembangan saat ini, *dummy publisher* berbasis Python digunakan untuk mensimulasikan pengiriman telemetri dari Fixed Station tanpa memerlukan perangkat sensor fisik.
 
-The Fixed Station Gateway Backend is a local IoT backend prototype developed to receive, validate, store, and visualize telemetry data.
-
-During the current development phase, a Python-based dummy publisher simulates telemetry transmission from a Fixed Station without requiring physical sensor hardware.
-
-The system integrates:
+Sistem mengintegrasikan:
 
 - Python Dummy Telemetry Publisher
 - Eclipse Mosquitto MQTT Broker
@@ -38,119 +36,118 @@ The system integrates:
 - PostgreSQL Database
 - Grafana Monitoring Dashboard
 
-### Implemented Features
+### Fitur yang Telah Diimplementasikan
 
-- MQTT telemetry publishing using QoS 1
-- JSON telemetry validation
-- PostgreSQL telemetry storage
-- Duplicate message and conflict handling
-- Database retry and recovery mechanisms
-- Persistent MQTT session and manual acknowledgement
-- Grafana monitoring dashboard with 12 panels
-- Dynamic Station ID filtering
-- Data freshness and delivery delay monitoring
-- Dashboard JSON export and local recovery testing
+- Pengiriman telemetri melalui MQTT dengan QoS 1
+- Validasi telemetri berformat JSON
+- Penyimpanan telemetri ke PostgreSQL
+- Penanganan pesan duplikat dan konflik identitas pesan (*Message ID*)
+- Mekanisme percobaan ulang dan pemulihan koneksi database
+- Sesi MQTT persisten dan *manual acknowledgement*
+- Dashboard pemantauan Grafana dengan 12 panel
+- Penyaringan data berdasarkan Station ID secara dinamis
+- Pemantauan kesegaran data (*data freshness*) dan keterlambatan pengiriman (*delivery delay*)
+- Ekspor JSON dashboard serta pengujian pemulihan pada lingkungan lokal
 
-### Current Limitations
+### Batasan Saat Ini
 
-The backend has been tested in a local development environment.
+Backend telah diuji dalam lingkungan pengembangan lokal.
 
-Physical ESP32, SIM800L, and sensor integration have not yet been completed. The system has not been deployed to a production server.
+Integrasi dengan ESP32, SIM800L, dan sensor fisik belum diselesaikan. Sistem juga belum diterapkan pada server produksi.
 
-**Documentation:**
-
-[View Fixed Station Gateway Backend](Fixed-Station-Gateway-Backend/README.md)
+**Dokumentasi:**  
+[Lihat Dokumentasi Fixed Station Gateway Backend](Fixed-Station-Gateway-Backend/README.md)
 
 ---
 
 ## 02. SIM800L Gateway Carrier Board
 
-**Category:** PCB Design & IoT Communication
+**Kategori:** Desain PCB & Komunikasi IoT  
+**Versi:** V0.2  
+**Status:** Dalam Pengembangan — Prototipe PCB
 
-**Version:** V0.2
+### Gambaran Umum
 
-**Status:** Work in Progress — PCB Prototype
+SIM800L Gateway Carrier Board merupakan prototipe PCB dua lapis (*double-layer*) yang dirancang untuk mendukung eksperimen dengan modem SIM800L EVB dan mikrokontroler ESP eksternal.
 
-### Overview
+PCB ini menyediakan koneksi daya, antarmuka komunikasi UART, koneksi sakelar daya eksternal, indikator daya LED, serta titik pengujian (*test points*) untuk mempermudah proses *debugging*.
 
-The SIM800L Gateway Carrier Board is a double-layer PCB prototype designed to support experiments involving a SIM800L EVB modem and an external ESP microcontroller.
+### Fitur Perancangan
 
-The carrier board provides power connections, UART communication interfaces, an external power switch connection, an LED power indicator, and test points for debugging.
+- Antarmuka SIM800L EVB V2.2
+- Antarmuka ESP eksternal
+- Jalur komunikasi UART TX/RX
+- Desain PCB dua lapis
+- Antarmuka sakelar daya eksternal
+- LED indikator daya
+- Kapasitor *decoupling* daya
+- Lima titik pengujian untuk *debugging*
+- Bidang tembaga ground (*ground copper plane*)
 
-### Design Features
+### Batasan Saat Ini
 
-- SIM800L EVB V2.2 interface
-- External ESP interface
-- UART TX/RX communication routing
-- Double-layer PCB design
-- External power switch interface
-- Power indicator LED
-- Power decoupling capacitor
-- Five debugging test points
-- Ground copper plane
+PCB masih dalam tahap pengembangan. Verifikasi *pinout* modem, validasi kelistrikan, fabrikasi, perakitan, serta pengujian komunikasi perangkat keras masih belum diselesaikan.
 
-### Current Limitations
+PCB ini bukan rancangan akhir PCB Fixed Station.
 
-The PCB remains under development. Modem pinout verification, electrical validation, fabrication, assembly, and hardware communication testing are pending.
-
-The board is not the final Fixed Station PCB.
-
-The project documentation link will be added after the project files have been published.
+Tautan dokumentasi proyek akan ditambahkan setelah berkas proyek tersebut tersedia di repository.
 
 ---
 
-## Project Relationship
+## Hubungan Antarproyek
 
-Both projects contribute to the planned Fixed Station IoT system.
+Kedua proyek mendukung pengembangan sistem IoT Fixed Station yang direncanakan.
 
-The SIM800L Gateway Carrier Board focuses on the hardware interface for cellular communication, while the Fixed Station Gateway Backend handles telemetry ingestion, database storage, and monitoring.
+SIM800L Gateway Carrier Board berfokus pada antarmuka perangkat keras untuk komunikasi seluler, sedangkan Fixed Station Gateway Backend menangani penerimaan telemetri, penyimpanan data ke database, dan pemantauan.
 
-The planned system architecture is:
+Arsitektur sistem yang direncanakan adalah:
 
 ```text
-Physical Sensors
-       |
-       v
-ESP32 Controller
-       |
-       v
-SIM800L Modem
-       |
-       v
-GSM/GPRS Network
-       |
-       v
+Sensor Fisik
+     |
+     v
+Kontroler ESP32
+     |
+     v
+Modem SIM800L
+     |
+     v
+Jaringan GSM/GPRS
+     |
+     v
 MQTT Broker
-       |
-       v
+     |
+     v
 Python Backend Ingestion
-       |
-       v
-PostgreSQL Database
-       |
-       v
-Grafana Dashboard
+     |
+     v
+Database PostgreSQL
+     |
+     v
+Dashboard Grafana
 ```
 
-The complete hardware-to-backend communication flow is a development objective and has not yet been validated end-to-end.
+Alur komunikasi menyeluruh dari perangkat keras hingga backend masih menjadi target pengembangan dan belum diverifikasi secara *end-to-end*.
 
 ---
 
-## Documentation Guidelines
+## Pedoman Dokumentasi
 
-Each project is documented using its actual source files, design decisions, implementation progress, and available validation evidence.
+Setiap proyek didokumentasikan berdasarkan berkas sumber yang benar-benar tersedia, keputusan perancangan, progres implementasi, dan bukti pengujian yang ada.
 
-Project documentation should distinguish between:
+Dokumentasi proyek membedakan antara:
 
-- Implemented and verified functionality
-- Features under development
-- Planned improvements
-- Known limitations
+- Fitur yang telah diimplementasikan dan diverifikasi
+- Fitur yang masih dikembangkan
+- Rencana pengembangan berikutnya
+- Batasan yang telah diketahui
 
-Project source code, design files, and technical information are published only when appropriate permission has been obtained.
+Untuk membuat dokumentasi proyek baru, gunakan [Template Dokumentasi Proyek](../templates/project-template.md).
 
-For new project documentation, refer to the [Project Documentation Template](../templates/project-template.md).
+## Catatan Kepemilikan dan Publikasi
+
+Repository ini merupakan portofolio pembelajaran dan pengembangan pribadi selama menjalani program magang di BRIN, bukan repository resmi lembaga. Dokumentasi yang dipublikasikan dibatasi pada materi pribadi.
 
 ---
 
-[Back to Main Repository](../README.md)
+[Kembali ke Repository Utama](../README.md)
