@@ -1,0 +1,5 @@
+# Dependency versions reported in local development checkpoint (26 Nov 2026).
+# Verify with the actual environment before treating these as a locked release.
+paho-mqtt==2.2.0
+psycopg[binary]==3.3.9
+python-dotenv==1.2.4
