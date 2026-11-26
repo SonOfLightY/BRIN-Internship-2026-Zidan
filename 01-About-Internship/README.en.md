@@ -1,5 +1,8 @@
-
 <div align="center">
+
+**🌐 Choose Language / Pilih Bahasa**
+
+[🇮🇩 Bahasa Indonesia](README.md) | [🇬🇧 English](README.en.md)
 
 <img src="../assets/profile-zidan.jpg" alt="Zidan Fadil Yahya" width="155">
 
