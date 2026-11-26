@@ -1,4 +1,3 @@
-
 <div align="center">
 
 <img src="assets/brin-logo.png" alt="Logo BRIN - Badan Riset dan Inovasi Nasional" width="380">
@@ -14,38 +13,42 @@
 
 `Batch 3` · `Angkatan 2` · `2026`
 
-*A personal learning journal and engineering portfolio throughout my internship journey.*
+**🌐 Pilih Bahasa / Choose Language**
 
-[Learning Notes](02-Learning-Notes/README.md) · [Projects](03-Projects/README.md) · [Activity Logs](04-Activity-Logs/README.md)
+[🇮🇩 Bahasa Indonesia](README.md) · [🇬🇧 English](README.en.md)
+
+*Jurnal pembelajaran pribadi dan portofolio rekayasa selama menjalani program magang.*
+
+[Catatan Pembelajaran](02-Learning-Notes/README.md) · [Proyek](03-Projects/README.md) · [Log Aktivitas](04-Activity-Logs/README.md)
 
 </div>
 
 ---
 
-## 👋 About This Repository
+## 👋 Tentang Repository
 
-Halo! Saya **Zidan Fadil Yahya**. Repository ini merupakan dokumentasi **pembelajaran dan latihan pribadi** selama mengikuti program pemagangan di lingkungan **Badan Riset dan Inovasi Nasional (BRIN)**, **KST Serpong**, dalam bidang pengolahan data untuk **IoT Dashboard Digital**.
+Halo! Saya **Zidan Fadil Yahya**. Repository ini merupakan dokumentasi **pembelajaran, eksperimen, dan latihan pribadi** selama mengikuti program pemagangan di lingkungan **Badan Riset dan Inovasi Nasional (BRIN)**, **KST Serpong**, dengan fokus pada pengolahan data untuk **IoT Dashboard Digital**.
 
-Dokumentasi disusun secara bertahap agar proses belajar, pemahaman teknis, kendala, dan perbaikan dapat ditelusuri kembali.
+Dokumentasi disusun secara bertahap agar proses belajar, pemahaman teknis, kendala, pengujian, dan perbaikan dapat ditelusuri serta dipelajari kembali.
 
-> **Catatan publikasi:** Ini merupakan portofolio pribadi, **bukan repository resmi BRIN**. Materi internal, source code atau data milik lembaga, dokumen perjanjian, informasi rahasia, dan hasil pekerjaan yang belum mendapat izin **tidak diunggah**. Akses *private* pada GitHub tidak otomatis mengizinkan penyimpanan data internal di layanan eksternal.
+> **Catatan publikasi:** Ini merupakan portofolio pribadi, **bukan repository resmi BRIN**. Materi internal, source code atau data milik lembaga yang tidak diizinkan untuk dibagikan, dokumen perjanjian, informasi rahasia, dan hasil pekerjaan yang belum mendapat izin **tidak boleh dipublikasikan**. Repository ini bersifat **public**; hanya materi yang layak dan diizinkan untuk publikasi yang seharusnya dimasukkan.
 
-## 🪪 Internship Profile
+## 🪪 Profil Magang
 
-| Information | Details |
+| Informasi | Keterangan |
 | :-- | :-- |
-| **Name** | Zidan Fadil Yahya |
+| **Nama** | Zidan Fadil Yahya |
 | **Program** | PRE |
-| **Role** | Asisten Periset Pengolahan Data untuk IoT Dashboard Digital |
-| **Institution** | Badan Riset dan Inovasi Nasional (BRIN) |
-| **Organization** | Organisasi Riset Elektronika dan Informatika (OREI) |
-| **Location** | KST Serpong |
-| **Cohort** | Batch 3, Angkatan 2 — 2026 |
+| **Peran** | Asisten Periset Pengolahan Data untuk IoT Dashboard Digital |
+| **Institusi** | Badan Riset dan Inovasi Nasional (BRIN) |
+| **Organisasi** | Organisasi Riset Elektronika dan Informatika (OREI) |
+| **Lokasi** | KST Serpong |
+| **Angkatan** | Batch 3, Angkatan 2 — 2026 |
 | **GitHub** | [@SonOfLightY](https://github.com/SonOfLightY) |
 
-## 🧭 Navigation
+## 🧭 Navigasi
 
-| Section | What's Inside |
+| Bagian | Isi |
 | :-- | :-- |
 | 🏛️ [01 — About Internship](01-About-Internship/README.md) | Profil dan tujuan pembelajaran |
 | 📚 [02 — Learning Notes](02-Learning-Notes/README.md) | Konsep, rangkuman, dan latihan teknis |
@@ -55,39 +58,52 @@ Dokumentasi disusun secara bertahap agar proses belajar, pemahaman teknis, kenda
 | 📝 [Templates](templates/README.md) | Format standar dokumentasi |
 | 🔐 [Publication Checklist](docs/PUBLICATION-CHECKLIST.md) | Pemeriksaan izin dan keamanan informasi |
 
-## 📖 Learning Index
+## 📖 Indeks Pembelajaran
 
-### 01 · Circuit & Electronics Design
+### 01 · Perancangan Rangkaian & Elektronika
 
-| Topic | Documentation | Status |
+| Topik | Dokumentasi | Status |
 | :-- | :-- | :-- |
-| KiCad — LDR & LM393, schematic dan PCB | [Open notes](02-Learning-Notes/KiCad-PCB/README.md) | 📝 Draft — perlu verifikasi dan pelengkapan |
+| KiCad — LDR & LM393, schematic dan PCB | [Buka catatan](02-Learning-Notes/KiCad-PCB/README.md) | 📝 Draft — perlu verifikasi dan pelengkapan |
 
-### 02 · IoT & Data Processing
+### 02 · IoT & Pengolahan Data
 
-Belum ada materi publik yang ditambahkan.
+Catatan pembelajaran khusus pada bagian ini akan ditambahkan secara bertahap. Sementara itu, implementasi prototipe backend tersedia pada [Fixed Station Gateway Backend](03-Projects/Fixed-Station-Gateway-Backend/README.md).
 
-### 03 · Embedded Systems & Programming
+### 03 · Embedded Systems & Pemrograman
 
-Belum ada materi publik yang ditambahkan.
+Belum ada catatan pembelajaran publik yang ditambahkan pada kategori ini.
 
-> Daftar akan terus diperbarui sesuai materi yang benar-benar sudah dipelajari dan telah lolos pemeriksaan publikasi.
+> Indeks pembelajaran diperbarui sesuai materi yang benar-benar telah dipelajari dan layak dipublikasikan.
 
-## ⚙️ Project Index
+## ⚙️ Indeks Proyek
 
-Dokumentasi proyek disimpan di folder [03 — Projects](03-Projects/README.md). Proyek yang lebih besar dapat memiliki repository terpisah dan ditautkan di sini.
+Dokumentasi proyek berada di [03 — Projects](03-Projects/README.md).
 
-## 📆 Activity Log
+| Proyek | Ringkasan | Status |
+| :-- | :-- | :-- |
+| [Fixed Station Gateway Backend](03-Projects/Fixed-Station-Gateway-Backend/README.md) | Prototipe backend IoT lokal dengan Python, MQTT, PostgreSQL, dan Grafana; menggunakan data telemetri simulasi | Prototipe lokal — pengembangan berlanjut |
 
-Riwayat pembelajaran pribadi tersedia di [04 — Activity Logs](04-Activity-Logs/README.md). Hindari memasukkan isi laporan internal, data penelitian, atau identitas pihak lain tanpa izin.
+Implementasi fisik ESP32, SIM800L, dan sensor belum divalidasi secara *end-to-end* sebagai bagian dari sistem backend tersebut.
 
-## ⬇️ Download / Cloning
+## 📆 Log Aktivitas
+
+Riwayat pembelajaran pribadi tersedia di [04 — Activity Logs](04-Activity-Logs/README.md). Dokumentasi publik tidak boleh memuat isi laporan internal, data penelitian yang dibatasi, atau identitas pihak lain tanpa izin.
+
+## ⬇️ Mengunduh / Clone Repository
 
 ```bash
 git clone https://github.com/SonOfLightY/BRIN-Internship-2026-Zidan.git
 ```
 
-> Repository masih **private** pada tahap penyusunan, sehingga perintah clone hanya dapat digunakan oleh akun yang memiliki akses.
+Repository ini bersifat **public**, sehingga dapat diakses dan di-*clone* tanpa harus menjadi kolaborator. Penggunaan ulang materi tetap perlu memperhatikan atribusi dan ketentuan yang berlaku; publikasi di GitHub tidak dengan sendirinya memberikan lisensi penggunaan ulang untuk seluruh konten.
+
+## 🌐 Versi Bahasa
+
+- [🇮🇩 Bahasa Indonesia — README.md](README.md)
+- [🇬🇧 English — README.en.md](README.en.md)
+
+Dokumentasi pada folder lain mungkin masih tersedia dalam satu bahasa dan akan diselaraskan secara bertahap.
 
 ---
 
@@ -95,6 +111,6 @@ git clone https://github.com/SonOfLightY/BRIN-Internship-2026-Zidan.git
 
 **Learning • Documenting • Building**
 
-<sub>Maintained by Zidan Fadil Yahya · Personal portfolio · 2026</sub>
+<sub>Dikelola oleh Zidan Fadil Yahya · Portofolio pribadi · 2026</sub>
 
 </div>
