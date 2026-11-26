@@ -1,29 +1,32 @@
 # Advanced 01 — Schematic Design
 
-**Studi kasus:** ESP32-S3, HX711, dual HC-SR04, OLED SSD1306 I²C dan load-cell connections  
+**🌐 Pilih Bahasa / Choose Language**  
+[🇮🇩 Bahasa Indonesia](README.md) · [🇬🇧 English](README.en.md)
+
+**Studi kasus:** ESP32-S3, HX711, dua HC-SR04, OLED SSD1306 I²C, dan koneksi load cell  
 **Penulis:** Zidan Fadil Yahya  
-**Aplikasi sumber:** KiCad 10.0 (`eeschema`; file schematic menyatakan versi generator 10.0)  
-**Tujuan:** mendokumentasikan rancangan dan konsep teknik berdasarkan schematic asli, bukan mengklaim pengujian hardware.
+**Aplikasi sumber:** KiCad 10.0 (`eeschema`; berkas schematic menyatakan versi generator 10.0)  
+**Tujuan:** Mendokumentasikan rancangan dan konsep teknik berdasarkan schematic asli, bukan mengklaim pengujian hardware.
 
 [← Kembali ke Advanced](../README.md) · [Lanjut ke Advanced PCB →](../02-PCB-Design/README.md)
 
 ---
 
-## 1. Tujuan pembelajaran
+## 1. Tujuan Pembelajaran
 
 - Membangun schematic multikomponen untuk mikrokontroler, sensor ultrasonik, sensor berat, dan display I²C.
-- Membuat serta memakai **custom symbols** ESP32-S3 DevKit dan HX711 breakout dengan nama library `BRIN_Custom`.
-- Menggunakan **net labels** dan **bus** agar schematic tidak penuh kabel silang.
+- Membuat serta menggunakan **custom symbol** ESP32-S3 DevKit dan HX711 breakout dengan nama library `BRIN_Custom`.
+- Menggunakan **net label** dan **bus** agar schematic tidak dipenuhi kabel silang.
 - Merancang pembagi tegangan untuk dua jalur ECHO HC-SR04 yang berpotensi menghasilkan sinyal sekitar 5 V.
-- Memahami penggunaan **PWR_FLAG**, *no-connect marker*, dan batas hasil ERC.
+- Memahami penggunaan **PWR_FLAG**, *no-connect marker*, dan batasan hasil ERC.
 
-## 2. Tampilan schematic asli
+## 2. Tampilan Schematic Asli
 
 ![Schematic ESP32-S3 dan modul pendukung dari KiCad](images/schematic-overview.png)
 
 *Gambar 1. Screenshot schematic KiCad yang dikirim pengguna. Label menunjukkan distribusi sinyal dan catu daya di desain, bukan konfirmasi bahwa rangkaian sudah diuji secara fisik.*
 
-## 3. Komponen dan blok fungsi
+## 3. Komponen dan Blok Fungsi
 
 | Ref | Komponen pada schematic | Kegunaan dalam rancangan |
 |:--|:--|:--|
@@ -33,14 +36,14 @@
 | **J4–J7** | Konektor empat posisi load cell (masing-masing 1×3) | Menghubungkan sinyal/pasangan kabel pada jaringan `BR_*` serta `LC_E±`, `LC_A±` |
 | **J8** | OLED SSD1306 I²C (konektor 1×4) | `GND`, `+3V3`, `OLED.SCL`, `OLED.SDA` |
 | **J1** | Konektor `EXT_5V_SENSOR` (1×2) | Jalur `+5V_MAIN` dan `GND`; bukan regulator tegangan |
-| **R1, R3** | 6.8 kΩ | Resistor seri atas pembagi tegangan ECHO1 / ECHO2 |
+| **R1, R3** | 6,8 kΩ | Resistor seri atas pembagi tegangan ECHO1 / ECHO2 |
 | **R2, R4** | 10 kΩ | Resistor bawah pembagi tegangan ECHO1 / ECHO2 ke GND |
 
-**Keterangan sumber:** Data komponen dan nilai diambil dari file `.kicad_sch`, sedangkan susunan konektor dicek silang dengan pad/net pada `.kicad_pcb`. Simbol daya dan PWR_FLAG bukan komponen fisik PCB.
+**Keterangan sumber:** Data komponen dan nilai diambil dari berkas `.kicad_sch`, sedangkan susunan konektor dicek silang dengan pad/net pada `.kicad_pcb`. Simbol daya dan PWR_FLAG bukan komponen fisik PCB.
 
-## 4. Peta koneksi dan GPIO
+## 4. Peta Koneksi dan GPIO
 
-| Fungsi | Label net | GPIO tertulis pada custom symbol U1 |
+| Fungsi | Label net | GPIO pada custom symbol U1 |
 |:--|:--|:--|
 | Trigger HC-SR04 1 | `TRIG1` | `GPIO1` |
 | Echo HC-SR04 1 (setelah pembagi) | `ECHO1_3V3` | `GPIO2` |
@@ -51,30 +54,30 @@
 | OLED clock | `OLED.SCL` | `GPIO40` |
 | OLED data | `OLED.SDA` | `GPIO39` |
 
-*Peta di atas mengikuti penamaan dan koneksi custom symbol dalam schematic, sehingga nomor pin fisik modul tetap harus dicocokkan dengan datasheet/dev board yang benar sebelum perakitan.*
+*Peta di atas mengikuti penamaan dan koneksi custom symbol pada schematic. Nomor pin fisik modul tetap harus dicocokkan dengan datasheet/dev board yang benar sebelum perakitan.*
 
-### Koneksi sensor dan catu daya
+### Koneksi Sensor dan Catu Daya
 
 - **HC-SR04 1 (J2):** pin 1 `+5V_MAIN`, pin 2 `TRIG1`, pin 3 `ECHO1_RAW`, pin 4 `GND`.
 - **HC-SR04 2 (J3):** pin 1 `+5V_MAIN`, pin 2 `TRIG2`, pin 3 `ECHO2_RAW`, pin 4 `GND`.
 - **OLED (J8):** pin 1 `GND`, pin 2 `+3V3`, pin 3 `OLED.SCL`, pin 4 `OLED.SDA`.
-- **HX711 (U2):** `E+`→`LC_E_P`, `E−`→`LC_E_N`, `A+`→`LC_A_P`, `A−`→`LC_A_N`, `VCC`→`+3V3`, `GND`→`GND`, `DT/DOUT`→`HX711_DOUT`, `SCK`→`HX711_SCK`; `B+` dan `B−` tidak digunakan di rancangan ini.
+- **HX711 (U2):** `E+` → `LC_E_P`, `E−` → `LC_E_N`, `A+` → `LC_A_P`, `A−` → `LC_A_N`, `VCC` → `+3V3`, `GND` → `GND`, `DT/DOUT` → `HX711_DOUT`, `SCK` → `HX711_SCK`. `B+` dan `B−` tidak digunakan pada rancangan ini.
 
 `+5V_MAIN` tampak terhubung ke pin `5V` dev board ESP32-S3, konektor J1, dan jalur daya HC-SR04. **Arah pemasokan daya, kemungkinan arus balik ke USB/dev board, serta kesesuaian level dan rating modul wajib diverifikasi sebelum diberi tegangan.** Simbol `PWR_FLAG` hanya membantu ERC mengenali net sebagai tersuplai.
 
-## 5. Pembagi tegangan ECHO
+## 5. Pembagi Tegangan ECHO
 
 ![Lokasi pembagi tegangan dalam schematic](images/schematic-overview.png)
 
-Terdapat dua susunan setara: `R1 (6.8 kΩ) + R2 (10 kΩ)` untuk ECHO1 dan `R3 (6.8 kΩ) + R4 (10 kΩ)` untuk ECHO2. Ketika ECHO memiliki level tinggi ideal sebesar **5 V**, estimasi tegangan titik tengah adalah:
+Terdapat dua susunan setara: `R1 (6.8 kΩ) + R2 (10 kΩ)` untuk ECHO1 dan `R3 (6.8 kΩ) + R4 (10 kΩ)` untuk ECHO2. Ketika sinyal ECHO memiliki level tinggi ideal sebesar **5 V**, estimasi tegangan titik tengah adalah:
 
-\[
+$$
 V_{out}=V_{in}\frac{R_{bawah}}{R_{atas}+R_{bawah}}=5\,\mathrm{V}\times\frac{10}{6.8+10}\approx 2.98\,\mathrm{V}
-\]
+$$
 
 Ini merupakan **perhitungan nominal**, bukan hasil pengukuran. Kelayakan untuk masukan ESP32-S3 harus mempertimbangkan toleransi resistor, tingkat tegangan keluaran sensor, noise, arus input, serta karakteristik GPIO yang digunakan.
 
-## 6. Penggunaan label dan bus
+## 6. Penggunaan Label dan Bus
 
 - Label `TRIG1` dan `TRIG2` menghubungkan sinyal dari GPIO ke konektor tanpa menggambar wire panjang.
 - Bus `TRIG[1..2]` mengelompokkan dua sinyal trigger dan disalurkan melalui *bus entry*.
@@ -144,7 +147,7 @@ Pada tahap Advanced, rancangan menggunakan **custom symbol** dan **custom footpr
 | **ESP32-S3 DevKit** | Representasi fungsi, GPIO, tipe pin, dan nomor pin | Representasi dua baris pad, jarak, dan orientasi pemasangan |
 | **HX711 breakout** | Representasi terminal load cell, daya, dan sinyal digital | Representasi posisi serta nomor pad pada carrier PCB |
 
-**Penting:** screenshot memperlihatkan desain simbol dan footprint kustom yang digunakan dalam proyek. Bukti proses pembuatan akan lebih kuat jika dilengkapi file library sumber `.kicad_sym` dan `.pretty/*.kicad_mod` (apabila hak publikasinya mengizinkan). Kesesuaian ukuran dengan modul fisik belum dibuktikan melalui pengujian perakitan.
+**Penting:** Screenshot memperlihatkan desain simbol dan footprint kustom yang digunakan dalam proyek. Bukti proses pembuatan akan lebih kuat jika dilengkapi berkas library sumber `.kicad_sym` dan `.pretty/*.kicad_mod` (jika tersedia untuk publikasi). Kesesuaian ukuran dengan modul fisik belum dibuktikan melalui pengujian perakitan.
 
 **Lihat juga:** [Advanced 02 — PCB Design & Routing](../02-PCB-Design/README.md) untuk analisis penempatan, routing, dan DRC.
 
@@ -161,9 +164,9 @@ Pada tahap Advanced, rancangan menggunakan **custom symbol** dan **custom footpr
 | Warnings yang ditampilkan | **0** |
 | `Ignored Tests` | **4** |
 
-**Interpretasi:** tidak ada pelanggaran dalam aturan ERC yang dijalankan dan ditampilkan pada saat screenshot. Empat *ignored tests* berarti ada aturan yang tidak dievaluasi; perlu dicatat/ditinjau melalui pengaturan ERC sebelum menyatakan pemeriksaan menyeluruh. ERC tidak menguji nilai tegangan aktual, sensor fisik, kesesuaian firmware, atau ketahanan hardware.
+**Status ERC: Lulus untuk aturan yang dijalankan (0 violations).** Empat *ignored tests* berarti ada aturan yang tidak dievaluasi; hal ini perlu dicatat/ditinjau melalui pengaturan ERC sebelum menyatakan pemeriksaan menyeluruh. ERC tidak menguji nilai tegangan aktual, sensor fisik, kesesuaian firmware, atau ketahanan hardware.
 
-## 9. Pekerjaan lanjutan
+## 9. Pekerjaan Lanjutan
 
 - [ ] Konfirmasi jenis board ESP32-S3 serta kesesuaian pin fisik custom symbol/footprint.
 - [ ] Tinjau empat aturan ERC yang diabaikan dan catat alasan masing-masing.
@@ -171,4 +174,10 @@ Pada tahap Advanced, rancangan menggunakan **custom symbol** dan **custom footpr
 - [ ] Verifikasi polaritas pin/kabel load cell dan wiring jembatan.
 - [ ] Lakukan uji tegangan ECHO dan fungsi I²C, HX711, serta HC-SR04 pada hardware (jika tersedia).
 
-> **Catatan publikasi:** gambar berasal dari latihan/proyek pengguna. Status kepemilikan, hak penggunaan nama `BRIN_Custom`, dan izin publikasi source harus ditinjau sebelum repo diubah menjadi public.
+## Catatan Kepemilikan dan Publikasi
+
+Repository ini merupakan portofolio pembelajaran dan pengembangan pribadi selama menjalani program magang di BRIN, bukan repository resmi lembaga. Dokumentasi yang dipublikasikan dibatasi pada materi pribadi.
+
+---
+
+[← Kembali ke Advanced](../README.md) · [Lanjut ke Advanced PCB →](../02-PCB-Design/README.md)
