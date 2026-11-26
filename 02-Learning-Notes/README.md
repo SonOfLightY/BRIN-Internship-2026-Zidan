@@ -1,3 +1,11 @@
+<div align="center">
+
+**🌐 Pilih Bahasa / Choose Language**
+
+**🇮🇩 [Bahasa Indonesia](README.md)** · 🇬🇧 [English](README.en.md)
+
+</div>
+
 # KiCad — Schematic & PCB Learning Hub
 
 Dokumentasi pembelajaran KiCad oleh **Zidan Fadil Yahya**. Berisi latihan pribadi selama periode pemagangan di lingkungan BRIN, KST Serpong, OREI; **bukan** repositori/dokumentasi resmi BRIN. Studi kasus Advanced berasal dari proyek skripsi pribadi sebagaimana nama berkas sumber.
@@ -23,3 +31,7 @@ Dokumentasi pembelajaran KiCad oleh **Zidan Fadil Yahya**. Berisi latihan pribad
 - **Advanced:** screenshot ERC memperlihatkan **0 violations** dan **4 ignored tests**; screenshot DRC memperlihatkan **0 violations, 0 unconnected items, 0 schematic parity issues, 0 ignored tests**. Keduanya merupakan hasil pemeriksaan pada kondisi desain ketika screenshot diambil; belum membuktikan kinerja pada hardware fisik.
 
 > **Kepemilikan dan publikasi:** pastikan izin atas sumber proyek, nama/library `BRIN_Custom`, hasil skripsi, serta penggunaan logo atau identitas lembaga sebelum menjadikan repositori publik. Repositori private juga merupakan penyimpanan pada pihak ketiga.
+
+---
+
+[← Kembali ke Repository Utama](../README.md)
