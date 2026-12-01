@@ -13,6 +13,7 @@ Proyek-proyek yang didokumentasikan mencakup perancangan rangkaian elektronika, 
 |:---:|:---|:---|:---|
 | 01 | [Fixed Station Gateway Backend](Fixed-Station-Gateway-Backend/README.md) | Backend IoT & Pengolahan Data | Prototipe Lokal |
 | 02 | SIM800L Gateway Carrier Board | Desain PCB & Komunikasi IoT | Prototipe PCB V0.2 |
+| 03 | [IoT Communication Gateway](IoT-Communication-Gateway/README.md) | Embedded IoT, MQTT & Telemetri Dummy | Prototipe teruji bertahap |
 
 ---
 
@@ -94,11 +95,36 @@ Tautan dokumentasi proyek akan ditambahkan setelah berkas proyek tersebut tersed
 
 ---
 
+## 03. IoT Communication Gateway
+
+**Kategori:** Embedded Systems, MQTT & Pengolahan Telemetri  
+**Status:** Prototipe dengan Data Dummy — Pengujian Bertahap  
+**Checkpoint:** 1 Desember 2026
+
+### Gambaran Umum
+
+Dokumentasi ini menghubungkan tiga tahap pekerjaan yang saling berkaitan, tanpa menduplikasi source backend:
+
+1. **IoT Backend Development (Dummy Data):** Python dummy publisher → Mosquitto → Python subscriber → PostgreSQL → Grafana.
+2. **ESP8266 MQTT Telemetry Integration:** Wemos D1 Mini menggunakan Wi-Fi, NTP, MQTT QoS 1, dan LittleFS untuk mengirim nilai sensor simulasi ke backend yang sama.
+3. **Remote MQTT Server Development (Dummy Data):** Mosquitto pada laptop diakses melalui Pinggy Reverse TCP Tunnel; pengujian publisher remote menggunakan PowerShell.
+
+Pengujian terakhir yang dilaporkan mencatat total **50 pesan telemetri, 100 pembacaan sensor, dan 5 station** pada database lokal. Angka ini merupakan catatan hasil pengujian sebelumnya, bukan hasil pengujian ulang paket GitHub.
+
+### Batasan
+
+Sensor fisik, modem SIM800L melalui jaringan seluler, integrasi ESP32, TLS untuk endpoint MQTT publik, pemulihan tunnel otomatis, dan deployment server BRIN belum diverifikasi. Konfigurasi contoh Remote MQTT Server juga belum diuji ulang.
+
+**Dokumentasi:**  
+[Lihat IoT Communication Gateway](IoT-Communication-Gateway/README.md)
+
+---
+
 ## Hubungan Antarproyek
 
-Kedua proyek mendukung pengembangan sistem IoT Fixed Station yang direncanakan.
+Proyek-proyek tersebut mendukung pengembangan sistem IoT Fixed Station yang direncanakan.
 
-SIM800L Gateway Carrier Board berfokus pada antarmuka perangkat keras untuk komunikasi seluler, sedangkan Fixed Station Gateway Backend menangani penerimaan telemetri, penyimpanan data ke database, dan pemantauan.
+SIM800L Gateway Carrier Board berfokus pada rancangan antarmuka perangkat keras komunikasi seluler. Fixed Station Gateway Backend menangani penerimaan telemetri, penyimpanan data, dan pemantauan. IoT Communication Gateway mendokumentasikan pengujian bertahap dengan data dummy, ESP8266 fisik, dan akses broker jarak jauh melalui tunnel sementara.
 
 Arsitektur sistem yang direncanakan adalah:
 

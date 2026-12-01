@@ -1,0 +1,7 @@
+# EXAMPLE ONLY - NOT COPIED FROM THE ACTIVE ACL
+# A dedicated example username may publish simulated telemetry
+# to a single test topic, but is not granted subscribe/read access.
+# Do not publish an actual ACL or credential file.
+
+user example_remote_publisher
+topic write fixed-station/FS-SIM800L-01/telemetry

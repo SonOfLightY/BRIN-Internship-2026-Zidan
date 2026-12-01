@@ -11,8 +11,9 @@ The projects cover electronic circuit design, embedded systems, IoT communicatio
 
 | No. | Project | Category | Development Status |
 |:---:|:---|:---|:---|
-| 01 | [Fixed Station Gateway Backend](Fixed-Station-Gateway-Backend/README.md) | IoT Backend & Data Processing | Local Prototype |
+| 01 | [Fixed Station Gateway Backend](Fixed-Station-Gateway-Backend/README.en.md) | IoT Backend & Data Processing | Local Prototype |
 | 02 | SIM800L Gateway Carrier Board | PCB Design & IoT Communication | PCB Prototype V0.2 |
+| 03 | [IoT Communication Gateway](IoT-Communication-Gateway/README.en.md) | Embedded IoT, MQTT & Dummy Telemetry | Incrementally tested prototype |
 
 ---
 
@@ -56,7 +57,7 @@ The backend has been tested in a local development environment.
 Physical ESP32, SIM800L, and sensor integration have not yet been completed. The system has not been deployed to a production server.
 
 **Documentation:**  
-[View Fixed Station Gateway Backend](Fixed-Station-Gateway-Backend/README.md)
+[View Fixed Station Gateway Backend](Fixed-Station-Gateway-Backend/README.en.md)
 
 ---
 
@@ -94,11 +95,36 @@ The project documentation link will be added once the project files are availabl
 
 ---
 
+## 03. IoT Communication Gateway
+
+**Category:** Embedded Systems, MQTT & Telemetry Processing  
+**Status:** Dummy-Data Prototype — Incremental Testing  
+**Checkpoint:** December 1, 2026
+
+### Overview
+
+This documentation connects three related development stages without duplicating backend source code:
+
+1. **IoT Backend Development (Dummy Data):** Python dummy publisher → Mosquitto → Python subscriber → PostgreSQL → Grafana.
+2. **ESP8266 MQTT Telemetry Integration:** Wemos D1 Mini uses Wi-Fi, NTP, MQTT QoS 1, and LittleFS to send simulated sensor readings to the same backend.
+3. **Remote MQTT Server Development (Dummy Data):** The laptop's Mosquitto broker is accessed through a Pinggy Reverse TCP Tunnel, using PowerShell as the remote test publisher.
+
+The latest reported local database checkpoint contains **50 telemetry messages, 100 sensor readings, and 5 stations**. These are previously reported test figures, not fresh tests of the GitHub package.
+
+### Limitations
+
+Physical sensors, cellular SIM800L connectivity, ESP32 integration, TLS for public MQTT connections, automatic tunnel recovery, and deployment to a BRIN server remain unverified. The remote server example configuration has not been retested.
+
+**Documentation:**  
+[View IoT Communication Gateway](IoT-Communication-Gateway/README.en.md)
+
+---
+
 ## Project Relationship
 
-Both projects contribute to the planned Fixed Station IoT system.
+These projects contribute to the planned Fixed Station IoT system.
 
-The SIM800L Gateway Carrier Board focuses on the hardware interface for cellular communication, while the Fixed Station Gateway Backend handles telemetry ingestion, database storage, and monitoring.
+The SIM800L Gateway Carrier Board focuses on cellular hardware interface design. Fixed Station Gateway Backend handles telemetry ingestion, database storage, and monitoring. IoT Communication Gateway documents incremental tests with dummy data, a physical ESP8266, and remote broker access through a temporary tunnel.
 
 The planned system architecture is:
 
