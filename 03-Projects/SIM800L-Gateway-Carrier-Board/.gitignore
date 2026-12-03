@@ -1,0 +1,11 @@
+# KiCad local preferences and generated files
+*.kicad_prl
+*-backups/
+*-rescue.*
+*.lck
+*.kicad_sch-bak
+*.kicad_pcb-bak
+*.kicad_pro-bak
+# Fabrication exports are intentionally not part of the V0.2 prototype publication
+Gerber-and-Drill/
+manufacturing/

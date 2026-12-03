@@ -12,7 +12,7 @@ Proyek-proyek yang didokumentasikan mencakup perancangan rangkaian elektronika, 
 | No. | Proyek | Kategori | Status Pengembangan |
 |:---:|:---|:---|:---|
 | 01 | [Fixed Station Gateway Backend](Fixed-Station-Gateway-Backend/README.md) | Backend IoT & Pengolahan Data | Prototipe Lokal |
-| 02 | SIM800L Gateway Carrier Board | Desain PCB & Komunikasi IoT | Prototipe PCB V0.2 |
+| 02 | [SIM800L Gateway Carrier Board](SIM800L-Gateway-Carrier-Board/README.md) | Desain PCB & Komunikasi IoT | Prototipe PCB V0.2 |
 | 03 | [IoT Communication Gateway](IoT-Communication-Gateway/README.md) | Embedded IoT, MQTT & Telemetri Dummy | Prototipe teruji bertahap |
 
 ---
@@ -91,7 +91,8 @@ PCB masih dalam tahap pengembangan. Verifikasi *pinout* modem, validasi kelistri
 
 PCB ini bukan rancangan akhir PCB Fixed Station.
 
-Tautan dokumentasi proyek akan ditambahkan setelah berkas proyek tersebut tersedia di repository.
+**Dokumentasi:**  
+[Lihat SIM800L Gateway Carrier Board V0.2](SIM800L-Gateway-Carrier-Board/README.md)
 
 ---
 

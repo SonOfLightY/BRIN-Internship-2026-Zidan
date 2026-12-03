@@ -12,7 +12,7 @@ The projects cover electronic circuit design, embedded systems, IoT communicatio
 | No. | Project | Category | Development Status |
 |:---:|:---|:---|:---|
 | 01 | [Fixed Station Gateway Backend](Fixed-Station-Gateway-Backend/README.en.md) | IoT Backend & Data Processing | Local Prototype |
-| 02 | SIM800L Gateway Carrier Board | PCB Design & IoT Communication | PCB Prototype V0.2 |
+| 02 | [SIM800L Gateway Carrier Board](SIM800L-Gateway-Carrier-Board/README.en.md) | PCB Design & IoT Communication | PCB Prototype V0.2 |
 | 03 | [IoT Communication Gateway](IoT-Communication-Gateway/README.en.md) | Embedded IoT, MQTT & Dummy Telemetry | Incrementally tested prototype |
 
 ---
@@ -91,7 +91,8 @@ The PCB remains under development. Modem pinout verification, electrical validat
 
 The board is not the final Fixed Station PCB.
 
-The project documentation link will be added once the project files are available in the repository.
+**Documentation:**  
+[View SIM800L Gateway Carrier Board V0.2](SIM800L-Gateway-Carrier-Board/README.en.md)
 
 ---
 
