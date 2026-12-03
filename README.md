@@ -29,7 +29,7 @@
 
 Halo! Saya **Zidan Fadil Yahya**. Repository ini merupakan dokumentasi **pembelajaran, eksperimen, dan latihan pribadi** selama mengikuti program pemagangan di lingkungan **Badan Riset dan Inovasi Nasional (BRIN)**, **KST Serpong**, dengan fokus pada pengolahan data untuk **IoT Dashboard Digital**.
 
-Dokumentasi disusun secara bertahap agar proses belajar, pemahaman teknis, kendala, pengujian, dan perbaikan dapat ditelusuri serta dipelajari kembali.
+Dokumentasi disusun secara bertahap agar proses belajar, pemahaman teknis, kendala, pengujian, dan perbaikan dapat ditelusuri serta dipelajari kembali. Kegiatannya mencakup pembelajaran KiCad, perancangan schematic dan PCB, serta pengembangan prototipe komunikasi dan monitoring data IoT.
 
 > **Catatan publikasi:** Ini merupakan portofolio pribadi, **bukan repository resmi BRIN**. Materi internal, source code atau data milik lembaga yang tidak diizinkan untuk dibagikan, dokumen perjanjian, informasi rahasia, dan hasil pekerjaan yang belum mendapat izin **tidak boleh dipublikasikan**. Repository ini bersifat **public**; hanya materi yang layak dan diizinkan untuk publikasi yang seharusnya dimasukkan.
 
@@ -64,15 +64,27 @@ Dokumentasi disusun secara bertahap agar proses belajar, pemahaman teknis, kenda
 
 | Topik | Dokumentasi | Status |
 | :-- | :-- | :-- |
-| KiCad — LDR & LM393, schematic dan PCB | [Buka catatan](02-Learning-Notes/KiCad-PCB/README.md) | 📝 Draft — perlu verifikasi dan pelengkapan |
+| KiCad Beginner — LDR dan LM393, schematic dan PCB | [Buka catatan](02-Learning-Notes/KiCad-PCB/Beginner/README.md) | ERC dan DRC lulus; pengujian fisik belum dibuktikan |
+| KiCad Advanced — ESP32-S3, HX711, HC-SR04, dan OLED | [Buka catatan](02-Learning-Notes/KiCad-PCB/Advanced/README.md) | ERC dan DRC lulus; pengujian fisik belum dibuktikan |
+| SIM800L Gateway Carrier Board V0.2 | [Buka proyek](03-Projects/SIM800L-Gateway-Carrier-Board/README.md) | Desain digital dan DRC selesai; validasi hardware tertunda |
+
+Indeks lengkap materi KiCad tersedia di [KiCad — Schematic & PCB](02-Learning-Notes/KiCad-PCB/README.md).
 
 ### 02 · IoT & Pengolahan Data
 
-Catatan pembelajaran khusus pada bagian ini akan ditambahkan secara bertahap. Sementara itu, implementasi prototipe backend tersedia pada [Fixed Station Gateway Backend](03-Projects/Fixed-Station-Gateway-Backend/README.md).
+Pengembangan **IoT Communication Gateway** dilakukan bertahap. Tahap awal menggunakan publisher Python dan data dummy; tahap berikutnya menggunakan ESP8266 fisik dengan nilai sensor simulasi; tahap remote menguji MQTT melalui tunnel publik menuju broker lokal.
+
+| Tahap | Dokumentasi | Fokus |
+| :-- | :-- | :-- |
+| 01 — IoT Backend Development (Dummy Data) | [Buka dokumentasi](03-Projects/IoT-Communication-Gateway/01-IoT-Backend-Development/README.md) | MQTT, Python subscriber, PostgreSQL, dan Grafana |
+| 02 — ESP8266 MQTT Telemetry Integration | [Buka dokumentasi](03-Projects/IoT-Communication-Gateway/02-ESP8266-MQTT-Telemetry/README.md) | Wemos D1 Mini, Wi-Fi, MQTT QoS 1, dan penyimpanan sequence LittleFS |
+| 03 — Remote MQTT Server Development (Dummy Data) | [Buka dokumentasi](03-Projects/IoT-Communication-Gateway/03-Remote-MQTT-Server/README.md) | Mosquitto, autentikasi/ACL, dan Pinggy reverse TCP tunnel |
+
+Arsitektur serta hubungan antartahap dijelaskan di [IoT Communication Gateway](03-Projects/IoT-Communication-Gateway/README.md). Implementasi backend yang digunakan bersama tetap berada di [Fixed Station Gateway Backend](03-Projects/Fixed-Station-Gateway-Backend/README.md), tanpa duplikasi source code.
 
 ### 03 · Embedded Systems & Pemrograman
 
-Belum ada catatan pembelajaran publik yang ditambahkan pada kategori ini.
+Implementasi firmware **Wemos D1 Mini (ESP8266) v0.6.0** tersedia pada [ESP8266 MQTT Telemetry Integration](03-Projects/IoT-Communication-Gateway/02-ESP8266-MQTT-Telemetry/README.md). Pengembangan mencakup koneksi Wi-Fi, sinkronisasi NTP, pengiriman JSON melalui MQTT, pemantauan PUBACK, serta penyimpanan sequence dengan LittleFS. Perangkat ESP8266 telah digunakan pada pengujian, sedangkan nilai sensornya masih berupa **dummy data**.
 
 > Indeks pembelajaran diperbarui sesuai materi yang benar-benar telah dipelajari dan layak dipublikasikan.
 
@@ -82,9 +94,13 @@ Dokumentasi proyek berada di [03 — Projects](03-Projects/README.md).
 
 | Proyek | Ringkasan | Status |
 | :-- | :-- | :-- |
-| [Fixed Station Gateway Backend](03-Projects/Fixed-Station-Gateway-Backend/README.md) | Prototipe backend IoT lokal dengan Python, MQTT, PostgreSQL, dan Grafana; menggunakan data telemetri simulasi | Prototipe lokal — pengembangan berlanjut |
+| [Fixed Station Gateway Backend](03-Projects/Fixed-Station-Gateway-Backend/README.md) | Prototipe backend IoT lokal menggunakan Python, MQTT, PostgreSQL, dan dashboard Grafana 12 panel dengan telemetri simulasi | Prototipe backend lokal; bukan implementasi Fixed Station penuh |
+| [IoT Communication Gateway](03-Projects/IoT-Communication-Gateway/README.md) | Dokumentasi tiga tahap: backend dummy, integrasi ESP8266, dan remote MQTT server berbasis laptop | Prototipe tervalidasi pada skenario pengujian yang didokumentasikan; belum menggunakan SIM800L fisik |
+| [SIM800L Gateway Carrier Board V0.2](03-Projects/SIM800L-Gateway-Carrier-Board/README.md) | Desain schematic dan PCB KiCad untuk modul SIM800L EVB dengan ESP eksternal, sakelar eksternal, dan test point | Prototype digital; DRC lulus, fabrikasi dan pengujian hardware belum dilakukan |
 
-Implementasi fisik ESP32, SIM800L, dan sensor belum divalidasi secara *end-to-end* sebagai bagian dari sistem backend tersebut.
+**Batas cakupan:** Integrasi sensor aktual, ESP32 dengan modem SIM800L fisik, koneksi seluler melalui SIM800L, serta penerapan penuh pada sistem Fixed Station belum dibuktikan secara *end-to-end*. Pengujian remote MQTT menggunakan publisher berbasis PowerShell dan tunnel publik; pengujian ESP8266 menggunakan data sensor simulasi. Desain PCB SIM800L belum difabrikasi atau diuji secara fisik.
+
+*Pembaruan dokumentasi: 3 Desember 2026.*
 
 ## 📆 Log Aktivitas
 
