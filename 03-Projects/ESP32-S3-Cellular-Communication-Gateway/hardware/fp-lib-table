@@ -1,0 +1,4 @@
+(fp_lib_table
+  (version 7)
+  (lib (name "BRIN_Custom") (type "KiCad") (uri "${KIPRJMOD}/libraries/BRIN_Custom.pretty") (options "") (descr "Project-local custom footprints"))
+)

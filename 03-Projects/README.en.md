@@ -14,6 +14,7 @@ The projects cover electronic circuit design, embedded systems, IoT communicatio
 | 01 | [Fixed Station Gateway Backend](Fixed-Station-Gateway-Backend/README.en.md) | IoT Backend & Data Processing | Local Prototype |
 | 02 | [SIM800L Gateway Carrier Board](SIM800L-Gateway-Carrier-Board/README.en.md) | PCB Design & IoT Communication | PCB Prototype V0.2 |
 | 03 | [IoT Communication Gateway](IoT-Communication-Gateway/README.en.md) | Embedded IoT, MQTT & Dummy Telemetry | Incrementally tested prototype |
+| 04 | [ESP32-S3 Cellular Communication Gateway V0.3](ESP32-S3-Cellular-Communication-Gateway/README.md) | Embedded Systems & PCB Design | Pre-Fabrication - Design Review |
 
 ---
 
@@ -119,6 +120,27 @@ Physical sensors, ESP32 integration, TLS for public MQTT connections, automatic 
 
 **Documentation:**  
 [View IoT Communication Gateway](IoT-Communication-Gateway/README.en.md)
+
+---
+
+## 04. ESP32-S3 Cellular Communication Gateway V0.3
+
+**Category:** Embedded Systems, PCB Design & IoT Communication
+**Hardware revision:** V0.3
+**Status:** Pre-fabrication prototype - ready for design review
+
+### Overview
+
+An experimental hardware platform based on the ESP32-S3 DevKitC-1 and SIM800L EVB V2.2. The KiCad 10 design includes a 120 x 90 mm two-layer PCB, input power protection, MOSFET-controlled modem power, UART interfaces, an I2C OLED, status LEDs, and diagnostic test points.
+
+The schematic, PCB, custom libraries, screenshots, hardware specifications, and design-review checklist are included as the V0.3 baseline.
+
+### Validation Limitations
+
+The PCB has not been fabricated, assembled, or physically tested. KiCad library verification and final ERC/DRC remain pending. Modem UART mapping, electrical compatibility, and mechanical fit require further review before fabrication.
+
+**Documentation:**
+[View ESP32-S3 Cellular Communication Gateway V0.3](ESP32-S3-Cellular-Communication-Gateway/README.md)
 
 ---
 

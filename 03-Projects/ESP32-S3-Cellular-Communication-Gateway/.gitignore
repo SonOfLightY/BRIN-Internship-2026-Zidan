@@ -1,0 +1,31 @@
+# KiCad per-user settings, locks and transient autosaves
+*.kicad_prl
+*.lck
+~*.lck
+*-backups/
+*-cache.lib
+*-rescue.lib
+*.bak
+*.tmp
+*.autosave
+*.kicad_sch-bak
+*.kicad_pcb-bak
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Fabrication exports are intentionally excluded from this review baseline
+*.gbr
+*.gbrjob
+*.drl
+*.rpt
+
+# Never publish local credentials or secrets
+.env
+.env.*
+secrets.h
+*.pem
+*.key

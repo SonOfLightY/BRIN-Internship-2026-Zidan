@@ -14,6 +14,7 @@ Proyek-proyek yang didokumentasikan mencakup perancangan rangkaian elektronika, 
 | 01 | [Fixed Station Gateway Backend](Fixed-Station-Gateway-Backend/README.md) | Backend IoT & Pengolahan Data | Prototipe Lokal |
 | 02 | [SIM800L Gateway Carrier Board](SIM800L-Gateway-Carrier-Board/README.md) | Desain PCB & Komunikasi IoT | Prototipe PCB V0.2 |
 | 03 | [IoT Communication Gateway](IoT-Communication-Gateway/README.md) | Embedded IoT, MQTT & Telemetri Dummy | Prototipe teruji bertahap |
+| 04 | [ESP32-S3 Cellular Communication Gateway V0.3](ESP32-S3-Cellular-Communication-Gateway/README.md) | Embedded Systems & Desain PCB | Prototipe Pra-Fabrikasi - Design Review |
 
 ---
 
@@ -119,6 +120,27 @@ Sensor fisik, integrasi ESP32, TLS untuk endpoint MQTT publik, pemulihan tunnel 
 
 **Dokumentasi:**  
 [Lihat IoT Communication Gateway](IoT-Communication-Gateway/README.md)
+
+---
+
+## 04. ESP32-S3 Cellular Communication Gateway V0.3
+
+**Kategori:** Embedded Systems, Desain PCB & Komunikasi IoT
+**Versi:** V0.3
+**Status:** Prototipe pra-fabrikasi - siap untuk evaluasi desain
+
+### Gambaran Umum
+
+Platform hardware eksperimen berbasis ESP32-S3 DevKitC-1 dan SIM800L EVB V2.2. Rancangan KiCad 10 mencakup PCB dua lapis berukuran 120 x 90 mm, proteksi input daya, pengendalian daya modem menggunakan MOSFET, antarmuka UART, OLED I2C, indikator LED, dan titik pengujian diagnostik.
+
+File schematic, PCB, custom library, screenshot, spesifikasi hardware, dan checklist evaluasi telah disiapkan sebagai baseline V0.3.
+
+### Batasan Validasi
+
+PCB belum difabrikasi, dirakit, ataupun diuji secara fisik. Pemeriksaan library dalam KiCad dan ERC/DRC final masih tertunda. Pemetaan UART modem, kompatibilitas kelistrikan, dan aspek mekanis masih memerlukan evaluasi sebelum fabrikasi.
+
+**Dokumentasi:**
+[Lihat ESP32-S3 Cellular Communication Gateway V0.3](ESP32-S3-Cellular-Communication-Gateway/README.md)
 
 ---
 
