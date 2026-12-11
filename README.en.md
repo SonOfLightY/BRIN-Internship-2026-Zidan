@@ -67,24 +67,28 @@ The documentation is organized incrementally so that learning progress, technica
 | KiCad Beginner — LDR and LM393 schematic and PCB | [View notes](02-Learning-Notes/KiCad-PCB/Beginner/README.en.md) | ERC and DRC passed; physical testing not demonstrated |
 | KiCad Advanced — ESP32-S3, HX711, HC-SR04, and OLED | [View notes](02-Learning-Notes/KiCad-PCB/Advanced/README.en.md) | ERC and DRC passed; physical testing not demonstrated |
 | SIM800L Gateway Carrier Board V0.2 | [View project](03-Projects/SIM800L-Gateway-Carrier-Board/README.en.md) | Digital design and DRC completed; hardware validation pending |
+| ESP32-S3 Cellular Communication Gateway V0.3 | [View project](03-Projects/ESP32-S3-Cellular-Communication-Gateway/README.md) | Two-layer schematic and PCB baseline; KiCad library checks and final ERC/DRC pending |
 
 The complete KiCad learning index is available at [KiCad — Schematic & PCB](02-Learning-Notes/KiCad-PCB/README.en.md).
 
 ### 02 · IoT & Data Processing
 
-**IoT Communication Gateway** development progressed in stages. The first stage used a Python publisher and dummy data; the next used a physical ESP8266 with simulated sensor values; the remote stage tested MQTT through a public tunnel to a local broker.
+**IoT Communication Gateway** development is documented in four stages: local backend testing with dummy data, physical ESP8266 telemetry over Wi-Fi, cross-network MQTT testing through a Pinggy Reverse TCP Tunnel with a PowerShell publisher, and cellular communication testing using a teammate's physical SIM800L modem. Sensor values throughout these tests remained **dummy data**.
 
 | Stage | Documentation | Focus |
 | :-- | :-- | :-- |
 | 01 — IoT Backend Development (Dummy Data) | [View documentation](03-Projects/IoT-Communication-Gateway/01-IoT-Backend-Development/README.en.md) | MQTT, Python subscriber, PostgreSQL, and Grafana |
 | 02 — ESP8266 MQTT Telemetry Integration | [View documentation](03-Projects/IoT-Communication-Gateway/02-ESP8266-MQTT-Telemetry/README.en.md) | Wemos D1 Mini, Wi-Fi, MQTT QoS 1, and LittleFS sequence persistence |
 | 03 — Remote MQTT Server Development (Dummy Data) | [View documentation](03-Projects/IoT-Communication-Gateway/03-Remote-MQTT-Server/README.en.md) | Mosquitto, authentication/ACL, and Pinggy reverse TCP tunnel |
+| 04 — SIM800L Cellular MQTT Integration (Dummy Data) | [View stage 04 documentation](03-Projects/IoT-Communication-Gateway/README.en.md) | Physical SIM800L modem over cellular data to MQTT, PostgreSQL, and Grafana |
 
-The architecture and relationships between stages are documented in [IoT Communication Gateway](03-Projects/IoT-Communication-Gateway/README.en.md). The shared backend implementation remains in [Fixed Station Gateway Backend](03-Projects/Fixed-Station-Gateway-Backend/README.en.md), without duplicating the source code.
+The architecture and relationships between stages are documented in [IoT Communication Gateway](03-Projects/IoT-Communication-Gateway/README.en.md). The shared backend implementation remains in [Fixed Station Gateway Backend](03-Projects/Fixed-Station-Gateway-Backend/README.en.md), without duplicating the source code. During the **December 1, 2026** physical SIM800L session, **19 messages and 38 sensor readings** were stored, while two conflicting `message_id` values were rejected. The cumulative database checkpoint reached **69 messages, 138 readings, and 5 stations**. These are historical test results, not a general network-performance benchmark.
 
 ### 03 · Embedded Systems & Programming
 
 The **Wemos D1 Mini (ESP8266) v0.6.0** firmware is documented in [ESP8266 MQTT Telemetry Integration](03-Projects/IoT-Communication-Gateway/02-ESP8266-MQTT-Telemetry/README.en.md). Development includes Wi-Fi connectivity, NTP time synchronization, MQTT JSON publishing, PUBACK monitoring, and sequence persistence using LittleFS. The ESP8266 hardware was used in testing, while sensor measurements remained **dummy data**.
+
+The **ESP32-S3 Cellular Communication Gateway V0.3** is available as a [KiCad hardware-design project](03-Projects/ESP32-S3-Cellular-Communication-Gateway/README.md). It is a design baseline, not completed ESP32-S3 firmware or evidence of physical hardware validation.
 
 > The learning index is updated as work is completed and deemed appropriate for public documentation.
 
@@ -95,12 +99,13 @@ Project documentation is organized under [03 — Projects](03-Projects/README.en
 | Project | Summary | Status |
 | :-- | :-- | :-- |
 | [Fixed Station Gateway Backend](03-Projects/Fixed-Station-Gateway-Backend/README.en.md) | Local IoT backend prototype using Python, MQTT, PostgreSQL, and a 12-panel Grafana dashboard with simulated telemetry | Local backend prototype; not a complete Fixed Station implementation |
-| [IoT Communication Gateway](03-Projects/IoT-Communication-Gateway/README.en.md) | Three development stages: dummy-data backend, ESP8266 integration, and a laptop-based remote MQTT server | Prototype validated in documented test scenarios; no physical SIM800L integration |
+| [IoT Communication Gateway](03-Projects/IoT-Communication-Gateway/README.en.md) | Four stages: dummy-data backend, ESP8266 over Wi-Fi, PowerShell-based remote MQTT, and physical SIM800L cellular tests | Dummy SIM800L telemetry reached the backend, PostgreSQL, and Grafana; not a final system validation |
 | [SIM800L Gateway Carrier Board V0.2](03-Projects/SIM800L-Gateway-Carrier-Board/README.en.md) | KiCad schematic and PCB for a SIM800L EVB module, external ESP, external power switch, and test points | Digital prototype; DRC passed, fabrication and physical testing pending |
+| [ESP32-S3 Cellular Communication Gateway V0.3](03-Projects/ESP32-S3-Cellular-Communication-Gateway/README.md) | KiCad 10 schematic and 120 × 90 mm two-layer PCB with ESP32-S3, SIM800L, input protection, OLED, UART, and diagnostics | Pre-fabrication design-review baseline; library checks and final ERC/DRC not yet reverified |
 
-**Scope limitations:** Real sensor integration, an ESP32 connected to a physical SIM800L modem, cellular connectivity using SIM800L, and full Fixed Station deployment have not been demonstrated *end-to-end*. Remote MQTT tests used a PowerShell publisher and public tunnel; ESP8266 tests used simulated sensor data. The SIM800L PCB has not been fabricated or tested physically.
+**Scope limitations:** Cellular communication was tested using a **teammate's physical SIM800L modem**, not either of the self-designed V0.2 or V0.3 PCBs, which have not been fabricated or physically tested. ESP8266 and SIM800L telemetry still used simulated sensor values. Real sensor integration, final ESP32-S3 firmware, physical PCB validation, end-to-end TLS, and full Fixed Station deployment have not been demonstrated in these milestones. The ESP32-S3 V0.3 design still requires KiCad library verification, final ERC/DRC, and mentor review before fabrication.
 
-*Documentation updated: December 3, 2026.*
+*Documentation updated: December 11, 2026.*
 
 ## 📆 Activity Logs
 
