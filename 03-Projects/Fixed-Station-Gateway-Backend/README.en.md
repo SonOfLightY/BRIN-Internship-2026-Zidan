@@ -11,7 +11,7 @@
 
 This project develops a local backend for simulated Fixed Station telemetry. A Python publisher sends dummy sensor readings over MQTT to Eclipse Mosquitto. A Python subscriber validates messages, writes them to PostgreSQL, and acknowledges MQTT messages after the storage operation succeeds or the message is intentionally rejected. Grafana reads the stored telemetry through a separate read-only database account.
 
-The current integration is **software-based and local**. Physical sensors, ESP32, SIM800L, cellular connectivity, and production deployment have **not** been demonstrated by the source files in this repository.
+The **source code in this repository snapshot** documents a local backend and Python dummy publisher; the source files alone do not establish physical sensor, ESP32, or modem integration. However, the **same local backend** was later used in a separate **December 1, 2026** test receiving dummy telemetry from a **teammate’s physical SIM800L modem** via cellular connectivity and a Pinggy tunnel. Full Fixed Station integration and production deployment have not been demonstrated.
 
 ## Current architecture
 
@@ -23,7 +23,7 @@ flowchart LR
     D -->|Read-only queries| E[Grafana Dashboard]
 ```
 
-The planned future path replaces the dummy publisher with physical sensors, an ESP controller, and SIM800L cellular connectivity. That path is not a tested feature of this release.
+Later development replaced the Python dummy publisher with an ESP8266 for Wi-Fi testing and, in a separate milestone, a teammate’s physical SIM800L modem for dummy-data cellular testing. This diagram continues to represent the **November 26 local backend checkpoint**, not every later test configuration.
 
 ## Development status
 
@@ -35,7 +35,8 @@ The planned future path replaces the dummy publisher with physical sensors, an E
 | Retry and manual QoS 1 acknowledgement | Implemented | `database_retry.py`, `mqtt_ingestion.py` |
 | Grafana monitoring dashboard | Implemented | 12-panel versioned JSON; checksum verified |
 | Database and MQTT failure-recovery testing | Previously reported | See `docs/testing.md`; not rerun during documentation review |
-| Physical gateway / SIM800L / production deployment | Planned | Not included in current code |
+| Physical SIM800L cellular test | Reported in a separate milestone | Teammate’s modem; dummy data into the same backend, Dec 1, 2026; [Stage 04 details](../IoT-Communication-Gateway/README.en.md#sim800l-cellular-mqtt) |
+| Physical sensors / final ESP32 / production deployment | Not validated | Not established by this backend snapshot |
 
 **Important:** an MQTT publisher acknowledgement confirms broker acceptance at the MQTT protocol level; it does not confirm successful PostgreSQL storage. Subscriber logs and database checks are needed for end-to-end confirmation. A publisher sequence number can advance before a publish succeeds.
 
@@ -140,6 +141,12 @@ The [Grafana dashboard export](grafana/dashboards/fixed_station_monitoring.json)
 
 See [Grafana dashboard and recovery](docs/grafana.md). A sample data-source provisioning template is included but its automated provisioning has **not** been independently validated in this archive.
 
+## Later Physical SIM800L Test Milestone (December 1, 2026)
+
+In subsequent testing outside this backend source checkpoint, dummy telemetry from a **teammate’s physical SIM800L modem** passed through GPRS/Internet → Pinggy reverse TCP tunnel → Mosquitto → Python subscriber → PostgreSQL → Grafana. The same backend and existing database schema were reused. The historical physical-session result was **19 stored messages and 38 readings**, bringing the cumulative database checkpoint to **69 messages / 138 readings / 5 stations**. The backend rejected **2 Message ID conflicts**; not all attempts succeeded.
+
+See [Stage 04 — SIM800L Cellular MQTT](../IoT-Communication-Gateway/README.en.md#sim800l-cellular-mqtt) and [backend testing notes](docs/testing.md) for test-session separation and validation limits. The modem firmware, teammate-owned source, and a fabricated carrier PCB are not part of this backend snapshot.
+
 ## Further documentation
 
 - [Architecture and message lifecycle](docs/architecture.md)
@@ -156,7 +163,7 @@ See [Grafana dashboard and recovery](docs/grafana.md). A sample data-source prov
 - Database schema and provisioning scripts are not supplied.
 - `fixed_station` and `fixed_station_ingest` are currently required by subscriber startup checks.
 - The persistent MQTT session and DB recovery design were exercised in a previous local test, but broad failure coverage, broker restart behavior, and production durability are not established.
-- Hardware connectivity, cellular networking, physical sensor reading, and deployment are planned.
+- Physical SIM800L cellular connectivity **was reported in a separate dummy-data test using a teammate’s modem**. Real sensors, the self-designed carrier PCB, final ESP32 firmware, and production deployment remain unvalidated.
 
 ## Author and scope
 

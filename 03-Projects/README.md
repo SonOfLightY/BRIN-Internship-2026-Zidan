@@ -54,7 +54,7 @@ Sistem mengintegrasikan:
 
 Backend telah diuji dalam lingkungan pengembangan lokal.
 
-Integrasi dengan ESP32, SIM800L, dan sensor fisik belum diselesaikan. Sistem juga belum diterapkan pada server produksi.
+Integrasi ESP32 dan sensor fisik belum diselesaikan. **Pengujian SIM800L fisik milik rekan tim** kemudian berhasil mengirim data dummy melalui jaringan seluler ke backend lokal yang sama pada 1 Desember 2026; pengujian tersebut terpisah dari implementasi source backend awal dan belum merupakan deployment produksi. Lihat [milestone SIM800L](IoT-Communication-Gateway/README.md#sim800l-cellular-mqtt).
 
 **Dokumentasi:**  
 [Lihat Dokumentasi Fixed Station Gateway Backend](Fixed-Station-Gateway-Backend/README.md)
@@ -104,17 +104,18 @@ PCB ini bukan rancangan akhir PCB Fixed Station.
 
 ### Gambaran Umum
 
-Dokumentasi ini menghubungkan tiga tahap pekerjaan yang saling berkaitan, tanpa menduplikasi source backend:
+Dokumentasi ini menghubungkan empat tahap pekerjaan yang saling berkaitan, tanpa menduplikasi source backend:
 
 1. **IoT Backend Development (Dummy Data):** Python dummy publisher → Mosquitto → Python subscriber → PostgreSQL → Grafana.
 2. **ESP8266 MQTT Telemetry Integration:** Wemos D1 Mini menggunakan Wi-Fi, NTP, MQTT QoS 1, dan LittleFS untuk mengirim nilai sensor simulasi ke backend yang sama.
-3. **Remote MQTT Server Development (Dummy Data):** Mosquitto pada laptop diakses melalui Pinggy Reverse TCP Tunnel; pengujian publisher remote menggunakan PowerShell.
+3. **Remote MQTT Server Development (Dummy Data):** Mosquitto pada laptop diakses melalui Pinggy Reverse TCP Tunnel; pengujian publisher remote menggunakan PowerShell pada pagi 1 Desember.
+4. **SIM800L Cellular MQTT Integration (Dummy Data):** Modem SIM800L fisik milik rekan tim mengirim telemetri dummy melalui jaringan seluler ke backend yang sama pada siang 1 Desember. [Hasil Tahap 04](IoT-Communication-Gateway/README.md#sim800l-cellular-mqtt).
 
-Pengujian terakhir yang dilaporkan mencatat total **50 pesan telemetri, 100 pembacaan sensor, dan 5 station** pada database lokal. Angka ini merupakan catatan hasil pengujian sebelumnya, bukan hasil pengujian ulang paket GitHub.
+Checkpoint **remote PowerShell pagi** adalah **50 pesan telemetri / 100 readings / 5 station**. Setelah pengujian **modem SIM800L fisik siang**, checkpoint historis menjadi **69 pesan / 138 readings / 5 station**: terdapat tambahan 19 pesan dan 38 readings yang tersimpan. Ini merupakan hasil pengujian terdokumentasi, bukan pengujian ulang paket GitHub. Backup/restore setelah sesi fisik belum terkonfirmasi.
 
 ### Batasan
 
-Sensor fisik, modem SIM800L melalui jaringan seluler, integrasi ESP32, TLS untuk endpoint MQTT publik, pemulihan tunnel otomatis, dan deployment server BRIN belum diverifikasi. Konfigurasi contoh Remote MQTT Server juga belum diuji ulang.
+Sensor fisik, integrasi ESP32, TLS untuk endpoint MQTT publik, pemulihan tunnel otomatis, dan deployment server BRIN belum diverifikasi. Pengujian SIM800L fisik dilakukan dengan **modem rekan tim**, bukan menggunakan PCB carrier V0.2 hasil fabrikasi sendiri. Konfigurasi contoh Remote MQTT Server juga belum diuji ulang.
 
 **Dokumentasi:**  
 [Lihat IoT Communication Gateway](IoT-Communication-Gateway/README.md)
@@ -154,7 +155,7 @@ Database PostgreSQL
 Dashboard Grafana
 ```
 
-Alur komunikasi menyeluruh dari perangkat keras hingga backend masih menjadi target pengembangan dan belum diverifikasi secara *end-to-end*.
+Pengujian modem SIM800L fisik ke backend dan Grafana pernah berhasil pada sesi 1 Desember 2026 dengan **data dummy**. Integrasi menyeluruh mulai dari **sensor fisik, ESP32, dan PCB carrier rancangan sendiri** tetap belum divalidasi end-to-end.
 
 ---
 

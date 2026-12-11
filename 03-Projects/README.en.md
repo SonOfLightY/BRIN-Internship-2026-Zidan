@@ -54,7 +54,7 @@ The system integrates:
 
 The backend has been tested in a local development environment.
 
-Physical ESP32, SIM800L, and sensor integration have not yet been completed. The system has not been deployed to a production server.
+Physical ESP32 and real-sensor integration remain incomplete. A subsequent test on December 1, 2026, reported **dummy telemetry from a teammate’s physical SIM800L modem** reaching the same local backend over a cellular network. This is separate from the original backend source checkpoint and does not constitute production deployment. See the [SIM800L milestone](IoT-Communication-Gateway/README.en.md#sim800l-cellular-mqtt).
 
 **Documentation:**  
 [View Fixed Station Gateway Backend](Fixed-Station-Gateway-Backend/README.en.md)
@@ -104,17 +104,18 @@ The board is not the final Fixed Station PCB.
 
 ### Overview
 
-This documentation connects three related development stages without duplicating backend source code:
+This documentation connects four related development stages without duplicating backend source code:
 
 1. **IoT Backend Development (Dummy Data):** Python dummy publisher → Mosquitto → Python subscriber → PostgreSQL → Grafana.
 2. **ESP8266 MQTT Telemetry Integration:** Wemos D1 Mini uses Wi-Fi, NTP, MQTT QoS 1, and LittleFS to send simulated sensor readings to the same backend.
-3. **Remote MQTT Server Development (Dummy Data):** The laptop's Mosquitto broker is accessed through a Pinggy Reverse TCP Tunnel, using PowerShell as the remote test publisher.
+3. **Remote MQTT Server Development (Dummy Data):** The laptop’s Mosquitto broker is accessed through a Pinggy Reverse TCP Tunnel, using PowerShell as the remote test publisher on the morning of December 1.
+4. **SIM800L Cellular MQTT Integration (Dummy Data):** A teammate’s physical SIM800L modem sent dummy telemetry over the cellular network to the same backend on the afternoon of December 1. [Stage 04 results](IoT-Communication-Gateway/README.en.md#sim800l-cellular-mqtt).
 
-The latest reported local database checkpoint contains **50 telemetry messages, 100 sensor readings, and 5 stations**. These are previously reported test figures, not fresh tests of the GitHub package.
+The **morning PowerShell remote-test checkpoint** was **50 telemetry messages / 100 readings / 5 stations**. After the **afternoon physical SIM800L test**, the historical checkpoint reached **69 messages / 138 readings / 5 stations**, including 19 additional stored messages and 38 readings. These figures were previously reported, not freshly tested on the GitHub package. A post-physical-test database backup/restore has not been confirmed.
 
 ### Limitations
 
-Physical sensors, cellular SIM800L connectivity, ESP32 integration, TLS for public MQTT connections, automatic tunnel recovery, and deployment to a BRIN server remain unverified. The remote server example configuration has not been retested.
+Physical sensors, ESP32 integration, TLS for public MQTT connections, automatic tunnel recovery, and deployment to a BRIN server remain unverified. The physical SIM800L test used a **teammate’s modem**, not the self-designed V0.2 carrier PCB. The remote server example configuration has not been retested.
 
 **Documentation:**  
 [View IoT Communication Gateway](IoT-Communication-Gateway/README.en.md)
@@ -125,7 +126,7 @@ Physical sensors, cellular SIM800L connectivity, ESP32 integration, TLS for publ
 
 These projects contribute to the planned Fixed Station IoT system.
 
-The SIM800L Gateway Carrier Board focuses on cellular hardware interface design. Fixed Station Gateway Backend handles telemetry ingestion, database storage, and monitoring. IoT Communication Gateway documents incremental tests with dummy data, a physical ESP8266, and remote broker access through a temporary tunnel.
+The SIM800L Gateway Carrier Board focuses on cellular hardware interface design. Fixed Station Gateway Backend handles telemetry ingestion, database storage, and monitoring. IoT Communication Gateway documents incremental tests with dummy data, a physical ESP8266, PowerShell access through a temporary tunnel, and a teammate’s physical SIM800L over a cellular network.
 
 The planned system architecture is:
 
@@ -154,7 +155,7 @@ PostgreSQL Database
 Grafana Dashboard
 ```
 
-The complete hardware-to-backend communication flow is a development objective and has not yet been validated end-to-end.
+A physical SIM800L-to-backend-to-Grafana path was reported working with **dummy telemetry** on December 1, 2026. The complete path starting at **real sensors and an ESP32 using the self-designed carrier PCB** has not been validated end-to-end.
 
 ---
 
