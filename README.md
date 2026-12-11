@@ -67,24 +67,28 @@ Dokumentasi disusun secara bertahap agar proses belajar, pemahaman teknis, kenda
 | KiCad Beginner — LDR dan LM393, schematic dan PCB | [Buka catatan](02-Learning-Notes/KiCad-PCB/Beginner/README.md) | ERC dan DRC lulus; pengujian fisik belum dibuktikan |
 | KiCad Advanced — ESP32-S3, HX711, HC-SR04, dan OLED | [Buka catatan](02-Learning-Notes/KiCad-PCB/Advanced/README.md) | ERC dan DRC lulus; pengujian fisik belum dibuktikan |
 | SIM800L Gateway Carrier Board V0.2 | [Buka proyek](03-Projects/SIM800L-Gateway-Carrier-Board/README.md) | Desain digital dan DRC selesai; validasi hardware tertunda |
+| ESP32-S3 Cellular Communication Gateway V0.3 | [Buka proyek](03-Projects/ESP32-S3-Cellular-Communication-Gateway/README.md) | Baseline schematic dan PCB dua lapis; pemeriksaan KiCad dan ERC/DRC final tertunda |
 
 Indeks lengkap materi KiCad tersedia di [KiCad — Schematic & PCB](02-Learning-Notes/KiCad-PCB/README.md).
 
 ### 02 · IoT & Pengolahan Data
 
-Pengembangan **IoT Communication Gateway** dilakukan bertahap. Tahap awal menggunakan publisher Python dan data dummy; tahap berikutnya menggunakan ESP8266 fisik dengan nilai sensor simulasi; tahap remote menguji MQTT melalui tunnel publik menuju broker lokal.
+Pengembangan **IoT Communication Gateway** dilakukan dalam empat tahap: backend lokal dengan data dummy, pengiriman telemetri menggunakan ESP8266 fisik melalui Wi-Fi, akses MQTT dari jaringan berbeda melalui Pinggy Reverse TCP Tunnel dengan publisher PowerShell, serta pengujian komunikasi seluler menggunakan modem SIM800L fisik milik rekan tim. Seluruh nilai sensor pada rangkaian pengujian ini masih berupa **dummy data**.
 
 | Tahap | Dokumentasi | Fokus |
 | :-- | :-- | :-- |
 | 01 — IoT Backend Development (Dummy Data) | [Buka dokumentasi](03-Projects/IoT-Communication-Gateway/01-IoT-Backend-Development/README.md) | MQTT, Python subscriber, PostgreSQL, dan Grafana |
 | 02 — ESP8266 MQTT Telemetry Integration | [Buka dokumentasi](03-Projects/IoT-Communication-Gateway/02-ESP8266-MQTT-Telemetry/README.md) | Wemos D1 Mini, Wi-Fi, MQTT QoS 1, dan penyimpanan sequence LittleFS |
 | 03 — Remote MQTT Server Development (Dummy Data) | [Buka dokumentasi](03-Projects/IoT-Communication-Gateway/03-Remote-MQTT-Server/README.md) | Mosquitto, autentikasi/ACL, dan Pinggy reverse TCP tunnel |
+| 04 — SIM800L Cellular MQTT Integration (Dummy Data) | [Buka dokumentasi tahap 04](03-Projects/IoT-Communication-Gateway/README.md) | Modem SIM800L fisik melalui jaringan seluler ke broker MQTT, PostgreSQL, dan Grafana |
 
-Arsitektur serta hubungan antartahap dijelaskan di [IoT Communication Gateway](03-Projects/IoT-Communication-Gateway/README.md). Implementasi backend yang digunakan bersama tetap berada di [Fixed Station Gateway Backend](03-Projects/Fixed-Station-Gateway-Backend/README.md), tanpa duplikasi source code.
+Arsitektur serta hubungan antartahap dijelaskan di [IoT Communication Gateway](03-Projects/IoT-Communication-Gateway/README.md). Implementasi backend yang digunakan bersama tetap berada di [Fixed Station Gateway Backend](03-Projects/Fixed-Station-Gateway-Backend/README.md), tanpa duplikasi source code. Pada sesi SIM800L fisik tanggal **1 Desember 2026**, tercatat **19 pesan tersimpan dan 38 sensor readings**; dua konflik `message_id` ditolak backend. Checkpoint kumulatif seluruh database setelah sesi tersebut adalah **69 pesan, 138 readings, dan 5 station**. Angka-angka tersebut merupakan hasil pengujian historis, bukan pengukuran kinerja jaringan secara menyeluruh.
 
 ### 03 · Embedded Systems & Pemrograman
 
 Implementasi firmware **Wemos D1 Mini (ESP8266) v0.6.0** tersedia pada [ESP8266 MQTT Telemetry Integration](03-Projects/IoT-Communication-Gateway/02-ESP8266-MQTT-Telemetry/README.md). Pengembangan mencakup koneksi Wi-Fi, sinkronisasi NTP, pengiriman JSON melalui MQTT, pemantauan PUBACK, serta penyimpanan sequence dengan LittleFS. Perangkat ESP8266 telah digunakan pada pengujian, sedangkan nilai sensornya masih berupa **dummy data**.
+
+Baseline **ESP32-S3 Cellular Communication Gateway V0.3** juga tersedia sebagai [proyek desain hardware KiCad](03-Projects/ESP32-S3-Cellular-Communication-Gateway/README.md), bukan firmware ESP32-S3 yang sudah selesai atau hasil pengujian hardware fisik.
 
 > Indeks pembelajaran diperbarui sesuai materi yang benar-benar telah dipelajari dan layak dipublikasikan.
 
@@ -95,12 +99,13 @@ Dokumentasi proyek berada di [03 — Projects](03-Projects/README.md).
 | Proyek | Ringkasan | Status |
 | :-- | :-- | :-- |
 | [Fixed Station Gateway Backend](03-Projects/Fixed-Station-Gateway-Backend/README.md) | Prototipe backend IoT lokal menggunakan Python, MQTT, PostgreSQL, dan dashboard Grafana 12 panel dengan telemetri simulasi | Prototipe backend lokal; bukan implementasi Fixed Station penuh |
-| [IoT Communication Gateway](03-Projects/IoT-Communication-Gateway/README.md) | Dokumentasi tiga tahap: backend dummy, integrasi ESP8266, dan remote MQTT server berbasis laptop | Prototipe tervalidasi pada skenario pengujian yang didokumentasikan; belum menggunakan SIM800L fisik |
+| [IoT Communication Gateway](03-Projects/IoT-Communication-Gateway/README.md) | Empat tahap: backend dummy, ESP8266 melalui Wi-Fi, remote MQTT menggunakan PowerShell, dan pengujian SIM800L fisik melalui seluler | Dummy telemetry SIM800L diterima backend, disimpan di PostgreSQL, dan ditampilkan Grafana; bukan validasi sistem final |
 | [SIM800L Gateway Carrier Board V0.2](03-Projects/SIM800L-Gateway-Carrier-Board/README.md) | Desain schematic dan PCB KiCad untuk modul SIM800L EVB dengan ESP eksternal, sakelar eksternal, dan test point | Prototype digital; DRC lulus, fabrikasi dan pengujian hardware belum dilakukan |
+| [ESP32-S3 Cellular Communication Gateway V0.3](03-Projects/ESP32-S3-Cellular-Communication-Gateway/README.md) | Schematic dan PCB KiCad 10 dua lapis berukuran 120 × 90 mm; ESP32-S3, SIM800L, proteksi daya, OLED, UART, dan diagnostik | Baseline pra-fabrikasi untuk design review; library dan ERC/DRC final belum diverifikasi ulang |
 
-**Batas cakupan:** Integrasi sensor aktual, ESP32 dengan modem SIM800L fisik, koneksi seluler melalui SIM800L, serta penerapan penuh pada sistem Fixed Station belum dibuktikan secara *end-to-end*. Pengujian remote MQTT menggunakan publisher berbasis PowerShell dan tunnel publik; pengujian ESP8266 menggunakan data sensor simulasi. Desain PCB SIM800L belum difabrikasi atau diuji secara fisik.
+**Batas cakupan:** Pengujian komunikasi seluler menggunakan **modem SIM800L fisik milik rekan tim**, bukan PCB Carrier Board V0.2 atau PCB Gateway V0.3 hasil fabrikasi sendiri. Pengujian ESP8266 maupun SIM800L masih memakai nilai sensor simulasi. Integrasi sensor aktual, firmware ESP32-S3 final, validasi PCB secara fisik, TLS end-to-end, dan implementasi Fixed Station penuh belum dibuktikan dalam milestone ini. Desain ESP32-S3 V0.3 masih membutuhkan pemeriksaan library, ERC/DRC final, serta evaluasi mentor sebelum fabrikasi.
 
-*Pembaruan dokumentasi: 3 Desember 2026.*
+*Pembaruan dokumentasi: 11 Desember 2026.*
 
 ## 📆 Log Aktivitas
 
