@@ -1,70 +1,100 @@
 # ESP32-S3 Cellular Communication Gateway
 
-**Hardware revision:** V0.3  
-**Status:** Pre-fabrication prototype; ready for design review, **not released for manufacturing**  
-**Design environment:** KiCad 10  
-**Repository:** published as part of a public personal internship portfolio; this is an experimental hardware prototype, not an official BRIN product.
+**Bahasa:** **Bahasa Indonesia** | [English](README.en.md)
 
-![ESP32-S3 Cellular Communication Gateway V0.3 PCB front 3D preview](docs/images/pcb-3d-front.webp)
+**Versi hardware:** V0.3  
+**Status:** Prototipe pra-fabrikasi; siap untuk evaluasi desain, **belum dirilis untuk manufaktur**  
+**Perangkat lunak desain:** KiCad 10  
+**Repository:** bagian dari portofolio magang pribadi yang bersifat publik. Proyek ini merupakan prototipe hardware eksperimental, bukan produk resmi BRIN.
 
-## Overview
+![Pratinjau 3D sisi depan PCB ESP32-S3 Cellular Communication Gateway V0.3](docs/images/pcb-3d-front.webp)
 
-This two-layer carrier PCB is an experimental gateway platform for studying ESP32-S3 control, SIM800L EVB V2.2 cellular communications, switched power, diagnostic access, and a small OLED interface. It is intended for design review, debugging, and subsequent laboratory development. The PCB design has not been fabricated or physically validated.
+## Gambaran Umum
 
-The versioned KiCad files in [`hardware/`](hardware/) are a **copy of the supplied design**. They have not been re-routed, re-annotated, or electrically modified. Library paths were made project-relative in the *copy* to support portability.
+PCB carrier dua lapis ini merupakan platform gateway eksperimental untuk mempelajari pengendalian ESP32-S3, komunikasi seluler SIM800L EVB V2.2, pengaturan daya menggunakan sakelar elektronik, akses diagnostik, dan antarmuka OLED. Proyek ditujukan untuk evaluasi desain, debugging, serta pengembangan laboratorium selanjutnya. PCB belum difabrikasi ataupun divalidasi melalui pengujian fisik.
 
-## Design objectives
+File KiCad pada folder [`hardware/`](hardware/) merupakan **salinan dari rancangan yang telah diberikan**. Schematic dan PCB tidak di-routing ulang, tidak diberi anotasi ulang, dan tidak diubah koneksi listriknya. Path library disesuaikan menjadi relatif terhadap proyek **pada salinan**, untuk mendukung portabilitas.
 
-- Host removable ESP32-S3 DevKitC-1, SIM800L EVB V2.2 and 0.96-inch SSD1306 I²C OLED modules.
-- Provide a 5 V input path with fuse, reverse-polarity stage and master switch.
-- Allow GPIO-controlled modem power switching and monitored modem supply voltage.
-- Expose UART connections through removable jumpers, an auxiliary UART header and test points.
-- Present power, network, data and error indicators, with an OLED page button.
+## Tujuan Perancangan
 
-## Hardware architecture
+- Menyediakan carrier untuk modul ESP32-S3 DevKitC-1, SIM800L EVB V2.2, dan OLED SSD1306 I²C 0,96 inci yang dapat dilepas.
+- Menyediakan jalur input 5 V dengan fuse, proteksi polaritas terbalik, dan sakelar utama.
+- Mendukung pengendalian suplai modem melalui GPIO serta pemantauan tegangan suplai modem.
+- Menyediakan jalur UART melalui jumper yang dapat dilepas, konektor UART tambahan, serta test point.
+- Menampilkan indikator power, network, data, dan error, dilengkapi tombol navigasi halaman OLED.
+
+## Arsitektur Hardware
 
 ```mermaid
 flowchart LR
-  P[External 5 V supply candidate] --> F[Fuse and polarity protection]
-  F --> SW[Main power switch]
-  SW --> ESP[ESP32-S3 DevKitC-1 via JP1]
-  SW --> MOS[Switched modem power Q2]
+  P[Kandidat suplai eksternal 5 V] --> F[Fuse dan proteksi polaritas]
+  F --> SW[Sakelar daya utama]
+  SW --> ESP[ESP32-S3 DevKitC-1 melalui JP1]
+  SW --> MOS[Pengendali daya modem Q2]
   MOS --> SIM[SIM800L EVB V2.2]
-  ESP <-->|UART via JP2 / JP3| SIM
-  ESP --> OLED[SSD1306 OLED via I²C]
-  ESP --> LED[Network / data / error LEDs]
-  ESP --> DIAG[External UART and test points]
+  ESP <-->|UART melalui JP2 / JP3| SIM
+  ESP --> OLED[OLED SSD1306 melalui I2C]
+  ESP --> LED[LED network / data / error]
+  ESP --> DIAG[UART eksternal dan test point]
 ```
 
-The diagram represents the intended schematic connectivity, **not verified operating behavior**. The power-input LED is supplied separately from the GPIO-controlled indicators.
+Diagram ini menggambarkan **koneksi yang direncanakan dalam schematic**, bukan bukti bahwa rangkaian telah beroperasi dan tervalidasi. LED indikator input daya memiliki sumber suplai terpisah dari indikator yang dikendalikan GPIO.
 
-## Main features and electrical specification
+## Schematic Keseluruhan dan Blok Rangkaian
 
-| Item | Design baseline |
+Gambar di bawah merupakan **screenshot schematic KiCad V0.3**, bukan foto hardware yang sudah dirakit maupun bukti validasi listrik. Klik gambar untuk melihatnya dalam ukuran lebih besar.
+
+### Schematic lengkap
+
+![Schematic keseluruhan ESP32-S3 Cellular Communication Gateway V0.3](docs/images/schematic-overview.png)
+
+### Detail tiap blok schematic
+
+| Input daya dan proteksi | Suplai daya ESP32-S3 |
 |---|---|
-| Controller | ESP32-S3 DevKitC-1 carrier, removable |
-| Cellular module | SIM800L EVB V2.2 carrier, removable |
-| Input | External **5 V / 4 A candidate**; not qualified hardware |
-| Input protection | F1 fuse, Q1 MOSFET polarity-protection stage, SW1 main switch |
-| Modem switching | Q2 MOSFET with Q3 (2N3904) gate-drive stage |
-| Modem capacitance | C3 3300 µF / 10 V plus 100 nF decoupling |
-| ESP supply decoupling | C1 47 µF / 16 V and C2 100 nF |
-| Voltage sensing | R5 20 kΩ / R6 10 kΩ divider; GPIO5 ADC input |
-| Display and UI | SSD1306 0.96-inch I²C OLED, page pushbutton, four LEDs |
-| Expansion | External UART (J4), modem UART isolation jumpers (JP2/JP3) |
-| Diagnostic access | TP1–TP9 |
-| Board outline | 120 mm × 90 mm |
-| PCB | 2-layer FR4; 1.6 mm nominal core/board thickness, 35 µm Cu per layer in KiCad stackup |
-| Mechanical features | Four main M3 mounting holes; component-specific mounting holes |
+| [![Schematic input daya dan proteksi](docs/images/schematic-power-input-protection.png)](docs/images/schematic-power-input-protection.png) | [![Schematic suplai daya ESP32-S3](docs/images/schematic-esp32-power-supply.png)](docs/images/schematic-esp32-power-supply.png) |
 
-Values and descriptions above are **as-designed**, not procurement or power-on approvals. See [hardware specifications](docs/hardware-specifications.md) and [design-review issues](docs/design-review.md).
-
-## GPIO mapping
-
-| ESP32-S3 GPIO | Signal / intended role |
+| ESP32-S3 dan pemetaan GPIO | Manajemen daya modem SIM800L |
 |---|---|
-| 4 | `MODEM_PWR_EN` — modem supply control |
-| 5 | `MODEM_VSENSE` — modem supply voltage divider |
+| [![Schematic pengendali ESP32-S3](docs/images/schematic-esp32-controller.png)](docs/images/schematic-esp32-controller.png) | [![Schematic manajemen daya SIM800L](docs/images/schematic-modem-power-management.png)](docs/images/schematic-modem-power-management.png) |
+
+| Antarmuka seluler SIM800L dan UART | Antarmuka OLED dan tombol |
+|---|---|
+| [![Schematic UART SIM800L](docs/images/schematic-cellular-interface.png)](docs/images/schematic-cellular-interface.png) | [![Schematic OLED dan tombol](docs/images/schematic-oled-user-interface.png)](docs/images/schematic-oled-user-interface.png) |
+
+| Indikator LED | UART eksternal dan test point diagnostik |
+|---|---|
+| [![Schematic indikator LED](docs/images/schematic-status-leds.png)](docs/images/schematic-status-leds.png) | [![Schematic ekspansi dan diagnostik](docs/images/schematic-expansion-diagnostics.png)](docs/images/schematic-expansion-diagnostics.png) |
+
+Kesembilan screenshot tersebut juga dicatat pada [inventaris gambar](docs/image-inventory.md). File desain yang dapat diedit tersedia pada folder [`hardware/`](hardware/). **ERC/DRC final dan verifikasi custom library masih tertunda.**
+
+## Fitur dan Spesifikasi Listrik
+
+| Komponen | Baseline rancangan |
+|---|---|
+| Pengendali utama | Carrier ESP32-S3 DevKitC-1, modul dapat dilepas |
+| Modul komunikasi seluler | Carrier SIM800L EVB V2.2, modul dapat dilepas |
+| Input | Kandidat suplai eksternal **5 V / 4 A**; belum dinyatakan memenuhi persyaratan hardware |
+| Proteksi input | Fuse F1, rangkaian proteksi polaritas MOSFET Q1, sakelar utama SW1 |
+| Pengendali daya modem | MOSFET Q2 dengan rangkaian penggerak gerbang Q3 (2N3904) |
+| Kapasitor modem | C3 3300 µF / 10 V dan decoupling 100 nF |
+| Decoupling suplai ESP32 | C1 47 µF / 16 V dan C2 100 nF |
+| Pemantauan tegangan | Pembagi tegangan R5 20 kΩ / R6 10 kΩ; input ADC GPIO5 |
+| Display dan antarmuka pengguna | OLED I²C SSD1306 0,96 inci, tombol halaman, empat LED |
+| Ekspansi | UART eksternal J4, jumper isolasi UART modem JP2/JP3 |
+| Akses diagnostik | TP1–TP9 |
+| Ukuran PCB | 120 mm × 90 mm |
+| Spesifikasi PCB | FR4 dua lapis; ketebalan nominal 1,6 mm dan tembaga 35 µm per lapis dalam konfigurasi KiCad |
+| Fitur mekanis | Empat lubang pemasangan utama M3 dan lubang pemasangan khusus komponen |
+
+Nilai-nilai tersebut merupakan **hasil perancangan**, bukan persetujuan pembelian komponen maupun pengujian power-on. Lihat [spesifikasi hardware](docs/hardware-specifications.md) dan [catatan evaluasi desain](docs/design-review.md).
+
+## Pemetaan GPIO
+
+| GPIO ESP32-S3 | Sinyal / fungsi yang direncanakan |
+|---|---|
+| 4 | `MODEM_PWR_EN` — kendali suplai modem |
+| 5 | `MODEM_VSENSE` — pembagi tegangan suplai modem |
 | 8 | `OLED_SDA` |
 | 9 | `OLED_SCL` |
 | 10 | `OLED_BTN` |
@@ -76,21 +106,21 @@ Values and descriptions above are **as-designed**, not procurement or power-on a
 | 17 | `MODEM_UART_TX` (JP2) |
 | 18 | `MODEM_UART_RX` (JP3) |
 
-**UART direction and electrical-level compatibility require verification against the actual SIM800L EVB V2.2 module.** These net labels are not proof of the EVB connector pinout.
+**Arah komunikasi UART dan kompatibilitas level listrik masih harus diverifikasi pada modul SIM800L EVB V2.2 yang digunakan.** Nama net di atas bukan bukti pemetaan pin konektor fisik modul.
 
-## PCB layout and previews
+## Layout PCB dan Pratinjau 3D
 
-![PCB layout with traces, zones and silkscreen](docs/images/pcb-layout.webp)
+![Layout PCB dengan routing, copper zone, dan silkscreen](docs/images/pcb-layout.webp)
 
-| PCB front | PCB back |
+| PCB sisi depan | PCB sisi belakang |
 |---|---|
-| ![Front preview](docs/images/pcb-3d-front.webp) | ![Back preview](docs/images/pcb-3d-back.webp) |
+| ![Pratinjau PCB depan](docs/images/pcb-3d-front.webp) | ![Pratinjau PCB belakang](docs/images/pcb-3d-back.webp) |
 
-The layout file currently contains 46 footprints, 187 routing segments, 15 vias, four power MOSFET copper zones, two ground zones and an antenna keepout zone. These are source-file structural counts; **final ERC/DRC was not re-run for this archive**. The 3D renders are KiCad representations, not assembly photographs, and do not establish mechanical fit.
+File layout saat ini berisi 46 footprint, 187 segmen routing, 15 via, empat copper zone daya MOSFET, dua ground zone, dan satu antenna keepout. Angka ini merupakan hasil pembacaan struktur file; **ERC/DRC final belum dijalankan ulang untuk paket ini**. Gambar 3D merupakan representasi KiCad, bukan foto perakitan atau bukti kecocokan dimensi mekanis.
 
-For the schematic overview and individual circuit blocks, see [image inventory](docs/image-inventory.md).
+Untuk daftar lengkap gambar schematic dan setiap blok rangkaian, lihat [inventaris gambar](docs/image-inventory.md).
 
-## Repository structure
+## Struktur Repository Proyek
 
 ```text
 ESP32-S3-Cellular-Communication-Gateway/
@@ -102,7 +132,7 @@ ESP32-S3-Cellular-Communication-Gateway/
 │   ├── sym-lib-table
 │   └── libraries/
 │       ├── BRIN_Custom.kicad_sym
-│       └── BRIN_Custom.pretty/       # four project-specific footprints
+│       └── BRIN_Custom.pretty/       # empat footprint custom
 ├── docs/
 │   ├── images/
 │   ├── image-inventory.md
@@ -112,27 +142,28 @@ ESP32-S3-Cellular-Communication-Gateway/
 │   └── source-integrity.md
 ├── CHANGELOG.md
 ├── README.md
+├── README.en.md
 └── .gitignore
 ```
 
-## Opening the KiCad project
+## Membuka Proyek di KiCad
 
-1. Extract the repository without moving individual project files out of the `hardware/` directory.
-2. In **KiCad 10**, open `hardware/ESP32-S3-Cellular-Communication-Gateway.kicad_pro`.
-3. Confirm that the **Footprint Libraries** and **Symbol Libraries** show `BRIN_Custom`, with their paths resolved relative to `${KIPRJMOD}`.
-4. Open the schematic and PCB. Check custom symbol and footprint resolution, associated models, and the ERC/DRC messages. Do **not** automatically update from libraries or refill zones until the copy has been reviewed.
-5. Compare design details with the supplied screenshots and verify actual pin orientation and mechanical dimensions against the physical modules.
+1. Unduh atau clone repository tanpa memindahkan file proyek secara terpisah dari folder `hardware/`.
+2. Pada **KiCad 10**, buka `hardware/ESP32-S3-Cellular-Communication-Gateway.kicad_pro`.
+3. Pastikan **Footprint Libraries** dan **Symbol Libraries** menampilkan `BRIN_Custom`, dengan path relatif `${KIPRJMOD}`.
+4. Buka schematic dan PCB. Periksa resolusi simbol dan footprint custom, model terkait, serta hasil ERC/DRC. **Jangan** menjalankan update otomatis dari library atau refill zone sebelum salinan desain diperiksa.
+5. Bandingkan rancangan dengan screenshot yang tersedia dan verifikasi orientasi pin serta ukuran mekanis terhadap modul fisik.
 
-KiCad standard libraries and 3D assets must be installed locally. The custom symbol library was **reconstructed from embedded schematic symbols**, not recovered from an original library file. KiCad GUI/CLI open, ERC and DRC have not been run on this packaged copy; a local verification step remains essential.
+Library standar KiCad dan aset 3D perlu tersedia pada komputer pengguna. Library simbol custom **dipulihkan dari definisi simbol yang tertanam di schematic**, bukan dari file library asli. Proyek dalam paket ini belum diuji pembukaannya melalui KiCad GUI/CLI, dan ERC/DRC belum dijalankan ulang. Validasi lokal tetap diperlukan.
 
-## Current development status
+## Status Pengembangan Saat Ini
 
-Completed **as design work**: schematic capture; custom carriers; component placement; power and signal routing; ground pours and stitching; antenna keepout; functional silkscreen and revision identification.
+Selesai **sebagai pekerjaan perancangan**: pembuatan schematic, custom carrier, penempatan komponen, routing power dan sinyal, ground plane dan stitching via, antenna keepout, silkscreen fungsional, serta identifikasi revisi.
 
-**Outstanding:** final symbol/footprint portability check, full ERC/DRC after the latest changes, component and power budget review, mechanical fit, modem UART pinout/voltage review, power-on testing and any fabrication release. Prior DRC results cannot be treated as final signoff following later layout edits.
+**Masih perlu diperiksa:** portabilitas library simbol/footprint, ERC/DRC lengkap setelah perubahan terakhir, pemilihan komponen dan anggaran daya, kecocokan mekanis, pinout serta level tegangan UART modem, pengujian power-on, dan persetujuan sebelum fabrikasi. Hasil DRC sebelumnya tidak boleh dianggap sebagai persetujuan final setelah ada perubahan layout.
 
-Read the [design-review questions](docs/design-review.md) and [pre-fabrication validation checklist](docs/validation-checklist.md) before ordering boards.
+Baca [pertanyaan design review](docs/design-review.md) dan [checklist validasi pra-fabrikasi](docs/validation-checklist.md) sebelum memesan PCB.
 
-## Designer
+## Perancang
 
-Designed by **Zidan Fadil Yahya**, 2026. Personal internship learning and engineering documentation; not an official BRIN release. No additional license or fabrication permission is implied by repository access.
+Dirancang oleh **Zidan Fadil Yahya**, 2026. Dokumentasi pembelajaran magang dan rekayasa pribadi; bukan rilis resmi BRIN. Akses ke repository tidak serta-merta memberikan lisensi tambahan atau izin fabrikasi.
