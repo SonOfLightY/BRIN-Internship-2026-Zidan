@@ -1,4 +1,5 @@
- <div align="center">
+
+<div align="center">
 
 <img src="assets/brin-logo.png" alt="Logo BRIN - Badan Riset dan Inovasi Nasional" width="380">
 
@@ -96,7 +97,7 @@ Baseline **ESP32-S3 Cellular Communication Gateway V0.3** juga tersedia sebagai 
 
 Dokumentasi proyek berada di [03 — Projects](03-Projects/README.md).
 
-**Total proyek utama yang terdokumentasi: 5 proyek.**
+**Total proyek utama yang terdokumentasi: 5.**
 
 | Proyek | Ringkasan | Status |
 | :-- | :-- | :-- |
@@ -106,72 +107,13 @@ Dokumentasi proyek berada di [03 — Projects](03-Projects/README.md).
 | [SIM800L Gateway Carrier Board V0.2](03-Projects/SIM800L-Gateway-Carrier-Board/README.md) | Desain schematic dan PCB KiCad untuk modul SIM800L EVB dengan ESP eksternal, sakelar eksternal, dan test point | Prototype digital; DRC lulus, fabrikasi dan pengujian hardware belum dilakukan |
 | [ESP32-S3 Cellular Communication Gateway V0.3](03-Projects/ESP32-S3-Cellular-Communication-Gateway/README.md) | Schematic dan PCB KiCad 10 dua lapis berukuran 120 × 90 mm; ESP32-S3, SIM800L, proteksi daya, OLED, UART, dan diagnostik | Baseline pra-fabrikasi untuk design review; library dan ERC/DRC final belum diverifikasi ulang |
 
+**📊 Grafana Monitoring — Fixed Station Gambut Development**
+
+[Lihat Preview Grafana (Legacy V1 vs Phase 10.9)](03-Projects/Fixed-Station-Gambut-Development/docs/grafana-preview.md) · [Buka Dokumentasi Proyek](03-Projects/Fixed-Station-Gambut-Development/README.md)
+
 **Batas cakupan:** Pengujian komunikasi seluler menggunakan **modem SIM800L fisik milik rekan tim**, bukan PCB Carrier Board V0.2 atau PCB Gateway V0.3 hasil fabrikasi sendiri. Pengujian ESP8266 maupun SIM800L masih memakai nilai sensor simulasi. Integrasi sensor aktual, firmware ESP32-S3 final, validasi PCB secara fisik, TLS end-to-end, dan implementasi Fixed Station penuh belum dibuktikan dalam milestone ini. Desain ESP32-S3 V0.3 masih membutuhkan pemeriksaan library, ERC/DRC final, serta evaluasi mentor sebelum fabrikasi.
 
 *Pembaruan dokumentasi: 17 Desember 2026.*
-
-## 📊 Fixed Station Gambut — Development Checkpoint Phase 10.9
-
-Proyek Development ini didokumentasikan secara **terpisah dari Backend Gateway versi sebelumnya**, sehingga perkembangan awal dan checkpoint terbaru dapat dipelajari secara mandiri.
-
-Pengembangan berfokus pada pipeline telemetri IoT, pengelolaan data offline, penyimpanan PostgreSQL, serta visualisasi dan alerting menggunakan Grafana.
-
-### Development Highlights
-
-| Komponen | Capaian Development |
-| :-- | :-- |
-| MQTT & Backend | Data Contract, ingestion PostgreSQL, Application ACK setelah COMMIT, retry dan duplicate handling |
-| Station Simulator | SQLite persistent queue, offline recovery, dan ACK-based retirement |
-| Grafana Dashboard | **24 panel**, termasuk 4 Business Charts |
-| Grafana Alerting | **7 alert rules** dengan pengujian Firing |
-| Regression Testing | **164 unit tests PASS** pada checkpoint terdokumentasi |
-
-**Status:** Prototype Development menggunakan data dummy/simulasi; belum production-ready. Phase 10.10 ESP32-S3 dan Cloudflare dikerjakan secara terpisah.
-
-### 🖥️ Grafana Dashboard — Phase 10.9
-
-Klik gambar dashboard di bawah untuk membuka galeri lengkap Grafana.
-
-[![Grafana Fixed Station Gambut Phase 10.9](03-Projects/Fixed-Station-Gambut-Development/assets/grafana/phase-10-9/01-overview.webp)](03-Projects/Fixed-Station-Gambut-Development/docs/grafana-preview.md)
-
-**[📊 BUKA PREVIEW GRAFANA — PHASE 10.9](03-Projects/Fixed-Station-Gambut-Development/docs/grafana-preview.md)**
-
-Tampilan lainnya:
-
-| Wind & Power | System Health |
-| :--: | :--: |
-| [![Grafana Wind and Power](03-Projects/Fixed-Station-Gambut-Development/assets/grafana/phase-10-9/02-wind-and-power.webp)](03-Projects/Fixed-Station-Gambut-Development/docs/grafana-preview.md) | [![Grafana System Health](03-Projects/Fixed-Station-Gambut-Development/assets/grafana/phase-10-9/03-system-health.webp)](03-Projects/Fixed-Station-Gambut-Development/docs/grafana-preview.md) |
-
-### 🔔 Grafana Alerting
-
-Visualisasi konfigurasi dan pengujian alert rules pada checkpoint Phase 10.9.
-
-[![Grafana Alert Rules](03-Projects/Fixed-Station-Gambut-Development/assets/grafana/phase-10-9/04-alert-rules.webp)](03-Projects/Fixed-Station-Gambut-Development/docs/grafana-preview.md)
-
-### 🕒 Grafana Legacy V1 — Before Development
-
-Dashboard awal tetap disertakan sebagai pembanding untuk melihat perkembangan implementasi.
-
-[![Grafana Legacy V1](03-Projects/Fixed-Station-Gambut-Development/assets/grafana/legacy-v1/01-overview.webp)](03-Projects/Fixed-Station-Gambut-Development/docs/grafana-preview.md)
-
-**[📸 LIHAT GALERI LENGKAP: LEGACY V1 VS PHASE 10.9](03-Projects/Fixed-Station-Gambut-Development/docs/grafana-preview.md)**
-
-> Preview Grafana merupakan screenshot statis hasil pengembangan. Tautan di atas tidak membuka layanan Grafana Development secara langsung dan tidak mengekspos database lokal.
-
-### 📂 Dokumentasi & Source Code
-
-| Dokumentasi | Tautan |
-| :-- | :-- |
-| Proyek lengkap | [Fixed Station Gambut Development](03-Projects/Fixed-Station-Gambut-Development/README.md) |
-| Grafana Gallery — Indonesia | [Lihat galeri](03-Projects/Fixed-Station-Gambut-Development/docs/grafana-preview.md) |
-| Grafana Gallery — English | [View gallery](03-Projects/Fixed-Station-Gambut-Development/docs/grafana-preview.en.md) |
-| Technical Documentation — Indonesia | [Buka dokumentasi](03-Projects/Fixed-Station-Gambut-Development/docs/phase-10-9-development-checkpoint.md) |
-| Technical Documentation — English | [Open documentation](03-Projects/Fixed-Station-Gambut-Development/docs/phase-10-9-development-checkpoint.en.md) |
-| Grafana Development Dashboard JSON | [Lihat JSON](03-Projects/Fixed-Station-Gambut-Development/grafana/fixed_station_gambut_dev.json) |
-| Grafana Portable Dashboard JSON | [Lihat JSON](03-Projects/Fixed-Station-Gambut-Development/grafana/fixed_station_gambut_portable.json) |
-| Grafana Alert Rules JSON | [Lihat JSON](03-Projects/Fixed-Station-Gambut-Development/grafana/fixed_station_gambut_alert_rules_dev.json) |
-
-Backend versi sebelumnya tetap tersedia pada [Fixed Station Gateway Backend](03-Projects/Fixed-Station-Gateway-Backend/README.md).
 
 ## 📆 Log Aktivitas
 
@@ -200,4 +142,4 @@ Dokumentasi pada folder lain mungkin masih tersedia dalam satu bahasa dan akan d
 
 <sub>Dikelola oleh Zidan Fadil Yahya · Portofolio pribadi · 2026</sub>
 
-</div> 
+</div>
