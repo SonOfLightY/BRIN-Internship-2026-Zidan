@@ -14,10 +14,10 @@ import paho.mqtt.client as mqtt
 # MQTT BROKER CONFIGURATION
 # ==========================================
 BROKER_HOST = "127.0.0.1"
-BROKER_PORT = 1885
+BROKER_PORT = 1883
 KEEP_ALIVE = 60
 
-STATION_ID = "FS-DEV-TEST-01"
+STATION_ID = "FS-TEST-01"
 CLIENT_ID = f"{STATION_ID}-PUBLISHER"
 
 TOPIC = f"fixed-station/{STATION_ID}/telemetry"

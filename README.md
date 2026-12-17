@@ -139,23 +139,22 @@ Dokumentasi pada folder lain mungkin masih tersedia dalam satu bahasa dan akan d
 
 ## Fixed Station Gambut — Development Checkpoint Phase 10.9
 
-Pengembangan **IoT Communication Gateway dan Backend menggunakan data simulasi** telah mencapai checkpoint Development Phase 10.9.
+Proyek Development ini didokumentasikan secara **terpisah dari Backend Gateway versi sebelumnya**, sehingga perkembangan awal dan checkpoint terbaru dapat dipelajari secara mandiri.
 
 | Komponen | Capaian Development |
 | :-- | :-- |
-| MQTT & Backend | Data Contract, validasi, PostgreSQL ingestion, retry, duplicate handling, dan Application ACK setelah database COMMIT |
-| PostgreSQL | Tabel `samples` dan `device_events`, SQL migration, dan pemisahan role |
-| Station Simulator | SQLite persistent queue, offline recovery, automatic retry, hourly measurement slot, dan ACK-based retirement |
-| Grafana Dashboard | 24 panel monitoring, termasuk 4 Business Charts |
-| Grafana Alerting | 7 alert rules yang telah diuji pada kondisi Firing |
-| Regression Testing | 164 unit tests PASS pada checkpoint Development sebelumnya |
+| MQTT & Backend | Data Contract, ingestion PostgreSQL, Application ACK setelah COMMIT, retry dan duplicate handling |
+| Station Simulator | SQLite persistent queue, offline recovery, dan ACK-based retirement |
+| Grafana Dashboard | 24 panel, termasuk 4 Business Charts |
+| Grafana Alerting | 7 alert rules dengan pengujian Firing |
+| Regression Testing | 164 unit tests PASS pada checkpoint terdokumentasi |
 
-**Status:** Checkpoint Development Phase 10.9 selesai menggunakan dummy/simulated telemetry. Integrasi Fixed Station fisik secara end-to-end, persetujuan final Data Contract, dan deployment produksi belum dinyatakan selesai.
+**Status:** Prototype Development menggunakan data dummy/simulasi; belum production-ready. Phase 10.10 ESP32-S3 dan Cloudflare dikerjakan secara terpisah.
 
-**Dokumentasi teknis:**
-- [Bahasa Indonesia — Phase 10.9 Development Checkpoint](03-Projects/Fixed-Station-Gateway-Backend/docs/phase-10-9-development-checkpoint.md)
-- [English — Phase 10.9 Development Checkpoint](03-Projects/Fixed-Station-Gateway-Backend/docs/phase-10-9-development-checkpoint.en.md)
+**Jelajahi proyek:**
+- [Buka Proyek Fixed Station Gambut Development](03-Projects/Fixed-Station-Gambut-Development/README.md)
+- [Lihat Preview Grafana V1 dan Phase 10.9](03-Projects/Fixed-Station-Gambut-Development/docs/grafana-preview.md)
+- [Technical Documentation — Bahasa Indonesia](03-Projects/Fixed-Station-Gambut-Development/docs/phase-10-9-development-checkpoint.md)
+- [Technical Documentation — English](03-Projects/Fixed-Station-Gambut-Development/docs/phase-10-9-development-checkpoint.en.md)
 
-**Source code:** [Fixed Station Gateway Backend](03-Projects/Fixed-Station-Gateway-Backend/README.md)
-
-> Phase 10.10, termasuk pengembangan ESP32-S3 dan Cloudflare, dikerjakan secara terpisah dan tidak diklaim selesai pada checkpoint ini.
+Backend versi sebelumnya tetap tersedia pada [Fixed Station Gateway Backend](03-Projects/Fixed-Station-Gateway-Backend/README.md).

@@ -1,0 +1,22 @@
+# Python Virtual Environment
+.venv/
+
+# Environment Variables and Credentials
+.env
+.env.*
+!.env.example
+
+# Python Cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Publisher Runtime State
+publisher/publisher_state.json
+publisher/publisher_state.tmp
+
+# Log Files
+*.log
+
+# Temporary Files
+*.tmp

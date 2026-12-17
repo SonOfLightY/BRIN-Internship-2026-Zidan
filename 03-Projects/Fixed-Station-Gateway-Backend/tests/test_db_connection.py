@@ -12,7 +12,7 @@ from dotenv import dotenv_values
 
 ENV_FILE = (
     Path(os.environ["LOCALAPPDATA"])
-    / "Fixed-Station-Gateway-Backend-Dev"
+    / "Fixed-Station-Gateway-Backend"
     / ".env"
 )
 
@@ -60,16 +60,6 @@ def main():
                 "Database password has not been configured"
             )
 
-        if (
-            config["DB_HOST"] != "127.0.0.1"
-            or config["DB_PORT"] != "5432"
-            or config["DB_NAME"] != "fixed_station_dev"
-            or config["DB_USER"] != "fixed_station_ingest_dev"
-        ):
-            raise ValueError(
-                "Unsafe Development database configuration"
-            )
-
         print("[PASS] Database configuration loaded")
 
         # Display non-sensitive configuration
@@ -103,8 +93,8 @@ def main():
                 database, username = cursor.fetchone()
 
                 if (
-                    database != "fixed_station_dev"
-                    or username != "fixed_station_ingest_dev"
+                    database != "fixed_station"
+                    or username != "fixed_station_ingest"
                 ):
                     raise RuntimeError(
                         "Unexpected database or username"

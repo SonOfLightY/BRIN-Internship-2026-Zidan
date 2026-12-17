@@ -30,12 +30,12 @@ from logging_config import (
 # ==========================================
 
 BROKER_HOST = "127.0.0.1"
-BROKER_PORT = 1885
+BROKER_PORT = 1883
 KEEP_ALIVE = 60
 RECONNECT_MIN_DELAY = 1
 RECONNECT_MAX_DELAY = 30
 
-CLIENT_ID = "FS-BACKEND-INGESTION-DEV-01"
+CLIENT_ID = "FS-BACKEND-INGESTION-01"
 
 TOPIC = "fixed-station/+/telemetry"
 QOS = 1
@@ -92,12 +92,12 @@ def check_database():
 
             database, username = cursor.fetchone()
 
-            if database != "fixed_station_dev":
+            if database != "fixed_station":
                 raise RuntimeError(
                     "Unexpected database name"
                 )
 
-            if username != "fixed_station_ingest_dev":
+            if username != "fixed_station_ingest":
                 raise RuntimeError(
                     "Unexpected database user"
                 )
