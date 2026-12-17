@@ -1,0 +1,2615 @@
+{
+  "annotations": {
+    "list": [
+      {
+        "builtIn": 1,
+        "datasource": {
+          "type": "grafana",
+          "uid": "-- Grafana --"
+        },
+        "enable": true,
+        "hide": true,
+        "iconColor": "rgba(0, 211, 255, 1)",
+        "name": "Annotations & Alerts",
+        "type": "dashboard"
+      },
+      {
+        "datasource": {
+          "type": "grafana-postgresql-datasource",
+          "uid": "bg7834giqzjlse"
+        },
+        "enable": true,
+        "filter": {
+          "exclude": false,
+          "ids": [
+            14
+          ]
+        },
+        "hide": false,
+        "iconColor": "red",
+        "mappings": {
+          "tags": {
+            "source": "field",
+            "value": "tags"
+          },
+          "text": {
+            "source": "field",
+            "value": "text"
+          },
+          "time": {
+            "source": "field",
+            "value": "time"
+          }
+        },
+        "name": "Sampel Angin INVALID",
+        "target": {
+          "dataset": "fixed_station_dev",
+          "editorMode": "code",
+          "format": "table",
+          "rawQuery": true,
+          "rawSql": "SELECT\r\n    ts AS \"time\",\r\n    'INVALID: Pembacaan kecepatan angin gagal'\r\n        AS \"text\",\r\n    'wind,invalid' AS \"tags\"\r\nFROM public.samples\r\nWHERE station_id = ${station_id:sqlstring}\r\n    AND $__timeFilter(ts)\r\n    AND (flags & 8) <> 0\r\nORDER BY ts ASC;",
+          "refId": "Anno",
+          "sql": {
+            "columns": [
+              {
+                "parameters": [],
+                "type": "function"
+              }
+            ],
+            "groupBy": [
+              {
+                "property": {
+                  "type": "string"
+                },
+                "type": "groupBy"
+              }
+            ],
+            "limit": 50
+          }
+        }
+      }
+    ]
+  },
+  "description": "Development dashboard for Fixed Station Gambut using simulated sensor data.",
+  "editable": true,
+  "fiscalYearStartMonth": 0,
+  "graphTooltip": 0,
+  "liveNow": false,
+  "panels": [
+    {
+      "gridPos": {
+        "h": 4,
+        "w": 24,
+        "x": 0,
+        "y": 0
+      },
+      "id": 1,
+      "options": {
+        "code": {
+          "language": "plaintext",
+          "showLineNumbers": false,
+          "showMiniMap": false
+        },
+        "content": "## DATA DUMMY — BUKAN HASIL PENGUKURAN\n\nDashboard Development Fixed Station Gambut.\nData bersumber dari simulator untuk pengujian\nkomunikasi MQTT, backend, dan visualisasi sensor.",
+        "mode": "markdown"
+      },
+      "pluginVersion": "13.3.2",
+      "targets": [],
+      "title": "Informasi Development",
+      "type": "text"
+    },
+    {
+      "datasource": {
+        "type": "grafana-postgresql-datasource",
+        "uid": "bg7834giqzjlse"
+      },
+      "description": "Status berdasarkan waktu terakhir DATA diterima server. Ambang 75 menit.",
+      "fieldConfig": {
+        "defaults": {
+          "color": {
+            "mode": "thresholds"
+          },
+          "mappings": [
+            {
+              "options": {
+                "0": {
+                  "color": "red",
+                  "index": 1,
+                  "text": "OFFLINE"
+                },
+                "1": {
+                  "color": "green",
+                  "index": 0,
+                  "text": "ONLINE"
+                },
+                "-1": {
+                  "color": "#808080",
+                  "index": 2,
+                  "text": "NO DATA"
+                }
+              },
+              "type": "value"
+            }
+          ],
+          "thresholds": {
+            "mode": "absolute",
+            "steps": [
+              {
+                "color": "green",
+                "value": 0
+              },
+              {
+                "color": "red",
+                "value": 80
+              }
+            ]
+          }
+        }
+      },
+      "gridPos": {
+        "h": 4,
+        "w": 4,
+        "x": 0,
+        "y": 4
+      },
+      "id": 2,
+      "options": {
+        "colorMode": "value",
+        "graphMode": "none",
+        "justifyMode": "auto",
+        "orientation": "auto",
+        "percentChangeColorMode": "standard",
+        "reduceOptions": {
+          "calcs": [
+            "lastNotNull"
+          ],
+          "fields": "",
+          "values": false
+        },
+        "showPercentChange": false,
+        "textMode": "value",
+        "wideLayout": true
+      },
+      "pluginVersion": "13.3.2",
+      "targets": [
+        {
+          "dataset": "fixed_station_dev",
+          "datasource": {
+            "type": "grafana-postgresql-datasource",
+            "uid": "bg7834giqzjlse"
+          },
+          "editorMode": "code",
+          "format": "table",
+          "rawQuery": true,
+          "rawSql": "SELECT\r\n    CASE\r\n        WHEN MAX(received_at) IS NULL THEN -1\r\n        WHEN NOW() - MAX(received_at) < INTERVAL '75 minutes' THEN 1\r\n        ELSE 0\r\n    END AS status\r\nFROM public.samples\r\nWHERE station_id = ${station_id:sqlstring};",
+          "refId": "A",
+          "sql": {
+            "columns": [
+              {
+                "parameters": [],
+                "type": "function"
+              }
+            ],
+            "groupBy": [
+              {
+                "property": {
+                  "type": "string"
+                },
+                "type": "groupBy"
+              }
+            ],
+            "limit": 50
+          }
+        }
+      ],
+      "title": "Status Stasiun",
+      "type": "stat"
+    },
+    {
+      "datasource": {
+        "type": "grafana-postgresql-datasource",
+        "uid": "bg7834giqzjlse"
+      },
+      "description": "Waktu pengukuran sensor terbaru berdasarkan timestamp perangkat.",
+      "fieldConfig": {
+        "defaults": {
+          "color": {
+            "mode": "thresholds"
+          },
+          "noValue": "No data",
+          "thresholds": {
+            "mode": "absolute",
+            "steps": [
+              {
+                "color": "green",
+                "value": 0
+              },
+              {
+                "color": "red",
+                "value": 80
+              }
+            ]
+          }
+        }
+      },
+      "gridPos": {
+        "h": 4,
+        "w": 4,
+        "x": 4,
+        "y": 4
+      },
+      "id": 3,
+      "options": {
+        "colorMode": "none",
+        "graphMode": "none",
+        "justifyMode": "auto",
+        "orientation": "auto",
+        "percentChangeColorMode": "standard",
+        "reduceOptions": {
+          "calcs": [
+            "lastNotNull"
+          ],
+          "fields": "/.*/",
+          "values": false
+        },
+        "showPercentChange": false,
+        "text": {
+          "valueSize": 24
+        },
+        "textMode": "value",
+        "wideLayout": true
+      },
+      "pluginVersion": "13.3.2",
+      "targets": [
+        {
+          "dataset": "fixed_station_dev",
+          "datasource": {
+            "type": "grafana-postgresql-datasource",
+            "uid": "bg7834giqzjlse"
+          },
+          "editorMode": "code",
+          "format": "table",
+          "rawQuery": true,
+          "rawSql": "SELECT\r\n    TO_CHAR(\r\n        MAX(ts) AT TIME ZONE 'Asia/Jakarta',\r\n        'DD/MM/YYYY HH24:MI'\r\n    ) AS last_sample\r\nFROM public.samples\r\nWHERE station_id = ${station_id:sqlstring};",
+          "refId": "A",
+          "sql": {
+            "columns": [
+              {
+                "parameters": [],
+                "type": "function"
+              }
+            ],
+            "groupBy": [
+              {
+                "property": {
+                  "type": "string"
+                },
+                "type": "groupBy"
+              }
+            ],
+            "limit": 50
+          }
+        }
+      ],
+      "title": "Sampel Terakhir",
+      "type": "stat"
+    },
+    {
+      "datasource": {
+        "type": "grafana-postgresql-datasource",
+        "uid": "bg7834giqzjlse"
+      },
+      "description": "Tegangan aki berdasarkan sampel pengukuran terbaru.",
+      "fieldConfig": {
+        "defaults": {
+          "color": {
+            "mode": "thresholds"
+          },
+          "decimals": 1,
+          "noValue": "No data",
+          "thresholds": {
+            "mode": "absolute",
+            "steps": [
+              {
+                "color": "red",
+                "value": 0
+              },
+              {
+                "color": "#EAB839",
+                "value": 11.5
+              },
+              {
+                "color": "green",
+                "value": 12
+              }
+            ]
+          },
+          "unit": "volt"
+        }
+      },
+      "gridPos": {
+        "h": 4,
+        "w": 4,
+        "x": 8,
+        "y": 4
+      },
+      "id": 4,
+      "options": {
+        "colorMode": "value",
+        "graphMode": "none",
+        "justifyMode": "auto",
+        "orientation": "auto",
+        "percentChangeColorMode": "standard",
+        "reduceOptions": {
+          "calcs": [
+            "lastNotNull"
+          ],
+          "fields": "",
+          "values": false
+        },
+        "showPercentChange": false,
+        "textMode": "value",
+        "wideLayout": true
+      },
+      "pluginVersion": "13.3.2",
+      "targets": [
+        {
+          "dataset": "fixed_station_dev",
+          "datasource": {
+            "type": "grafana-postgresql-datasource",
+            "uid": "bg7834giqzjlse"
+          },
+          "editorMode": "code",
+          "format": "table",
+          "rawQuery": true,
+          "rawSql": "SELECT vbat AS battery_voltage\r\nFROM public.samples\r\nWHERE station_id = ${station_id:sqlstring}\r\nORDER BY ts DESC, received_at DESC\r\nLIMIT 1;",
+          "refId": "A",
+          "sql": {
+            "columns": [
+              {
+                "parameters": [],
+                "type": "function"
+              }
+            ],
+            "groupBy": [
+              {
+                "property": {
+                  "type": "string"
+                },
+                "type": "groupBy"
+              }
+            ],
+            "limit": 50
+          }
+        }
+      ],
+      "title": "Tegangan Aki",
+      "type": "stat"
+    },
+    {
+      "datasource": {
+        "type": "grafana-postgresql-datasource",
+        "uid": "bg7834giqzjlse"
+      },
+      "description": "Kelembapan tanah dan validitas sensor pada kedalaman 10 cm berdasarkan sampel terbaru.",
+      "fieldConfig": {
+        "defaults": {
+          "color": {
+            "fixedColor": "blue",
+            "mode": "fixed"
+          },
+          "mappings": [
+            {
+              "options": {
+                "INVALID": {
+                  "color": "red",
+                  "index": 0,
+                  "text": "INVALID"
+                },
+                "N/A": {
+                  "color": "#808080",
+                  "index": 1,
+                  "text": "N/A"
+                }
+              },
+              "type": "value"
+            }
+          ],
+          "noValue": "No data",
+          "thresholds": {
+            "mode": "absolute",
+            "steps": [
+              {
+                "color": "green",
+                "value": 0
+              },
+              {
+                "color": "red",
+                "value": 80
+              }
+            ]
+          }
+        }
+      },
+      "gridPos": {
+        "h": 4,
+        "w": 4,
+        "x": 12,
+        "y": 4
+      },
+      "id": 5,
+      "options": {
+        "colorMode": "value",
+        "graphMode": "none",
+        "justifyMode": "auto",
+        "orientation": "auto",
+        "percentChangeColorMode": "standard",
+        "reduceOptions": {
+          "calcs": [
+            "lastNotNull"
+          ],
+          "fields": "/.*/",
+          "values": false
+        },
+        "showPercentChange": false,
+        "textMode": "value",
+        "wideLayout": true
+      },
+      "pluginVersion": "13.3.2",
+      "targets": [
+        {
+          "dataset": "fixed_station_dev",
+          "datasource": {
+            "type": "grafana-postgresql-datasource",
+            "uid": "bg7834giqzjlse"
+          },
+          "editorMode": "code",
+          "format": "table",
+          "rawQuery": true,
+          "rawSql": "SELECT\r\n    CASE\r\n        WHEN (flags & 1) <> 0 THEN 'INVALID'\r\n        WHEN soil_pct_10 IS NULL THEN 'N/A'\r\n        ELSE TO_CHAR(soil_pct_10::numeric, 'FM990.0')\r\n            || ' %'\r\n    END AS soil_moisture\r\nFROM public.samples\r\nWHERE station_id = ${station_id:sqlstring}\r\nORDER BY ts DESC, received_at DESC\r\nLIMIT 1;",
+          "refId": "A",
+          "sql": {
+            "columns": [
+              {
+                "parameters": [],
+                "type": "function"
+              }
+            ],
+            "groupBy": [
+              {
+                "property": {
+                  "type": "string"
+                },
+                "type": "groupBy"
+              }
+            ],
+            "limit": 50
+          }
+        }
+      ],
+      "title": "Kelembapan Tanah (10 cm)",
+      "type": "stat"
+    },
+    {
+      "datasource": {
+        "type": "grafana-postgresql-datasource",
+        "uid": "bg7834giqzjlse"
+      },
+      "description": "Kecepatan dan arah angin berdasarkan sampel pengukuran terbaru.",
+      "fieldConfig": {
+        "defaults": {
+          "color": {
+            "fixedColor": "blue",
+            "mode": "fixed"
+          },
+          "noValue": "No data",
+          "thresholds": {
+            "mode": "absolute",
+            "steps": [
+              {
+                "color": "green",
+                "value": 0
+              },
+              {
+                "color": "red",
+                "value": 80
+              }
+            ]
+          }
+        }
+      },
+      "gridPos": {
+        "h": 4,
+        "w": 4,
+        "x": 16,
+        "y": 4
+      },
+      "id": 6,
+      "options": {
+        "colorMode": "value",
+        "graphMode": "none",
+        "justifyMode": "auto",
+        "orientation": "auto",
+        "percentChangeColorMode": "standard",
+        "reduceOptions": {
+          "calcs": [
+            "lastNotNull"
+          ],
+          "fields": "/.*/",
+          "values": false
+        },
+        "showPercentChange": false,
+        "textMode": "value",
+        "wideLayout": true
+      },
+      "pluginVersion": "13.3.2",
+      "targets": [
+        {
+          "dataset": "fixed_station_dev",
+          "datasource": {
+            "type": "grafana-postgresql-datasource",
+            "uid": "bg7834giqzjlse"
+          },
+          "editorMode": "code",
+          "format": "table",
+          "rawQuery": true,
+          "rawSql": "SELECT\r\n    CASE\r\n        WHEN (flags & 8) <> 0 THEN 'INVALID'\r\n        WHEN wind_ms IS NULL THEN 'N/A'\r\n        ELSE TO_CHAR(wind_ms::numeric, 'FM990.0')\r\n            || ' m/s'\r\n    END\r\n    || ' | ' ||\r\n    CASE\r\n        WHEN (flags & 16) <> 0 THEN 'INVALID'\r\n        WHEN wind_dir IS NULL THEN 'N/A'\r\n        ELSE wind_dir::text || '°'\r\n    END AS wind_summary\r\nFROM public.samples\r\nWHERE station_id = ${station_id:sqlstring}\r\nORDER BY ts DESC, received_at DESC\r\nLIMIT 1;",
+          "refId": "A",
+          "sql": {
+            "columns": [
+              {
+                "parameters": [],
+                "type": "function"
+              }
+            ],
+            "groupBy": [
+              {
+                "property": {
+                  "type": "string"
+                },
+                "type": "groupBy"
+              }
+            ],
+            "limit": 50
+          }
+        }
+      ],
+      "title": "Kecepatan & Arah Angin",
+      "type": "stat"
+    },
+    {
+      "datasource": {
+        "type": "grafana-postgresql-datasource",
+        "uid": "bg7834giqzjlse"
+      },
+      "description": "Persentase slot pengukuran valid terhadap 168 slot yang diharapkan dalam 7 hari terakhir.",
+      "fieldConfig": {
+        "defaults": {
+          "color": {
+            "fixedColor": "blue",
+            "mode": "fixed"
+          },
+          "decimals": 1,
+          "noValue": "No data",
+          "thresholds": {
+            "mode": "absolute",
+            "steps": [
+              {
+                "color": "green",
+                "value": 0
+              },
+              {
+                "color": "red",
+                "value": 80
+              }
+            ]
+          },
+          "unit": "percent"
+        }
+      },
+      "gridPos": {
+        "h": 4,
+        "w": 4,
+        "x": 20,
+        "y": 4
+      },
+      "id": 7,
+      "options": {
+        "colorMode": "value",
+        "graphMode": "none",
+        "justifyMode": "auto",
+        "orientation": "auto",
+        "percentChangeColorMode": "standard",
+        "reduceOptions": {
+          "calcs": [
+            "lastNotNull"
+          ],
+          "fields": "",
+          "values": false
+        },
+        "showPercentChange": false,
+        "textMode": "value",
+        "wideLayout": true
+      },
+      "pluginVersion": "13.3.2",
+      "targets": [
+        {
+          "dataset": "fixed_station_dev",
+          "datasource": {
+            "type": "grafana-postgresql-datasource",
+            "uid": "bg7834giqzjlse"
+          },
+          "editorMode": "code",
+          "format": "table",
+          "rawQuery": true,
+          "rawSql": "SELECT\r\n    ROUND(\r\n        COUNT(DISTINCT ts)\r\n        FILTER (WHERE flags = 0)\r\n        * 100.0 / 168,\r\n        1\r\n    ) AS completeness\r\nFROM public.samples\r\nWHERE station_id = ${station_id:sqlstring}\r\n    AND ts > NOW() - INTERVAL '168 hours'\r\n    AND ts <= NOW();",
+          "refId": "A",
+          "sql": {
+            "columns": [
+              {
+                "parameters": [],
+                "type": "function"
+              }
+            ],
+            "groupBy": [
+              {
+                "property": {
+                  "type": "string"
+                },
+                "type": "groupBy"
+              }
+            ],
+            "limit": 50
+          }
+        }
+      ],
+      "title": "Kelengkapan Data 7 Hari",
+      "type": "stat"
+    },
+    {
+      "datasource": {
+        "type": "grafana-postgresql-datasource",
+        "uid": "bg7834giqzjlse"
+      },
+      "description": "Tren kelembapan tanah gambut pada kedalaman 10, 25, dan 40 cm. Hanya menampilkan pembacaan sensor valid.",
+      "fieldConfig": {
+        "defaults": {
+          "color": {
+            "mode": "palette-classic"
+          },
+          "custom": {
+            "axisBorderShow": false,
+            "axisCenteredZero": false,
+            "axisColorMode": "text",
+            "axisLabel": "",
+            "axisPlacement": "auto",
+            "axisSoftMin": 0,
+            "barAlignment": 0,
+            "barWidthFactor": 0.6,
+            "drawStyle": "line",
+            "fillOpacity": 5,
+            "gradientMode": "none",
+            "hideFrom": {
+              "legend": false,
+              "tooltip": false,
+              "viz": false
+            },
+            "insertNulls": false,
+            "lineInterpolation": "linear",
+            "lineWidth": 2,
+            "pointSize": 4,
+            "scaleDistribution": {
+              "type": "linear"
+            },
+            "showPoints": "always",
+            "showValues": false,
+            "spanNulls": false,
+            "stacking": {
+              "group": "A",
+              "mode": "none"
+            },
+            "thresholdsStyle": {
+              "mode": "off"
+            }
+          },
+          "decimals": 1,
+          "min": 100,
+          "thresholds": {
+            "mode": "absolute",
+            "steps": [
+              {
+                "color": "green",
+                "value": 0
+              },
+              {
+                "color": "red",
+                "value": 80
+              }
+            ]
+          },
+          "unit": "percent"
+        },
+        "overrides": [
+          {
+            "matcher": {
+              "id": "byName",
+              "options": "10 cm",
+              "scope": "series"
+            },
+            "properties": [
+              {
+                "id": "color",
+                "value": {
+                  "fixedColor": "blue",
+                  "mode": "fixed"
+                }
+              }
+            ]
+          },
+          {
+            "matcher": {
+              "id": "byName",
+              "options": "25 cm",
+              "scope": "series"
+            },
+            "properties": [
+              {
+                "id": "color",
+                "value": {
+                  "fixedColor": "green",
+                  "mode": "fixed"
+                }
+              }
+            ]
+          },
+          {
+            "matcher": {
+              "id": "byName",
+              "options": "40 cm",
+              "scope": "series"
+            },
+            "properties": [
+              {
+                "id": "color",
+                "value": {
+                  "fixedColor": "orange",
+                  "mode": "fixed"
+                }
+              }
+            ]
+          }
+        ]
+      },
+      "gridPos": {
+        "h": 12,
+        "w": 16,
+        "x": 0,
+        "y": 8
+      },
+      "id": 8,
+      "options": {
+        "legend": {
+          "calcs": [],
+          "displayMode": "list",
+          "placement": "bottom",
+          "showLegend": true
+        },
+        "tooltip": {
+          "hideZeros": false,
+          "mode": "multi",
+          "sort": "none"
+        }
+      },
+      "pluginVersion": "13.3.2",
+      "targets": [
+        {
+          "dataset": "fixed_station_dev",
+          "datasource": {
+            "type": "grafana-postgresql-datasource",
+            "uid": "bg7834giqzjlse"
+          },
+          "editorMode": "code",
+          "format": "time_series",
+          "rawQuery": true,
+          "rawSql": "SELECT\r\n    ts AS \"time\",\r\n    CASE WHEN (flags & 1) = 0\r\n        THEN soil_pct_10\r\n    END AS \"10 cm\",\r\n    CASE WHEN (flags & 2) = 0\r\n        THEN soil_pct_25\r\n    END AS \"25 cm\",\r\n    CASE WHEN (flags & 4) = 0\r\n        THEN soil_pct_40\r\n    END AS \"40 cm\"\r\nFROM public.samples\r\nWHERE station_id = ${station_id:sqlstring}\r\n    AND $__timeFilter(ts)\r\nORDER BY ts ASC;",
+          "refId": "A",
+          "sql": {
+            "columns": [
+              {
+                "parameters": [],
+                "type": "function"
+              }
+            ],
+            "groupBy": [
+              {
+                "property": {
+                  "type": "string"
+                },
+                "type": "groupBy"
+              }
+            ],
+            "limit": 50
+          }
+        }
+      ],
+      "title": "Kelembapan Tanah per Kedalaman",
+      "type": "timeseries"
+    },
+    {
+      "datasource": {
+        "type": "grafana-postgresql-datasource",
+        "uid": "bg7834giqzjlse"
+      },
+      "description": "Kelembapan terbaru dan selisih terhadap pengukuran 24 jam sebelumnya.",
+      "fieldConfig": {
+        "defaults": {
+          "color": {
+            "mode": "thresholds"
+          },
+          "decimals": 1,
+          "displayName": "${__field.name} · ${__field.labels.delta}",
+          "max": 100,
+          "min": 0,
+          "noValue": "N/A",
+          "thresholds": {
+            "mode": "absolute",
+            "steps": [
+              {
+                "color": "green",
+                "value": 0
+              },
+              {
+                "color": "red",
+                "value": 80
+              }
+            ]
+          },
+          "unit": "percent"
+        },
+        "overrides": [
+          {
+            "matcher": {
+              "id": "byName",
+              "options": "10 cm",
+              "scope": "series"
+            },
+            "properties": [
+              {
+                "id": "color",
+                "value": {
+                  "fixedColor": "blue",
+                  "mode": "fixed"
+                }
+              }
+            ]
+          },
+          {
+            "matcher": {
+              "id": "byName",
+              "options": "25 cm",
+              "scope": "series"
+            },
+            "properties": [
+              {
+                "id": "color",
+                "value": {
+                  "fixedColor": "green",
+                  "mode": "fixed"
+                }
+              }
+            ]
+          },
+          {
+            "matcher": {
+              "id": "byName",
+              "options": "40 cm",
+              "scope": "series"
+            },
+            "properties": [
+              {
+                "id": "color",
+                "value": {
+                  "fixedColor": "orange",
+                  "mode": "fixed"
+                }
+              }
+            ]
+          }
+        ]
+      },
+      "gridPos": {
+        "h": 6,
+        "w": 8,
+        "x": 16,
+        "y": 8
+      },
+      "id": 9,
+      "options": {
+        "displayMode": "basic",
+        "legend": {
+          "calcs": [],
+          "displayMode": "list",
+          "placement": "bottom",
+          "showLegend": false
+        },
+        "maxVizHeight": 300,
+        "minVizHeight": 16,
+        "minVizWidth": 8,
+        "namePlacement": "top",
+        "orientation": "horizontal",
+        "reduceOptions": {
+          "calcs": [
+            "lastNotNull"
+          ],
+          "fields": "",
+          "values": false
+        },
+        "showUnfilled": true,
+        "sizing": "auto",
+        "textMode": "value_and_name",
+        "valueMode": "color"
+      },
+      "pluginVersion": "13.3.2",
+      "targets": [
+        {
+          "dataset": "fixed_station_dev",
+          "datasource": {
+            "type": "grafana-postgresql-datasource",
+            "uid": "bg7834giqzjlse"
+          },
+          "editorMode": "code",
+          "format": "table",
+          "rawQuery": true,
+          "rawSql": "WITH latest AS (\r\n    SELECT *\r\n    FROM public.samples\r\n    WHERE station_id = ${station_id:sqlstring}\r\n    ORDER BY ts DESC, received_at DESC\r\n    LIMIT 1\r\n),\r\nprevious AS (\r\n    SELECT s.*\r\n    FROM public.samples s\r\n    JOIN latest l\r\n        ON s.station_id = l.station_id\r\n        AND s.ts = l.ts - INTERVAL '24 hours'\r\n    ORDER BY s.received_at DESC\r\n    LIMIT 1\r\n)\r\nSELECT\r\n    v.depth AS depth,\r\n    ROUND(v.current_pct::numeric, 1) AS moisture,\r\n    CASE\r\n        WHEN v.current_pct IS NULL\r\n          OR v.previous_pct IS NULL THEN 'N/A'\r\n        WHEN ROUND(\r\n            (v.current_pct - v.previous_pct)::numeric, 1\r\n        ) = 0 THEN '▬ stabil'\r\n        ELSE\r\n            CASE\r\n                WHEN v.current_pct > v.previous_pct THEN '▲ '\r\n                ELSE '▼ '\r\n            END\r\n            || TO_CHAR(\r\n                ABS(v.current_pct - v.previous_pct)::numeric,\r\n                'FM990.0'\r\n            )\r\n            || ' pp'\r\n    END AS delta\r\nFROM latest l\r\nLEFT JOIN previous p ON TRUE\r\nCROSS JOIN LATERAL (\r\n    VALUES\r\n        ('10 cm', l.soil_pct_10, p.soil_pct_10),\r\n        ('25 cm', l.soil_pct_25, p.soil_pct_25),\r\n        ('40 cm', l.soil_pct_40, p.soil_pct_40)\r\n) AS v(depth, current_pct, previous_pct);",
+          "refId": "A",
+          "sql": {
+            "columns": [
+              {
+                "parameters": [],
+                "type": "function"
+              }
+            ],
+            "groupBy": [
+              {
+                "property": {
+                  "type": "string"
+                },
+                "type": "groupBy"
+              }
+            ],
+            "limit": 50
+          }
+        }
+      ],
+      "title": "Nilai Terkini & Perubahan 24 Jam",
+      "transformations": [
+        {
+          "id": "rowsToFields",
+          "options": {}
+        }
+      ],
+      "type": "bargauge"
+    },
+    {
+      "datasource": {
+        "type": "grafana-postgresql-datasource",
+        "uid": "bg7834giqzjlse"
+      },
+      "description": "\tArus terkini, estimasi tegangan shunt 120 ohm, dan rentang kelembapan 7 hari pada kedalaman 10 cm.",
+      "fieldConfig": {
+        "defaults": {
+          "color": {
+            "mode": "thresholds"
+          },
+          "custom": {
+            "align": "auto",
+            "cellOptions": {
+              "type": "auto"
+            },
+            "footer": {
+              "reducers": []
+            },
+            "inspect": false,
+            "minWidth": 50,
+            "wrapHeaderText": false,
+            "wrapText": true
+          },
+          "noValue": "N/A",
+          "thresholds": {
+            "mode": "absolute",
+            "steps": [
+              {
+                "color": "green",
+                "value": 0
+              },
+              {
+                "color": "red",
+                "value": 80
+              }
+            ]
+          }
+        },
+        "overrides": [
+          {
+            "matcher": {
+              "id": "byName",
+              "options": "Parameter",
+              "scope": "series"
+            },
+            "properties": [
+              {
+                "id": "custom.align",
+                "value": "left"
+              }
+            ]
+          },
+          {
+            "matcher": {
+              "id": "byName",
+              "options": "Nilai",
+              "scope": "series"
+            },
+            "properties": [
+              {
+                "id": "custom.align",
+                "value": "right"
+              }
+            ]
+          }
+        ]
+      },
+      "gridPos": {
+        "h": 6,
+        "w": 8,
+        "x": 16,
+        "y": 14
+      },
+      "id": 13,
+      "options": {
+        "cellHeight": "sm",
+        "showHeader": false,
+        "zebraStriping": false
+      },
+      "pluginVersion": "13.3.2",
+      "targets": [
+        {
+          "dataset": "fixed_station_dev",
+          "datasource": {
+            "type": "grafana-postgresql-datasource",
+            "uid": "bg7834giqzjlse"
+          },
+          "editorMode": "code",
+          "format": "table",
+          "rawQuery": true,
+          "rawSql": "WITH latest AS (\r\n    SELECT soil_ma_10\r\n    FROM public.samples\r\n    WHERE station_id = ${station_id:sqlstring}\r\n    ORDER BY ts DESC, received_at DESC\r\n    LIMIT 1\r\n),\r\nstats AS (\r\n    SELECT\r\n        MIN(soil_pct_10) AS min_pct,\r\n        MAX(soil_pct_10) AS max_pct\r\n    FROM public.samples\r\n    WHERE station_id = ${station_id:sqlstring}\r\n        AND ts > NOW() - INTERVAL '7 days'\r\n        AND ts <= NOW()\r\n        AND (flags & 1) = 0\r\n)\r\nSELECT\r\n    'Arus sensor 4–20 mA' AS \"Parameter\",\r\n    COALESCE(\r\n        TO_CHAR(\r\n            (SELECT soil_ma_10 FROM latest)::numeric,\r\n            'FM990.0'\r\n        ) || ' mA',\r\n        'N/A'\r\n    ) AS \"Nilai\"\r\n\r\nUNION ALL\r\n\r\nSELECT\r\n    'Tegangan shunt 120 Ω',\r\n    COALESCE(\r\n        TO_CHAR(\r\n            (SELECT soil_ma_10 FROM latest)::numeric * 0.12,\r\n            'FM990.00'\r\n        ) || ' V',\r\n        'N/A'\r\n    )\r\n\r\nUNION ALL\r\n\r\nSELECT\r\n    'Rentang 7 hari (min–maks)',\r\n    COALESCE(\r\n        TO_CHAR(min_pct::numeric, 'FM990.0')\r\n        || '% – ' ||\r\n        TO_CHAR(max_pct::numeric, 'FM990.0')\r\n        || '%',\r\n        'N/A'\r\n    )\r\nFROM stats;",
+          "refId": "A",
+          "sql": {
+            "columns": [
+              {
+                "parameters": [],
+                "type": "function"
+              }
+            ],
+            "groupBy": [
+              {
+                "property": {
+                  "type": "string"
+                },
+                "type": "groupBy"
+              }
+            ],
+            "limit": 50
+          }
+        }
+      ],
+      "title": "Ringkasan Sensor (10 cm)",
+      "type": "table"
+    },
+    {
+      "datasource": {
+        "type": "grafana-postgresql-datasource",
+        "uid": "bg7834giqzjlse"
+      },
+      "description": "UART/Modbus · anemometer ZTS-3000 · sampel per jam. Hanya menampilkan pembacaan valid.",
+      "fieldConfig": {
+        "defaults": {
+          "color": {
+            "fixedColor": "purple",
+            "mode": "fixed"
+          },
+          "custom": {
+            "axisBorderShow": false,
+            "axisCenteredZero": false,
+            "axisColorMode": "text",
+            "axisLabel": "",
+            "axisPlacement": "auto",
+            "barAlignment": 0,
+            "barWidthFactor": 0.6,
+            "drawStyle": "line",
+            "fillOpacity": 15,
+            "gradientMode": "none",
+            "hideFrom": {
+              "legend": false,
+              "tooltip": false,
+              "viz": false
+            },
+            "insertNulls": false,
+            "lineInterpolation": "linear",
+            "lineWidth": 2,
+            "pointSize": 4,
+            "scaleDistribution": {
+              "type": "linear"
+            },
+            "showPoints": "always",
+            "showValues": false,
+            "spanNulls": false,
+            "stacking": {
+              "group": "A",
+              "mode": "none"
+            },
+            "thresholdsStyle": {
+              "mode": "off"
+            }
+          },
+          "decimals": 1,
+          "min": 0,
+          "thresholds": {
+            "mode": "absolute",
+            "steps": [
+              {
+                "color": "green",
+                "value": 0
+              },
+              {
+                "color": "red",
+                "value": 80
+              }
+            ]
+          },
+          "unit": "velocityms"
+        }
+      },
+      "gridPos": {
+        "h": 12,
+        "w": 10,
+        "x": 0,
+        "y": 20
+      },
+      "id": 14,
+      "options": {
+        "legend": {
+          "calcs": [],
+          "displayMode": "list",
+          "placement": "bottom",
+          "showLegend": true
+        },
+        "tooltip": {
+          "hideZeros": false,
+          "mode": "multi",
+          "sort": "none"
+        }
+      },
+      "pluginVersion": "13.3.2",
+      "targets": [
+        {
+          "dataset": "fixed_station_dev",
+          "datasource": {
+            "type": "grafana-postgresql-datasource",
+            "uid": "bg7834giqzjlse"
+          },
+          "editorMode": "code",
+          "format": "time_series",
+          "rawQuery": true,
+          "rawSql": "SELECT\r\n    ts AS \"time\",\r\n    CASE\r\n        WHEN (flags & 8) = 0 THEN wind_ms\r\n        ELSE NULL\r\n    END AS \"Kecepatan Angin\"\r\nFROM public.samples\r\nWHERE station_id = ${station_id:sqlstring}\r\n    AND $__timeFilter(ts)\r\nORDER BY ts ASC;",
+          "refId": "A",
+          "sql": {
+            "columns": [
+              {
+                "parameters": [],
+                "type": "function"
+              }
+            ],
+            "groupBy": [
+              {
+                "property": {
+                  "type": "string"
+                },
+                "type": "groupBy"
+              }
+            ],
+            "limit": 50
+          }
+        }
+      ],
+      "title": "Kecepatan Angin (m/s)",
+      "type": "timeseries"
+    },
+    {
+      "datasource": {
+        "type": "grafana-postgresql-datasource",
+        "uid": "bg7834giqzjlse"
+      },
+      "description": "Jarum menunjukkan arah angin terakhir, batang menunjukkan frekuensi arah angin selama 7 hari.",
+      "gridPos": {
+        "h": 12,
+        "w": 6,
+        "x": 10,
+        "y": 20
+      },
+      "id": 15,
+      "options": {
+        "baidu": {
+          "callback": "bmapReady",
+          "key": ""
+        },
+        "editor": {
+          "format": "auto"
+        },
+        "editorMode": "code",
+        "gaode": {
+          "key": "",
+          "plugin": "AMap.Scale,AMap.ToolBar"
+        },
+        "getOption": "const directions = [\n  \"U\", \"TL\", \"T\", \"TG\",\n  \"S\", \"BD\", \"B\", \"BL\"\n];\n\nconst fullNames = [\n  \"Utara\",\n  \"Timur Laut\",\n  \"Timur\",\n  \"Tenggara\",\n  \"Selatan\",\n  \"Barat Daya\",\n  \"Barat\",\n  \"Barat Laut\"\n];\n\nconst frame = context.panel.data.series.find(\n  s => s.fields.some(f => f.name === \"frequency\")\n);\n\nif (!frame) {\n  return {\n    title: {\n      text: \"NO DATA\",\n      left: \"center\",\n      top: \"middle\"\n    },\n    series: []\n  };\n}\n\nconst readField = name => {\n  const field = frame.fields.find(f => f.name === name);\n  return field ? Array.from(field.values) : [];\n};\n\nconst sectors = readField(\"sector\");\nconst frequencies = readField(\"frequency\");\nconst lastValues = readField(\"last_direction\");\n\nconst counts = Array(8).fill(0);\n\nsectors.forEach((sector, i) => {\n  counts[Number(sector)] =\n    Number(frequencies[i]) || 0;\n});\n\nconst total = counts.reduce((a, b) => a + b, 0);\n\nconst percentages = counts.map(\n  n => total > 0 ? n * 100 / total : 0\n);\n\nconst rawDirection = lastValues[0];\n\nconst hasDirection =\n  rawDirection !== null &&\n  rawDirection !== undefined &&\n  Number.isFinite(Number(rawDirection)) &&\n  Number(rawDirection) >= 0 &&\n  Number(rawDirection) < 360;\n\nconst lastDirection = hasDirection\n  ? Number(rawDirection)\n  : 0;\n\nconst lastSector =\n  Math.floor((lastDirection + 22.5) / 45) % 8;\n\nconst maxCount = Math.max(...counts);\n\nconst dominant = total > 0\n  ? fullNames.filter((name, i) => counts[i] === maxCount)\n    .join(\" / \")\n  : \"N/A\";\n\nconst lastText = hasDirection\n  ? `${lastDirection}° - ${fullNames[lastSector]}`\n  : \"N/A\";\n\nconst radialMax = Math.max(\n  25,\n  Math.ceil(Math.max(...percentages) / 25) * 25\n);\n\nconst center = [\"50%\", \"43%\"];\nconst radius = \"65%\";\n\nreturn {\n  animation: false,\n  backgroundColor: \"transparent\",\n\n  textStyle: {\n    color: \"#B8B9BE\"\n  },\n\n  tooltip: {\n    trigger: \"item\",\n    formatter: p => {\n      const i = p.dataIndex;\n\n      return fullNames[i] +\n        \"<br/>Frekuensi: \" +\n        percentages[i].toFixed(1) + \"%\" +\n        \"<br/>Sampel: \" + counts[i];\n    }\n  },\n\n  polar: {\n    center: center,\n    radius: radius\n  },\n\n  angleAxis: {\n    type: \"category\",\n    data: directions,\n    startAngle: 112.5,\n    clockwise: true,\n    boundaryGap: true,\n\n    axisLine: {\n      show: false\n    },\n\n    axisTick: {\n      show: false\n    },\n\n    axisLabel: {\n      color: \"#B8B9BE\",\n      fontSize: 12\n    },\n\n    splitLine: {\n      show: true,\n      lineStyle: {\n        color: \"#34363B\"\n      }\n    }\n  },\n\n  radiusAxis: {\n    min: 0,\n    max: radialMax,\n    interval: 25,\n\n    axisLabel: {\n      color: \"#989BA2\",\n      fontSize: 9,\n      formatter: \"{value}%\"\n    },\n\n    axisLine: {\n      show: false\n    },\n\n    axisTick: {\n      show: false\n    },\n\n    splitLine: {\n      lineStyle: {\n        color: \"#34363B\"\n      }\n    }\n  },\n\n  series: [\n    {\n      name: \"Distribusi Arah Angin\",\n      type: \"bar\",\n      coordinateSystem: \"polar\",\n      data: percentages,\n      barWidth: \"75%\",\n\n      itemStyle: {\n        color: \"#5794F2\",\n        opacity: 0.65,\n        borderColor: \"#5794F2\",\n        borderWidth: 1\n      },\n\n      z: 2\n    },\n\n    {\n      name: \"Arah Terakhir\",\n      type: \"gauge\",\n\n      center: center,\n      radius: radius,\n\n      min: 0,\n      max: 360,\n\n      startAngle: 90,\n      endAngle: -270,\n      clockwise: true,\n\n      axisLine: {\n        show: false\n      },\n\n      axisTick: {\n        show: false\n      },\n\n      splitLine: {\n        show: false\n      },\n\n      axisLabel: {\n        show: false\n      },\n\n      pointer: {\n        show: hasDirection,\n        length: \"95%\",\n        width: 5,\n        itemStyle: {\n          color: \"#FF9830\"\n        }\n      },\n\n      anchor: {\n        show: hasDirection,\n        size: 8,\n        showAbove: true,\n        itemStyle: {\n          color: \"#FF9830\"\n        }\n      },\n\n      title: {\n        show: false\n      },\n\n      detail: {\n        show: false\n      },\n\n      tooltip: {\n        show: false\n      },\n\n      data: hasDirection\n        ? [{ value: lastDirection }]\n        : [],\n\n      z: 10\n    }\n  ],\n\n  title: {\n    left: \"center\",\n    bottom: 5,\n\n    text: \"Arah terakhir: \" + lastText,\n\n    subtext:\n      \"Dominan 7 hari: \" + dominant +\n      \"\\nSampel valid: \" + total,\n\n    textStyle: {\n      fontSize: 13,\n      fontWeight: \"normal\",\n      color: \"#FF9830\"\n    },\n\n    subtextStyle: {\n      fontSize: 11,\n      color: \"#B8B9BE\",\n      lineHeight: 18\n    }\n  }\n};",
+        "google": {
+          "callback": "gmapReady",
+          "key": ""
+        },
+        "map": "none",
+        "renderer": "canvas",
+        "themeEditor": {
+          "config": "{}",
+          "name": "default"
+        },
+        "visualEditor": {
+          "code": "return {\n  dataset: context.editor.dataset,\n  series: context.editor.series,\n  xAxis: {\n    type: 'time',\n  },\n  yAxis: {\n    type: 'value',\n    min: 'dataMin',\n  },\n}\n",
+          "dataset": [],
+          "series": []
+        }
+      },
+      "pluginVersion": "7.3.0",
+      "targets": [
+        {
+          "dataset": "fixed_station_dev",
+          "datasource": {
+            "type": "grafana-postgresql-datasource",
+            "uid": "bg7834giqzjlse"
+          },
+          "editorMode": "code",
+          "format": "table",
+          "rawQuery": true,
+          "rawSql": "WITH sectors AS (\r\n    SELECT generate_series(0, 7) AS sector\r\n),\r\nvalid_data AS (\r\n    SELECT\r\n        FLOOR((wind_dir + 22.5) / 45)::int % 8\r\n            AS sector\r\n    FROM public.samples\r\n    WHERE station_id = ${station_id:sqlstring}\r\n        AND ts > NOW() - INTERVAL '7 days'\r\n        AND ts <= NOW()\r\n        AND (flags & 16) = 0\r\n        AND wind_dir BETWEEN 0 AND 359\r\n),\r\ndistribution AS (\r\n    SELECT sector, COUNT(*) AS samples\r\n    FROM valid_data\r\n    GROUP BY sector\r\n),\r\nlatest AS (\r\n    SELECT\r\n        CASE\r\n            WHEN (flags & 16) = 0\r\n            THEN wind_dir\r\n            ELSE NULL\r\n        END AS last_direction\r\n    FROM public.samples\r\n    WHERE station_id = ${station_id:sqlstring}\r\n    ORDER BY ts DESC, received_at DESC\r\n    LIMIT 1\r\n)\r\nSELECT\r\n    s.sector,\r\n    COALESCE(d.samples, 0)::int AS frequency,\r\n    (SELECT last_direction FROM latest)\r\n        AS last_direction\r\nFROM sectors s\r\nLEFT JOIN distribution d\r\n    ON s.sector = d.sector\r\nORDER BY s.sector;",
+          "refId": "A",
+          "sql": {
+            "columns": [
+              {
+                "parameters": [],
+                "type": "function"
+              }
+            ],
+            "groupBy": [
+              {
+                "property": {
+                  "type": "string"
+                },
+                "type": "groupBy"
+              }
+            ],
+            "limit": 50
+          }
+        }
+      ],
+      "title": "Arah Angin & Distribusi 7 Hari",
+      "type": "volkovlabs-echarts-panel"
+    },
+    {
+      "datasource": {
+        "type": "grafana-postgresql-datasource",
+        "uid": "bg7834giqzjlse"
+      },
+      "description": "Dihitung dari sampel kecepatan angin VALID selama 7 hari terakhir.",
+      "fieldConfig": {
+        "defaults": {
+          "color": {
+            "mode": "thresholds"
+          },
+          "custom": {
+            "align": "auto",
+            "cellOptions": {
+              "type": "auto"
+            },
+            "footer": {
+              "reducers": []
+            },
+            "inspect": false,
+            "minWidth": 50
+          },
+          "noValue": "N/A",
+          "thresholds": {
+            "mode": "absolute",
+            "steps": [
+              {
+                "color": "green",
+                "value": 0
+              },
+              {
+                "color": "red",
+                "value": 80
+              }
+            ]
+          }
+        },
+        "overrides": [
+          {
+            "matcher": {
+              "id": "byName",
+              "options": "Parameter",
+              "scope": "series"
+            },
+            "properties": [
+              {
+                "id": "custom.align",
+                "value": "left"
+              }
+            ]
+          },
+          {
+            "matcher": {
+              "id": "byName",
+              "options": "Nilai",
+              "scope": "series"
+            },
+            "properties": [
+              {
+                "id": "custom.align",
+                "value": "right"
+              }
+            ]
+          }
+        ]
+      },
+      "gridPos": {
+        "h": 6,
+        "w": 8,
+        "x": 16,
+        "y": 20
+      },
+      "id": 16,
+      "options": {
+        "cellHeight": "sm",
+        "showHeader": false,
+        "zebraStriping": false
+      },
+      "pluginVersion": "13.3.2",
+      "targets": [
+        {
+          "dataset": "fixed_station_dev",
+          "datasource": {
+            "type": "grafana-postgresql-datasource",
+            "uid": "bg7834giqzjlse"
+          },
+          "editorMode": "code",
+          "format": "table",
+          "rawQuery": true,
+          "rawSql": "WITH valid AS (\r\n    SELECT ts, wind_ms\r\n    FROM public.samples\r\n    WHERE station_id = ${station_id:sqlstring}\r\n        AND ts > NOW() - INTERVAL '7 days'\r\n        AND ts <= NOW()\r\n        AND (flags & 8) = 0\r\n        AND wind_ms IS NOT NULL\r\n),\r\nstats AS (\r\n    SELECT\r\n        AVG(wind_ms) AS avg_speed,\r\n        COUNT(*) FILTER (WHERE wind_ms < 0.5)\r\n            * 100.0 / NULLIF(COUNT(*), 0)\r\n            AS calm_pct\r\n    FROM valid\r\n),\r\npeak AS (\r\n    SELECT ts, wind_ms\r\n    FROM valid\r\n    ORDER BY wind_ms DESC, ts DESC\r\n    LIMIT 1\r\n),\r\nhourly AS (\r\n    SELECT\r\n        EXTRACT(\r\n            HOUR FROM ts AT TIME ZONE 'Asia/Jakarta'\r\n        )::int AS hour_wib,\r\n        AVG(wind_ms) AS avg_speed\r\n    FROM valid\r\n    GROUP BY 1\r\n)\r\nSELECT\r\n    'Rata-rata' AS \"Parameter\",\r\n    COALESCE(\r\n        TO_CHAR(avg_speed::numeric, 'FM990.0')\r\n        || ' m/s', 'N/A'\r\n    ) AS \"Nilai\"\r\nFROM stats\r\n\r\nUNION ALL\r\n\r\nSELECT\r\n    'Maksimum sampel jam-an',\r\n    COALESCE(\r\n        (\r\n            SELECT\r\n                TO_CHAR(wind_ms::numeric, 'FM990.0')\r\n                || ' m/s - '\r\n                || TO_CHAR(\r\n                    ts AT TIME ZONE 'Asia/Jakarta',\r\n                    'DD/MM HH24:MI'\r\n                )\r\n            FROM peak\r\n        ), 'N/A'\r\n    )\r\n\r\nUNION ALL\r\n\r\nSELECT\r\n    'Sampel tenang (< 0.5 m/s)',\r\n    COALESCE(\r\n        TO_CHAR(calm_pct, 'FM990.0') || '%',\r\n        'N/A'\r\n    )\r\nFROM stats\r\n\r\nUNION ALL\r\n\r\nSELECT\r\n    'Pola harian',\r\n    COALESCE(\r\n        (\r\n            SELECT\r\n                'Puncak '\r\n                || LPAD(hour_wib::text, 2, '0')\r\n                || ':00 WIB'\r\n            FROM hourly\r\n            ORDER BY avg_speed DESC, hour_wib\r\n            LIMIT 1\r\n        ), 'N/A'\r\n    );",
+          "refId": "A",
+          "sql": {
+            "columns": [
+              {
+                "parameters": [],
+                "type": "function"
+              }
+            ],
+            "groupBy": [
+              {
+                "property": {
+                  "type": "string"
+                },
+                "type": "groupBy"
+              }
+            ],
+            "limit": 50
+          }
+        }
+      ],
+      "title": "Ringkasan Angin 7 Hari",
+      "type": "table"
+    },
+    {
+      "datasource": {
+        "type": "grafana-postgresql-datasource",
+        "uid": "bg7834giqzjlse"
+      },
+      "description": "Rata-rata kecepatan angin berdasarkan jam WIB selama 7 hari terakhir, menggunakan sampel valid.",
+      "fieldConfig": {
+        "defaults": {
+          "color": {
+            "fixedColor": "purple",
+            "mode": "fixed"
+          },
+          "custom": {
+            "axisBorderShow": false,
+            "axisCenteredZero": false,
+            "axisColorMode": "text",
+            "axisLabel": "",
+            "axisPlacement": "auto",
+            "fillOpacity": 80,
+            "gradientMode": "none",
+            "hideFrom": {
+              "legend": false,
+              "tooltip": false,
+              "viz": false
+            },
+            "lineWidth": 0,
+            "scaleDistribution": {
+              "type": "linear"
+            },
+            "thresholdsStyle": {
+              "mode": "off"
+            }
+          },
+          "decimals": 1,
+          "min": 0,
+          "thresholds": {
+            "mode": "absolute",
+            "steps": [
+              {
+                "color": "green",
+                "value": 0
+              },
+              {
+                "color": "red",
+                "value": 80
+              }
+            ]
+          },
+          "unit": "velocityms"
+        },
+        "overrides": [
+          {
+            "matcher": {
+              "id": "byName",
+              "options": "Jam",
+              "scope": "series"
+            },
+            "properties": [
+              {
+                "id": "unit",
+                "value": null
+              }
+            ]
+          }
+        ]
+      },
+      "gridPos": {
+        "h": 6,
+        "w": 8,
+        "x": 16,
+        "y": 26
+      },
+      "id": 17,
+      "options": {
+        "barRadius": 0,
+        "barWidth": 0.9,
+        "fullHighlight": false,
+        "groupWidth": 0.7,
+        "legend": {
+          "calcs": [],
+          "displayMode": "list",
+          "placement": "bottom",
+          "showLegend": false
+        },
+        "orientation": "vertical",
+        "showValue": "never",
+        "stacking": "none",
+        "tooltip": {
+          "hideZeros": false,
+          "mode": "single",
+          "sort": "none"
+        },
+        "xField": "Jam",
+        "xTickLabelRotation": 0,
+        "xTickLabelSpacing": 200
+      },
+      "pluginVersion": "13.3.2",
+      "targets": [
+        {
+          "dataset": "fixed_station_dev",
+          "datasource": {
+            "type": "grafana-postgresql-datasource",
+            "uid": "bg7834giqzjlse"
+          },
+          "editorMode": "code",
+          "format": "table",
+          "rawQuery": true,
+          "rawSql": "WITH hours AS (\r\n    SELECT generate_series(0, 23) AS hour_wib\r\n),\r\nhourly AS (\r\n    SELECT\r\n        EXTRACT(\r\n            HOUR FROM ts AT TIME ZONE 'Asia/Jakarta'\r\n        )::int AS hour_wib,\r\n        AVG(wind_ms) AS avg_speed\r\n    FROM public.samples\r\n    WHERE station_id = ${station_id:sqlstring}\r\n        AND ts > NOW() - INTERVAL '7 days'\r\n        AND ts <= NOW()\r\n        AND (flags & 8) = 0\r\n        AND wind_ms IS NOT NULL\r\n    GROUP BY 1\r\n)\r\nSELECT\r\n    LPAD(h.hour_wib::text, 2, '0') AS \"Jam\",\r\n    ROUND(a.avg_speed::numeric, 2)\r\n        AS \"Rata-rata Angin\"\r\nFROM hours h\r\nLEFT JOIN hourly a\r\n    ON h.hour_wib = a.hour_wib\r\nORDER BY h.hour_wib;",
+          "refId": "A",
+          "sql": {
+            "columns": [
+              {
+                "parameters": [],
+                "type": "function"
+              }
+            ],
+            "groupBy": [
+              {
+                "property": {
+                  "type": "string"
+                },
+                "type": "groupBy"
+              }
+            ],
+            "limit": 50
+          }
+        }
+      ],
+      "title": "Pola Rata-rata Angin per Jam",
+      "type": "barchart"
+    },
+    {
+      "datasource": {
+        "type": "grafana-postgresql-datasource",
+        "uid": "bg7834giqzjlse"
+      },
+      "description": "Tren tegangan aki berdasarkan VBAT_SENSE. Hanya menampilkan sampel valid.",
+      "fieldConfig": {
+        "defaults": {
+          "color": {
+            "fixedColor": "#73bf69",
+            "mode": "fixed"
+          },
+          "custom": {
+            "axisBorderShow": false,
+            "axisCenteredZero": false,
+            "axisColorMode": "text",
+            "axisLabel": "",
+            "axisPlacement": "auto",
+            "axisSoftMax": 14,
+            "axisSoftMin": 10,
+            "barAlignment": 0,
+            "barWidthFactor": 0.6,
+            "drawStyle": "line",
+            "fillOpacity": 0,
+            "gradientMode": "none",
+            "hideFrom": {
+              "legend": false,
+              "tooltip": false,
+              "viz": false
+            },
+            "insertNulls": false,
+            "lineInterpolation": "linear",
+            "lineWidth": 2,
+            "pointSize": 4,
+            "scaleDistribution": {
+              "type": "linear"
+            },
+            "showPoints": "always",
+            "showValues": false,
+            "spanNulls": false,
+            "stacking": {
+              "group": "A",
+              "mode": "none"
+            },
+            "thresholdsStyle": {
+              "mode": "off"
+            }
+          },
+          "decimals": 1,
+          "thresholds": {
+            "mode": "absolute",
+            "steps": [
+              {
+                "color": "green",
+                "value": 0
+              }
+            ]
+          },
+          "unit": "volt"
+        }
+      },
+      "gridPos": {
+        "h": 7,
+        "w": 11,
+        "x": 0,
+        "y": 32
+      },
+      "id": 18,
+      "options": {
+        "legend": {
+          "calcs": [],
+          "displayMode": "list",
+          "placement": "bottom",
+          "showLegend": false
+        },
+        "tooltip": {
+          "hideZeros": false,
+          "mode": "multi",
+          "sort": "none"
+        }
+      },
+      "pluginVersion": "13.3.2",
+      "targets": [
+        {
+          "dataset": "fixed_station_dev",
+          "datasource": {
+            "type": "grafana-postgresql-datasource",
+            "uid": "bg7834giqzjlse"
+          },
+          "editorMode": "code",
+          "format": "time_series",
+          "rawQuery": true,
+          "rawSql": "SELECT\r\n    ts AS \"time\",\r\n    CASE\r\n        WHEN (flags & 32) = 0 THEN vbat\r\n        ELSE NULL\r\n    END AS \"Tegangan Aki\"\r\nFROM public.samples\r\nWHERE station_id = ${station_id:sqlstring}\r\n    AND $__timeFilter(ts)\r\nORDER BY ts ASC;",
+          "refId": "A",
+          "sql": {
+            "columns": [
+              {
+                "parameters": [],
+                "type": "function"
+              }
+            ],
+            "groupBy": [
+              {
+                "property": {
+                  "type": "string"
+                },
+                "type": "groupBy"
+              }
+            ],
+            "limit": 50
+          }
+        }
+      ],
+      "title": "Tegangan Aki (V)",
+      "type": "timeseries"
+    },
+    {
+      "datasource": {
+        "type": "grafana-postgresql-datasource",
+        "uid": "bg7834giqzjlse"
+      },
+      "description": "Ringkasan VBAT_SENSE dan durasi sesi modem selama 7 hari terakhir.",
+      "fieldConfig": {
+        "defaults": {
+          "color": {
+            "mode": "thresholds"
+          },
+          "custom": {
+            "align": "auto",
+            "cellOptions": {
+              "type": "auto"
+            },
+            "footer": {
+              "reducers": []
+            },
+            "inspect": false,
+            "minWidth": 50,
+            "wrapText": true
+          },
+          "noValue": "N/A",
+          "thresholds": {
+            "mode": "absolute",
+            "steps": [
+              {
+                "color": "green",
+                "value": 0
+              },
+              {
+                "color": "red",
+                "value": 80
+              }
+            ]
+          }
+        },
+        "overrides": [
+          {
+            "matcher": {
+              "id": "byName",
+              "options": "Parameter",
+              "scope": "series"
+            },
+            "properties": [
+              {
+                "id": "custom.align",
+                "value": "left"
+              }
+            ]
+          },
+          {
+            "matcher": {
+              "id": "byName",
+              "options": "Nilai",
+              "scope": "series"
+            },
+            "properties": [
+              {
+                "id": "custom.align",
+                "value": "right"
+              }
+            ]
+          }
+        ]
+      },
+      "gridPos": {
+        "h": 7,
+        "w": 7,
+        "x": 11,
+        "y": 32
+      },
+      "id": 19,
+      "options": {
+        "cellHeight": "sm",
+        "showHeader": false,
+        "zebraStriping": false
+      },
+      "pluginVersion": "13.3.2",
+      "targets": [
+        {
+          "dataset": "fixed_station_dev",
+          "datasource": {
+            "type": "grafana-postgresql-datasource",
+            "uid": "bg7834giqzjlse"
+          },
+          "editorMode": "code",
+          "format": "table",
+          "rawQuery": true,
+          "rawSql": "WITH recent AS (\r\n    SELECT *\r\n    FROM public.samples\r\n    WHERE station_id = ${station_id:sqlstring}\r\n        AND ts > NOW() - INTERVAL '7 days'\r\n        AND ts <= NOW()\r\n),\r\nvalid_battery AS (\r\n    SELECT ts, vbat\r\n    FROM recent\r\n    WHERE (flags & 32) = 0\r\n        AND vbat IS NOT NULL\r\n),\r\nstats AS (\r\n    SELECT\r\n        MIN(vbat) AS min_voltage,\r\n        MAX(vbat) AS max_voltage\r\n    FROM valid_battery\r\n),\r\ndaily AS (\r\n    SELECT\r\n        (ts AT TIME ZONE 'Asia/Jakarta')::date\r\n            AS day_wib,\r\n        MIN(vbat) AS min_voltage\r\n    FROM valid_battery\r\n    GROUP BY 1\r\n),\r\ntrend AS (\r\n    SELECT\r\n        ROUND(\r\n            (a.min_voltage - b.min_voltage)::numeric,\r\n            1\r\n        ) AS delta\r\n    FROM daily a\r\n    LEFT JOIN daily b\r\n        ON b.day_wib = a.day_wib - 1\r\n    ORDER BY a.day_wib DESC\r\n    LIMIT 1\r\n)\r\nSELECT\r\n    v.parameter AS \"Parameter\",\r\n    v.value AS \"Nilai\"\r\nFROM stats s\r\nCROSS JOIN LATERAL (\r\n    VALUES\r\n    (\r\n        1,\r\n        'V min 7 hari',\r\n        COALESCE(\r\n            TO_CHAR(s.min_voltage::numeric, 'FM990.0')\r\n            || ' V', 'N/A'\r\n        )\r\n    ),\r\n    (\r\n        2,\r\n        'V maks 7 hari',\r\n        COALESCE(\r\n            TO_CHAR(s.max_voltage::numeric, 'FM990.0')\r\n            || ' V', 'N/A'\r\n        )\r\n    ),\r\n    (\r\n        3,\r\n        'Tren harian (V min)',\r\n        COALESCE(\r\n            (\r\n                SELECT CASE\r\n                    WHEN delta = 0 THEN 'Stabil'\r\n                    WHEN delta > 0 THEN\r\n                        'Naik ' || delta::text || ' V'\r\n                    WHEN delta < 0 THEN\r\n                        'Turun ' || ABS(delta)::text || ' V'\r\n                END\r\n                FROM trend\r\n            ), 'N/A'\r\n        )\r\n    ),\r\n    (\r\n        4,\r\n        'Sampel di bawah warning',\r\n        'TBD'\r\n    ),\r\n    (\r\n        5,\r\n        'Durasi sesi modem rata-rata',\r\n        COALESCE(\r\n            (\r\n                SELECT\r\n                    ROUND(AVG(dev_prev_sess_s), 0)::text\r\n                    || ' dtk'\r\n                FROM recent\r\n                WHERE dev_prev_sess_s > 0\r\n            ), 'N/A'\r\n        )\r\n    )\r\n) AS v(sort_order, parameter, value)\r\nORDER BY v.sort_order;",
+          "refId": "A",
+          "sql": {
+            "columns": [
+              {
+                "parameters": [],
+                "type": "function"
+              }
+            ],
+            "groupBy": [
+              {
+                "property": {
+                  "type": "string"
+                },
+                "type": "groupBy"
+              }
+            ],
+            "limit": 50
+          }
+        }
+      ],
+      "title": "Kesehatan Daya",
+      "type": "table"
+    },
+    {
+      "datasource": {
+        "type": "grafana-postgresql-datasource",
+        "uid": "bg7834giqzjlse"
+      },
+      "description": "Monitoring suhu dan kelembapan relatif di dalam boks perangkat menggunakan modul sensor opsional.",
+      "gridPos": {
+        "h": 7,
+        "w": 6,
+        "x": 18,
+        "y": 32
+      },
+      "id": 20,
+      "options": {
+        "baidu": {
+          "callback": "bmapReady",
+          "key": ""
+        },
+        "editor": {
+          "format": "auto"
+        },
+        "editorMode": "code",
+        "gaode": {
+          "key": "",
+          "plugin": "AMap.Scale,AMap.ToolBar"
+        },
+        "getOption": "const frame = context.panel.data.series.find(\n  s => s.fields.some(f => f.name === \"temperature\")\n);\n\nconst read = name =>\n  frame?.fields.find(f => f.name === name)?.values[0];\n\nconst format = (value, decimals, unit) => {\n  if (value === null || value === undefined ||\n    !Number.isFinite(Number(value))) {\n    return \"N/A\";\n  }\n\n  return Number(value).toFixed(decimals) + unit;\n};\n\nconst temperature = format(read(\"temperature\"), 1, \" °C\");\nconst humidity = format(read(\"humidity\"), 0, \"%\");\nconst maximum = format(read(\"max_temp\"), 1, \" °C\");\n\nconst status = read(\"sensor_status\") || \"N/A\";\n\nconst statusColor =\n  status === \"INVALID\" ? \"#F2495C\" :\n    status === \"Data tersedia\" ? \"#73BF69\" :\n      \"#FADE2A\";\n\nconst makeText = (top, text, size, color) => ({\n  type: \"text\",\n  left: 12,\n  top: top,\n  style: {\n    text: text,\n    fontSize: size,\n    fill: color\n  }\n});\n\nreturn {\n  animation: false,\n  backgroundColor: \"transparent\",\n\n  graphic: [\n    makeText(\n      8, \"Modul suhu/RH I2C (opsional)\",\n      12, \"#B8B9BE\"\n    ),\n\n    makeText(\n      34, temperature,\n      32, \"#D8D9DA\"\n    ),\n\n    makeText(\n      80, \"RH \" + humidity,\n      13, \"#B8B9BE\"\n    ),\n\n    makeText(\n      102, \"Maks. 7 hari: \" + maximum,\n      13, \"#B8B9BE\"\n    ),\n\n    makeText(\n      137, \"Sensor: \" + status,\n      12, statusColor\n    ),\n\n    makeText(\n      165, \"Berguna untuk diagnosis kondensasi\",\n      11, \"#B8B9BE\"\n    )\n  ],\n\n  series: []\n};",
+        "google": {
+          "callback": "gmapReady",
+          "key": ""
+        },
+        "map": "none",
+        "renderer": "canvas",
+        "themeEditor": {
+          "config": "{}",
+          "name": "default"
+        },
+        "visualEditor": {
+          "code": "return {\n  dataset: context.editor.dataset,\n  series: context.editor.series,\n  xAxis: {\n    type: 'time',\n  },\n  yAxis: {\n    type: 'value',\n    min: 'dataMin',\n  },\n}\n",
+          "dataset": [],
+          "series": []
+        }
+      },
+      "pluginVersion": "7.3.0",
+      "targets": [
+        {
+          "dataset": "fixed_station_dev",
+          "datasource": {
+            "type": "grafana-postgresql-datasource",
+            "uid": "bg7834giqzjlse"
+          },
+          "editorMode": "code",
+          "format": "table",
+          "rawQuery": true,
+          "rawSql": "WITH latest AS (\r\n    SELECT *\r\n    FROM public.samples\r\n    WHERE station_id = ${station_id:sqlstring}\r\n    ORDER BY ts DESC, received_at DESC\r\n    LIMIT 1\r\n),\r\nstats AS (\r\n    SELECT MAX(box_temp) AS max_temp\r\n    FROM public.samples\r\n    WHERE station_id = ${station_id:sqlstring}\r\n        AND ts > NOW() - INTERVAL '7 days'\r\n        AND ts <= NOW()\r\n        AND (flags & 64) = 0\r\n)\r\nSELECT\r\n    CASE WHEN (l.flags & 64) = 0\r\n        THEN l.box_temp\r\n    END AS temperature,\r\n\r\n    CASE WHEN (l.flags & 64) = 0\r\n        THEN l.box_rh\r\n    END AS humidity,\r\n\r\n    s.max_temp,\r\n\r\n    CASE\r\n        WHEN l.sample_id IS NULL\r\n            THEN 'Belum ada DATA'\r\n        WHEN NOT (l.raw ? 'box')\r\n            THEN 'Tidak dilaporkan'\r\n        WHEN (l.flags & 64) <> 0\r\n            THEN 'INVALID'\r\n        ELSE 'Data tersedia'\r\n    END AS sensor_status\r\n\r\nFROM stats s\r\nLEFT JOIN latest l ON TRUE;",
+          "refId": "A",
+          "sql": {
+            "columns": [
+              {
+                "parameters": [],
+                "type": "function"
+              }
+            ],
+            "groupBy": [
+              {
+                "property": {
+                  "type": "string"
+                },
+                "type": "groupBy"
+              }
+            ],
+            "limit": 50
+          }
+        }
+      ],
+      "title": "Kondisi Boks",
+      "type": "volkovlabs-echarts-panel"
+    },
+    {
+      "datasource": {
+        "type": "grafana-postgresql-datasource",
+        "uid": "bg7834giqzjlse"
+      },
+      "description": "Hijau = VALID, merah = INVALID, abu-abu = tidak ada data.",
+      "fieldConfig": {
+        "defaults": {
+          "color": {
+            "mode": "fixed"
+          },
+          "custom": {
+            "axisPlacement": "auto",
+            "fillOpacity": 70,
+            "hideFrom": {
+              "legend": false,
+              "tooltip": false,
+              "viz": false
+            },
+            "lineWidth": 0
+          },
+          "mappings": [
+            {
+              "options": {
+                "0": {
+                  "color": "red",
+                  "index": 1,
+                  "text": "INVALID"
+                },
+                "1": {
+                  "color": "green",
+                  "index": 0,
+                  "text": "VALID"
+                },
+                "-1": {
+                  "color": "#808080",
+                  "index": 2,
+                  "text": "NO DATA"
+                }
+              },
+              "type": "value"
+            }
+          ],
+          "thresholds": {
+            "mode": "absolute",
+            "steps": [
+              {
+                "color": "green",
+                "value": 0
+              },
+              {
+                "color": "red",
+                "value": 80
+              }
+            ]
+          }
+        }
+      },
+      "gridPos": {
+        "h": 7,
+        "w": 10,
+        "x": 0,
+        "y": 39
+      },
+      "id": 21,
+      "options": {
+        "colWidth": 0.9,
+        "legend": {
+          "displayMode": "list",
+          "placement": "bottom",
+          "showLegend": true
+        },
+        "rowHeight": 0.8,
+        "showValue": "never",
+        "tooltip": {
+          "hideZeros": false,
+          "mode": "single",
+          "sort": "none"
+        }
+      },
+      "pluginVersion": "13.3.2",
+      "targets": [
+        {
+          "dataset": "fixed_station_dev",
+          "datasource": {
+            "type": "grafana-postgresql-datasource",
+            "uid": "bg7834giqzjlse"
+          },
+          "editorMode": "code",
+          "format": "table",
+          "rawQuery": true,
+          "rawSql": "WITH slots AS (\r\n    SELECT generate_series(\r\n        date_trunc('hour', NOW()) - INTERVAL '23 hours',\r\n        date_trunc('hour', NOW()),\r\n        INTERVAL '1 hour'\r\n    ) AS slot\r\n),\r\nlatest_per_slot AS (\r\n    SELECT DISTINCT ON (ts) *\r\n    FROM public.samples\r\n    WHERE station_id = ${station_id:sqlstring}\r\n        AND ts >= (SELECT MIN(slot) FROM slots)\r\n        AND ts <= NOW()\r\n    ORDER BY ts, received_at DESC, sample_id DESC\r\n)\r\nSELECT\r\n    h.slot AS \"time\",\r\n    LEAST(\r\n        h.slot + INTERVAL '1 hour',\r\n        NOW()\r\n    ) AS \"time_end\",\r\n\r\n    CASE\r\n        WHEN s.sample_id IS NULL THEN -1\r\n        WHEN (s.flags & 7) <> 0 THEN 0\r\n        WHEN COALESCE(\r\n            s.soil_pct_10,\r\n            s.soil_pct_25,\r\n            s.soil_pct_40\r\n        ) IS NULL THEN -1\r\n        ELSE 1\r\n    END AS \"Kelembapan\",\r\n\r\n    CASE\r\n        WHEN s.sample_id IS NULL THEN -1\r\n        WHEN (s.flags & 8) <> 0 THEN 0\r\n        WHEN s.wind_ms IS NULL THEN -1\r\n        ELSE 1\r\n    END AS \"Kec. angin\",\r\n\r\n    CASE\r\n        WHEN s.sample_id IS NULL THEN -1\r\n        WHEN (s.flags & 16) <> 0 THEN 0\r\n        WHEN s.wind_dir IS NULL THEN -1\r\n        ELSE 1\r\n    END AS \"Arah angin\",\r\n\r\n    CASE\r\n        WHEN s.sample_id IS NULL THEN -1\r\n        WHEN (s.flags & 32) <> 0 THEN 0\r\n        WHEN s.vbat IS NULL THEN -1\r\n        ELSE 1\r\n    END AS \"Tegangan aki\",\r\n\r\n    CASE\r\n        WHEN s.sample_id IS NULL THEN -1\r\n        WHEN s.dev_rtc_osf IS TRUE THEN 0\r\n        WHEN s.dev_rtc_osf IS FALSE THEN 1\r\n        ELSE -1\r\n    END AS \"RTC\"\r\n\r\nFROM slots h\r\nLEFT JOIN latest_per_slot s\r\n    ON s.ts = h.slot\r\nORDER BY h.slot;",
+          "refId": "A",
+          "sql": {
+            "columns": [
+              {
+                "parameters": [],
+                "type": "function"
+              }
+            ],
+            "groupBy": [
+              {
+                "property": {
+                  "type": "string"
+                },
+                "type": "groupBy"
+              }
+            ],
+            "limit": 50
+          }
+        }
+      ],
+      "timeFrom": "24h",
+      "title": "Validitas Sensor per Jam - 24 Jam Terakhir",
+      "type": "status-history"
+    },
+    {
+      "datasource": {
+        "type": "grafana-postgresql-datasource",
+        "uid": "bg7834giqzjlse"
+      },
+      "description": "Kapasitas flash dan antrean PENDING berdasarkan status perangkat pada sampel terbaru.",
+      "gridPos": {
+        "h": 7,
+        "w": 8,
+        "x": 10,
+        "y": 39
+      },
+      "id": 22,
+      "options": {
+        "baidu": {
+          "callback": "bmapReady",
+          "key": ""
+        },
+        "editor": {
+          "format": "auto"
+        },
+        "editorMode": "visual",
+        "gaode": {
+          "key": "",
+          "plugin": "AMap.Scale,AMap.ToolBar"
+        },
+        "getOption": "const series = context.panel.data.series.map((s) => {\n  const sData = s.fields.find((f) => f.type === 'number').values.buffer || s.fields.find((f) => f.type === 'number').values;\n  const sTime = s.fields.find((f) => f.type === 'time').values.buffer || s.fields.find((f) => f.type === 'time').values;\n  \n  return {\n    name: s.refId,\n    type: 'line',\n    showSymbol: false,\n    areaStyle: {\n      opacity: 0.1,\n    },\n    lineStyle: {\n      width: 1,\n    },\n    data: sData.map((d, i) => [sTime[i], d.toFixed(2)]),\n  };\n});\n\n/**\n * Enable Data Zoom by default\n */\nsetTimeout(() => context.panel.chart.dispatchAction({\n  type: 'takeGlobalCursor',\n  key: 'dataZoomSelect',\n  dataZoomSelectActive: true,\n}), 500);\n\n/**\n * Update Time Range on Zoom\n */\ncontext.panel.chart.on('datazoom', function (params) {\n  const startValue = params.batch[0]?.startValue;\n  const endValue = params.batch[0]?.endValue;\n  locationService.partial({ from: startValue, to: endValue });\n});\n\nreturn {\n  backgroundColor: 'transparent',\n  tooltip: {\n    trigger: 'axis',\n  },\n  legend: {\n    left: '0',\n    bottom: '0',\n    data: context.panel.data.series.map((s) => s.refId),\n    textStyle: {\n      color: 'rgba(128, 128, 128, .9)',\n    },\n  },\n  toolbox: {\n    feature: {\n      dataZoom: {\n        yAxisIndex: 'none',\n        icon: {\n          zoom: 'path://',\n          back: 'path://',\n        },\n      },\n      saveAsImage: {},\n    }\n  },\n  xAxis: {\n    type: 'time',\n  },\n  yAxis: {\n    type: 'value',\n    min: 'dataMin',\n  },\n  grid: {\n    left: '2%',\n    right: '2%',\n    top: '2%',\n    bottom: 24,\n    containLabel: true,\n  },\n  series,\n};",
+        "google": {
+          "callback": "gmapReady",
+          "key": ""
+        },
+        "map": "none",
+        "renderer": "canvas",
+        "themeEditor": {
+          "config": "{}",
+          "name": "default"
+        },
+        "visualEditor": {
+          "code": "const frame = context.panel.data.series.find(\n  s => s.fields.some(f => f.name === \"flash_pct\")\n);\n\nconst read = name =>\n  frame?.fields.find(f => f.name === name)?.values[0];\n\nconst valid = v =>\n  v !== null &&\n  v !== undefined &&\n  Number.isFinite(Number(v));\n\nconst rawFlash = read(\"flash_pct\");\nconst rawPending = read(\"pending_count\");\n\nconst hasFlash =\n  valid(rawFlash) &&\n  Number(rawFlash) >= 0 &&\n  Number(rawFlash) <= 100;\n\nconst flash = hasFlash ? Number(rawFlash) : 0;\n\nconst pending = valid(rawPending)\n  ? String(rawPending)\n  : \"N/A\";\n\nlet status = \"NO DATA\";\nlet color = \"#8E8E8E\";\n\nif (hasFlash) {\n  if (flash >= 100) {\n    status = \"FULL\";\n    color = \"#F2495C\";\n  } else if (flash >= 85) {\n    status = \"CRITICAL\";\n    color = \"#F2495C\";\n  } else if (flash >= 70) {\n    status = \"WARNING\";\n    color = \"#FADE2A\";\n  } else {\n    status = \"NORMAL\";\n    color = \"#73BF69\";\n  }\n}\n\nconst width = Math.max(\n  80, context.panel.chart.getWidth() - 32\n);\n\nconst text = (top, value, size, fill, right = false) => ({\n  type: \"text\",\n  ...(right ? { right: 12 } : { left: 12 }),\n  top,\n  style: {\n    text: value,\n    fontSize: size,\n    fill\n  }\n});\n\nconst rect = (x, y, w, h, fill) => ({\n  type: \"rect\",\n  left: x,\n  top: y,\n  shape: {\n    width: w,\n    height: h,\n    r: 2\n  },\n  style: { fill }\n});\n\nconst labelColor = \"#B8B9BE\";\nconst valueColor = \"#D8D9DA\";\n\nreturn {\n  animation: false,\n  backgroundColor: \"transparent\",\n\n  graphic: {\n    elements: [\n      text(5, \"WARNING >= 70% | CRITICAL >= 85%\",\n        10, labelColor),\n\n      rect(12, 30, width, 17, \"#30343B\"),\n\n      rect(12, 30, width * flash / 100,\n        17, color),\n\n      rect(12 + width * 0.70, 26,\n        2, 25, \"#FADE2A\"),\n\n      rect(12 + width * 0.85, 26,\n        2, 25, \"#F2495C\"),\n\n      text(55, \"0%\", 10, labelColor),\n\n      {\n        type: \"text\",\n        left: 12 + width * 0.70 - 10,\n        top: 55,\n        style: {\n          text: \"70%\",\n          fontSize: 10,\n          fill: labelColor\n        }\n      },\n\n      {\n        type: \"text\",\n        left: 12 + width * 0.85 - 10,\n        top: 55,\n        style: {\n          text: \"85%\",\n          fontSize: 10,\n          fill: labelColor\n        }\n      },\n\n      text(55, \"100%\", 10, labelColor, true),\n\n      text(82, \"Terisi\", 12, labelColor),\n\n      text(82,\n        hasFlash ? flash + \"% - \" + status : \"N/A\",\n        12, color, true),\n\n      text(110, \"Record PENDING\", 12, labelColor),\n      text(110, pending, 12, valueColor, true),\n\n      text(138, \"Umur PENDING tertua\",\n        12, labelColor),\n      text(138, \"N/A\", 12, labelColor, true),\n\n      text(166, \"Sisa ruang (perkiraan)\",\n        12, labelColor),\n      text(166, \"N/A\", 12, labelColor, true)\n    ]\n  },\n\n  series: []\n};",
+          "dataset": [],
+          "series": []
+        }
+      },
+      "pluginVersion": "7.3.0",
+      "targets": [
+        {
+          "dataset": "fixed_station_dev",
+          "datasource": {
+            "type": "grafana-postgresql-datasource",
+            "uid": "bg7834giqzjlse"
+          },
+          "editorMode": "code",
+          "format": "table",
+          "rawQuery": true,
+          "rawSql": "SELECT\r\n    dev_flash_pct AS flash_pct,\r\n    dev_pending AS pending_count\r\nFROM public.samples\r\nWHERE station_id = ${station_id:sqlstring}\r\nORDER BY ts DESC, received_at DESC\r\nLIMIT 1;",
+          "refId": "A",
+          "sql": {
+            "columns": [
+              {
+                "parameters": [],
+                "type": "function"
+              }
+            ],
+            "groupBy": [
+              {
+                "property": {
+                  "type": "string"
+                },
+                "type": "groupBy"
+              }
+            ],
+            "limit": 50
+          }
+        }
+      ],
+      "title": "Kapasitas Flash W25Q32",
+      "type": "volkovlabs-echarts-panel"
+    },
+    {
+      "datasource": {
+        "type": "grafana-postgresql-datasource",
+        "uid": "bg7834giqzjlse"
+      },
+      "description": "Perubahan counter perangkat dan jumlah event STATUS yang diterima selama 7 hari terakhir.",
+      "fieldConfig": {
+        "defaults": {
+          "color": {
+            "mode": "thresholds"
+          },
+          "custom": {
+            "align": "auto",
+            "cellOptions": {
+              "type": "auto"
+            },
+            "footer": {
+              "reducers": []
+            },
+            "inspect": false,
+            "minWidth": 50,
+            "wrapText": true
+          },
+          "noValue": "N/A",
+          "thresholds": {
+            "mode": "absolute",
+            "steps": [
+              {
+                "color": "green",
+                "value": 0
+              }
+            ]
+          }
+        },
+        "overrides": [
+          {
+            "matcher": {
+              "id": "byName",
+              "options": "Parameter",
+              "scope": "series"
+            },
+            "properties": [
+              {
+                "id": "custom.align",
+                "value": "left"
+              }
+            ]
+          },
+          {
+            "matcher": {
+              "id": "byName",
+              "options": "Nilai",
+              "scope": "series"
+            },
+            "properties": [
+              {
+                "id": "custom.align",
+                "value": "right"
+              }
+            ]
+          }
+        ]
+      },
+      "gridPos": {
+        "h": 7,
+        "w": 6,
+        "x": 18,
+        "y": 39
+      },
+      "id": 23,
+      "options": {
+        "cellHeight": "sm",
+        "showHeader": false,
+        "zebraStriping": false
+      },
+      "pluginVersion": "13.3.2",
+      "targets": [
+        {
+          "dataset": "fixed_station_dev",
+          "datasource": {
+            "type": "grafana-postgresql-datasource",
+            "uid": "bg7834giqzjlse"
+          },
+          "editorMode": "code",
+          "format": "table",
+          "rawQuery": true,
+          "rawSql": "WITH history AS (\r\n    SELECT\r\n        ts,\r\n        dev_missed_total,\r\n        dev_wr_retry_total,\r\n        dev_rtc_osf,\r\n        LAG(dev_missed_total) OVER (\r\n            ORDER BY ts, received_at, sample_id\r\n        ) AS prev_missed,\r\n        LAG(dev_wr_retry_total) OVER (\r\n            ORDER BY ts, received_at, sample_id\r\n        ) AS prev_retry\r\n    FROM public.samples\r\n    WHERE station_id = ${station_id:sqlstring}\r\n        AND ts <= NOW()\r\n),\r\nrecent AS (\r\n    SELECT *\r\n    FROM history\r\n    WHERE ts > NOW() - INTERVAL '7 days'\r\n),\r\ncounters AS (\r\n    SELECT\r\n        CASE\r\n            WHEN BOOL_OR(dev_missed_total < prev_missed)\r\n                THEN NULL\r\n            ELSE SUM(dev_missed_total - prev_missed)\r\n        END AS missed,\r\n\r\n        CASE\r\n            WHEN BOOL_OR(dev_wr_retry_total < prev_retry)\r\n                THEN NULL\r\n            ELSE SUM(dev_wr_retry_total - prev_retry)\r\n        END AS write_retry,\r\n\r\n        COUNT(*) FILTER (\r\n            WHERE dev_rtc_osf IS TRUE\r\n        ) AS osf_samples,\r\n\r\n        COUNT(dev_rtc_osf) AS rtc_samples\r\n    FROM recent\r\n),\r\nevents AS (\r\n    SELECT\r\n        COUNT(*) FILTER (\r\n            WHERE event = 'CYCLE_MISSED'\r\n        ) AS missed_events,\r\n\r\n        COUNT(*) FILTER (\r\n            WHERE event = 'SESSION_ABORT'\r\n        ) AS session_abort,\r\n\r\n        COUNT(*) FILTER (\r\n            WHERE event = 'RTC_FAULT'\r\n        ) AS rtc_fault,\r\n\r\n        COUNT(*) FILTER (\r\n            WHERE event = 'STORAGE_FAULT'\r\n        ) AS storage_fault\r\n    FROM public.device_events\r\n    WHERE station_id = ${station_id:sqlstring}\r\n        AND COALESCE(ts, received_at)\r\n            > NOW() - INTERVAL '7 days'\r\n        AND COALESCE(ts, received_at) <= NOW()\r\n)\r\nSELECT\r\n    v.parameter AS \"Parameter\",\r\n    v.value AS \"Nilai\"\r\nFROM counters c\r\nCROSS JOIN events e\r\nCROSS JOIN LATERAL (\r\n    VALUES\r\n    (\r\n        1,\r\n        'Cycle missed',\r\n        COALESCE(c.missed::text, 'N/A')\r\n    ),\r\n    (\r\n        2,\r\n        'Sesi transmisi di-abort',\r\n        e.session_abort::text\r\n    ),\r\n    (\r\n        3,\r\n        'Retry tulis flash',\r\n        COALESCE(c.write_retry::text, 'N/A')\r\n    ),\r\n    (\r\n        4,\r\n        'RTC fault / OSF=1',\r\n        e.rtc_fault::text || ' / ' ||\r\n        CASE\r\n            WHEN c.rtc_samples = 0 THEN 'N/A'\r\n            ELSE c.osf_samples::text\r\n        END\r\n    ),\r\n    (\r\n        5,\r\n        'Storage fault',\r\n        e.storage_fault::text\r\n    ),\r\n    (\r\n        6,\r\n        'Priority drain diminta',\r\n        'N/A'\r\n    )\r\n) AS v(sort_order, parameter, value)\r\nORDER BY v.sort_order;",
+          "refId": "A",
+          "sql": {
+            "columns": [
+              {
+                "parameters": [],
+                "type": "function"
+              }
+            ],
+            "groupBy": [
+              {
+                "property": {
+                  "type": "string"
+                },
+                "type": "groupBy"
+              }
+            ],
+            "limit": 50
+          }
+        }
+      ],
+      "title": "Counter Kejadian — 7 Hari",
+      "type": "table"
+    },
+    {
+      "datasource": {
+        "type": "grafana-postgresql-datasource",
+        "uid": "bg7834giqzjlse"
+      },
+      "description": "Median, P95, maksimum dan tren keterlambatan DATA yang diterima backend selama 24 jam terakhir.",
+      "gridPos": {
+        "h": 8,
+        "w": 10,
+        "x": 0,
+        "y": 46
+      },
+      "id": 24,
+      "options": {
+        "baidu": {
+          "callback": "bmapReady",
+          "key": ""
+        },
+        "editor": {
+          "format": "auto"
+        },
+        "editorMode": "visual",
+        "gaode": {
+          "key": "",
+          "plugin": "AMap.Scale,AMap.ToolBar"
+        },
+        "getOption": "const series = context.panel.data.series.map((s) => {\n  const sData = s.fields.find((f) => f.type === 'number').values.buffer || s.fields.find((f) => f.type === 'number').values;\n  const sTime = s.fields.find((f) => f.type === 'time').values.buffer || s.fields.find((f) => f.type === 'time').values;\n  \n  return {\n    name: s.refId,\n    type: 'line',\n    showSymbol: false,\n    areaStyle: {\n      opacity: 0.1,\n    },\n    lineStyle: {\n      width: 1,\n    },\n    data: sData.map((d, i) => [sTime[i], d.toFixed(2)]),\n  };\n});\n\n/**\n * Enable Data Zoom by default\n */\nsetTimeout(() => context.panel.chart.dispatchAction({\n  type: 'takeGlobalCursor',\n  key: 'dataZoomSelect',\n  dataZoomSelectActive: true,\n}), 500);\n\n/**\n * Update Time Range on Zoom\n */\ncontext.panel.chart.on('datazoom', function (params) {\n  const startValue = params.batch[0]?.startValue;\n  const endValue = params.batch[0]?.endValue;\n  locationService.partial({ from: startValue, to: endValue });\n});\n\nreturn {\n  backgroundColor: 'transparent',\n  tooltip: {\n    trigger: 'axis',\n  },\n  legend: {\n    left: '0',\n    bottom: '0',\n    data: context.panel.data.series.map((s) => s.refId),\n    textStyle: {\n      color: 'rgba(128, 128, 128, .9)',\n    },\n  },\n  toolbox: {\n    feature: {\n      dataZoom: {\n        yAxisIndex: 'none',\n        icon: {\n          zoom: 'path://',\n          back: 'path://',\n        },\n      },\n      saveAsImage: {},\n    }\n  },\n  xAxis: {\n    type: 'time',\n  },\n  yAxis: {\n    type: 'value',\n    min: 'dataMin',\n  },\n  grid: {\n    left: '2%',\n    right: '2%',\n    top: '2%',\n    bottom: 24,\n    containLabel: true,\n  },\n  series,\n};",
+        "google": {
+          "callback": "gmapReady",
+          "key": ""
+        },
+        "map": "none",
+        "renderer": "canvas",
+        "themeEditor": {
+          "config": "{}",
+          "name": "default"
+        },
+        "visualEditor": {
+          "code": "const frame = context.panel.data.series.find(\n  s => s.fields.some(f => f.name === \"latency_sec\")\n);\n\nconst read = name => {\n  const field = frame?.fields.find(f => f.name === name);\n  return field ? Array.from(field.values) : [];\n};\n\nconst valid = v =>\n  v !== null &&\n  v !== undefined &&\n  Number.isFinite(Number(v));\n\nconst formatDuration = value => {\n  if (!valid(value)) return \"N/A\";\n\n  const total = Math.round(Number(value));\n  const hours = Math.floor(total / 3600);\n  const minutes = Math.floor((total % 3600) / 60);\n  const seconds = total % 60;\n\n  if (hours > 0) {\n    return `${hours} jam ${minutes} mnt`;\n  }\n\n  if (minutes > 0) {\n    return `${minutes} mnt ${seconds} dtk`;\n  }\n\n  return `${seconds} dtk`;\n};\n\nconst median = read(\"median_sec\")[0];\nconst p95 = read(\"p95_sec\")[0];\nconst maximum = read(\"max_sec\")[0];\nconst count = read(\"sample_count\")[0] || 0;\n\nconst times = read(\"timestamp_ms\");\nconst latencies = read(\"latency_sec\");\n\nconst points = times\n  .map((t, i) =>\n    valid(t) && valid(latencies[i])\n      ? [Number(t), Number(latencies[i])]\n      : null\n  )\n  .filter(p => p !== null);\n\nconst makeText = (top, text, size, fill) => ({\n  type: \"text\",\n  left: 12,\n  top,\n  style: {\n    text,\n    fontSize: size,\n    fill\n  }\n});\n\nreturn {\n  animation: false,\n  backgroundColor: \"transparent\",\n\n  graphic: [\n    makeText(\n      5,\n      \"Median latensi - 24 jam\",\n      11,\n      \"#B8B9BE\"\n    ),\n\n    makeText(\n      24,\n      formatDuration(median),\n      28,\n      \"#D8D9DA\"\n    ),\n\n    makeText(\n      62,\n      \"P95: \" + formatDuration(p95),\n      11,\n      \"#B8B9BE\"\n    ),\n\n    makeText(\n      80,\n      \"Maks: \" + formatDuration(maximum),\n      11,\n      \"#B8B9BE\"\n    ),\n\n    makeText(\n      98,\n      \"Sampel: \" + count,\n      10,\n      \"#989BA2\"\n    )\n  ],\n\n  grid: {\n    left: 12,\n    right: 12,\n    top: 120,\n    bottom: 12\n  },\n\n  tooltip: {\n    trigger: \"axis\",\n\n    formatter: params => {\n      const p = params[0]?.value;\n      if (!p) return \"N/A\";\n\n      const time = new Date(p[0])\n        .toLocaleString(\"id-ID\", {\n          timeZone: \"Asia/Jakarta\"\n        });\n\n      return time + \" WIB<br/>Latensi: \" +\n        formatDuration(p[1]);\n    }\n  },\n\n  xAxis: {\n    type: \"time\",\n    show: false\n  },\n\n  yAxis: {\n    type: \"value\",\n    min: 0,\n    show: false\n  },\n\n  series: [\n    {\n      name: \"Latensi Pengiriman\",\n      type: \"line\",\n      data: points,\n      smooth: false,\n      showSymbol: true,\n      symbolSize: 3,\n      connectNulls: false,\n\n      lineStyle: {\n        width: 2,\n        color: \"#5794F2\"\n      },\n\n      itemStyle: {\n        color: \"#5794F2\"\n      }\n    }\n  ]\n};",
+          "dataset": [],
+          "series": []
+        }
+      },
+      "pluginVersion": "7.3.0",
+      "targets": [
+        {
+          "dataset": "fixed_station_dev",
+          "datasource": {
+            "type": "grafana-postgresql-datasource",
+            "uid": "bg7834giqzjlse"
+          },
+          "editorMode": "code",
+          "format": "table",
+          "rawQuery": true,
+          "rawSql": "WITH recent AS (\r\n    SELECT\r\n        received_at,\r\n        EXTRACT(EPOCH FROM received_at - ts)\r\n            AS latency_sec\r\n    FROM public.samples\r\n    WHERE station_id = ${station_id:sqlstring}\r\n        AND received_at > NOW() - INTERVAL '24 hours'\r\n        AND received_at <= NOW()\r\n),\r\nvalid AS (\r\n    SELECT *\r\n    FROM recent\r\n    WHERE latency_sec >= 0\r\n),\r\nstats AS (\r\n    SELECT\r\n        PERCENTILE_CONT(0.5)\r\n            WITHIN GROUP (ORDER BY latency_sec)\r\n            AS median_sec,\r\n        PERCENTILE_CONT(0.95)\r\n            WITHIN GROUP (ORDER BY latency_sec)\r\n            AS p95_sec,\r\n        MAX(latency_sec) AS max_sec,\r\n        COUNT(*) AS sample_count\r\n    FROM valid\r\n)\r\nSELECT\r\n    EXTRACT(EPOCH FROM v.received_at) * 1000\r\n        AS timestamp_ms,\r\n    v.latency_sec::double precision AS latency_sec,\r\n    s.median_sec,\r\n    s.p95_sec,\r\n    s.max_sec,\r\n    s.sample_count\r\nFROM stats s\r\nLEFT JOIN valid v ON TRUE\r\nORDER BY v.received_at;",
+          "refId": "A",
+          "sql": {
+            "columns": [
+              {
+                "parameters": [],
+                "type": "function"
+              }
+            ],
+            "groupBy": [
+              {
+                "property": {
+                  "type": "string"
+                },
+                "type": "groupBy"
+              }
+            ],
+            "limit": 50
+          }
+        }
+      ],
+      "title": "Latensi Pengiriman DATA",
+      "type": "volkovlabs-echarts-panel"
+    },
+    {
+      "datasource": {
+        "type": "grafana-postgresql-datasource",
+        "uid": "bg7834giqzjlse"
+      },
+      "description": "Lima sampel terbaru berdasarkan timestamp RTC, beserta validitas sensor dan waktu penerimaan backend.",
+      "fieldConfig": {
+        "defaults": {
+          "color": {
+            "mode": "thresholds"
+          },
+          "custom": {
+            "align": "auto",
+            "cellOptions": {
+              "type": "auto"
+            },
+            "footer": {
+              "reducers": []
+            },
+            "inspect": false,
+            "minWidth": 50,
+            "wrapHeaderText": true,
+            "wrapText": true
+          },
+          "thresholds": {
+            "mode": "absolute",
+            "steps": [
+              {
+                "color": "green",
+                "value": 0
+              }
+            ]
+          }
+        },
+        "overrides": [
+          {
+            "matcher": {
+              "id": "byName",
+              "options": "Flag",
+              "scope": "series"
+            },
+            "properties": [
+              {
+                "id": "mappings",
+                "value": [
+                  {
+                    "options": {
+                      "VALID": {
+                        "color": "green",
+                        "index": 0,
+                        "text": "VALID"
+                      }
+                    },
+                    "type": "value"
+                  },
+                  {
+                    "options": {
+                      "pattern": ".*INVALID.*",
+                      "result": {
+                        "color": "red",
+                        "index": 1
+                      }
+                    },
+                    "type": "regex"
+                  }
+                ]
+              },
+              {
+                "id": "custom.cellOptions",
+                "value": {
+                  "type": "color-text"
+                }
+              }
+            ]
+          },
+          {
+            "matcher": {
+              "id": "byName",
+              "options": "Sample ID",
+              "scope": "series"
+            },
+            "properties": [
+              {
+                "id": "custom.width",
+                "value": 210
+              },
+              {
+                "id": "custom.wrapText",
+                "value": null
+              }
+            ]
+          },
+          {
+            "matcher": {
+              "id": "byName",
+              "options": "Timestamp (RTC)",
+              "scope": "series"
+            },
+            "properties": [
+              {
+                "id": "custom.width",
+                "value": 120
+              }
+            ]
+          },
+          {
+            "matcher": {
+              "id": "byName",
+              "options": "Diterima Backend",
+              "scope": "series"
+            },
+            "properties": [
+              {
+                "id": "custom.width",
+                "value": 120
+              }
+            ]
+          },
+          {
+            "matcher": {
+              "id": "byName",
+              "options": "Flag",
+              "scope": "series"
+            },
+            "properties": [
+              {
+                "id": "custom.width",
+                "value": 140
+              }
+            ]
+          },
+          {
+            "matcher": {
+              "id": "byName",
+              "options": "Tanah (%)",
+              "scope": "series"
+            },
+            "properties": [
+              {
+                "id": "decimals",
+                "value": 1
+              }
+            ]
+          },
+          {
+            "matcher": {
+              "id": "byName",
+              "options": "Angin (m/s)",
+              "scope": "series"
+            },
+            "properties": [
+              {
+                "id": "decimals",
+                "value": 1
+              }
+            ]
+          },
+          {
+            "matcher": {
+              "id": "byName",
+              "options": "Arah (°)",
+              "scope": "series"
+            },
+            "properties": [
+              {
+                "id": "decimals",
+                "value": 0
+              }
+            ]
+          },
+          {
+            "matcher": {
+              "id": "byName",
+              "options": "V aki",
+              "scope": "series"
+            },
+            "properties": [
+              {
+                "id": "decimals",
+                "value": 1
+              }
+            ]
+          }
+        ]
+      },
+      "gridPos": {
+        "h": 8,
+        "w": 14,
+        "x": 10,
+        "y": 46
+      },
+      "id": 25,
+      "options": {
+        "cellHeight": "sm",
+        "showHeader": true,
+        "zebraStriping": false
+      },
+      "pluginVersion": "13.3.2",
+      "targets": [
+        {
+          "dataset": "fixed_station_dev",
+          "datasource": {
+            "type": "grafana-postgresql-datasource",
+            "uid": "bg7834giqzjlse"
+          },
+          "editorMode": "code",
+          "format": "table",
+          "rawQuery": true,
+          "rawSql": "SELECT\r\n    TO_CHAR(\r\n        ts AT TIME ZONE 'Asia/Jakarta',\r\n        'DD/MM HH24:MI'\r\n    ) AS \"Timestamp (RTC)\",\r\n\r\n    sample_id AS \"Sample ID\",\r\n\r\n    CASE WHEN (flags & 1) = 0\r\n        THEN ROUND(soil_pct_10::numeric, 1)\r\n    END AS \"Tanah (%)\",\r\n\r\n    CASE WHEN (flags & 8) = 0\r\n        THEN ROUND(wind_ms::numeric, 1)\r\n    END AS \"Angin (m/s)\",\r\n\r\n    CASE WHEN (flags & 16) = 0\r\n        THEN wind_dir\r\n    END AS \"Arah (°)\",\r\n\r\n    CASE WHEN (flags & 32) = 0\r\n        THEN ROUND(vbat::numeric, 1)\r\n    END AS \"V aki\",\r\n\r\n    CASE\r\n        WHEN flags = 0 THEN 'VALID'\r\n        ELSE CONCAT_WS(\r\n            ' | ',\r\n            CASE WHEN (flags & 1) <> 0\r\n                THEN 'TANAH 10 INVALID' END,\r\n            CASE WHEN (flags & 2) <> 0\r\n                THEN 'TANAH 25 INVALID' END,\r\n            CASE WHEN (flags & 4) <> 0\r\n                THEN 'TANAH 40 INVALID' END,\r\n            CASE WHEN (flags & 8) <> 0\r\n                THEN 'ANGIN INVALID' END,\r\n            CASE WHEN (flags & 16) <> 0\r\n                THEN 'ARAH INVALID' END,\r\n            CASE WHEN (flags & 32) <> 0\r\n                THEN 'AKI INVALID' END,\r\n            CASE WHEN (flags & 64) <> 0\r\n                THEN 'BOKS INVALID' END\r\n        )\r\n    END AS \"Flag\",\r\n\r\n    TO_CHAR(\r\n        received_at AT TIME ZONE 'Asia/Jakarta',\r\n        'DD/MM HH24:MI'\r\n    ) AS \"Diterima Backend\"\r\n\r\nFROM public.samples\r\nWHERE station_id = ${station_id:sqlstring}\r\nORDER BY ts DESC, received_at DESC, sample_id DESC\r\nLIMIT 5;",
+          "refId": "A",
+          "sql": {
+            "columns": [
+              {
+                "parameters": [],
+                "type": "function"
+              }
+            ],
+            "groupBy": [
+              {
+                "property": {
+                  "type": "string"
+                },
+                "type": "groupBy"
+              }
+            ],
+            "limit": 50
+          }
+        }
+      ],
+      "title": "Sampel Terbaru & Flag Validitas",
+      "type": "table"
+    },
+    {
+      "description": "Status aturan peringatan sistem Fixed Station Gambut Development.",
+      "gridPos": {
+        "h": 9,
+        "w": 12,
+        "x": 0,
+        "y": 54
+      },
+      "id": 26,
+      "options": {
+        "alertInstanceLabelFilter": "",
+        "alertName": "",
+        "dashboardAlerts": true,
+        "groupBy": [],
+        "groupMode": "default",
+        "maxItems": 20,
+        "showInactiveAlerts": false,
+        "sortOrder": 3,
+        "stateFilter": {
+          "error": true,
+          "firing": true,
+          "noData": true,
+          "normal": true,
+          "pending": true,
+          "recovering": true
+        },
+        "viewMode": "list"
+      },
+      "pluginVersion": "13.3.2",
+      "targets": [],
+      "title": "Alert Rules",
+      "type": "alertlist"
+    },
+    {
+      "description": "Markdown",
+      "gridPos": {
+        "h": 9,
+        "w": 12,
+        "x": 12,
+        "y": 54
+      },
+      "id": 27,
+      "options": {
+        "code": {
+          "language": "plaintext",
+          "showLineNumbers": false,
+          "showMiniMap": false
+        },
+        "content": "Agar panel dashboard dapat terisi, payload dan tabel\nmemerlukan parameter berikut:\n\n| Kelompok | Parameter |\n| :--- | :--- |\n| Nilai & flag | soil_pct, wind_ms, wind_dir, vbat, flags |\n| Identitas | sample_id, seq, ts |\n| Status flash | dev_flash_pct, dev_pending |\n| Kejadian | dev_missed_total, dev_rtc_osf, device_events |\n| Sesi modem | dev_prev_sess_s, dev_prev_rssi |\n\n**Catatan:** Data saat ini berasal dari simulator.\nAmbang tegangan aki masih TBD.",
+        "mode": "markdown"
+      },
+      "pluginVersion": "13.3.2",
+      "targets": [],
+      "title": "Catatan Data yang Perlu Dikirim Stasiun",
+      "type": "text"
+    }
+  ],
+  "preload": false,
+  "refresh": "5m",
+  "schemaVersion": 42,
+  "tags": [
+    "fixed-station",
+    "gambut",
+    "development",
+    "dummy-data"
+  ],
+  "templating": {
+    "list": [
+      {
+        "allowCustomValue": true,
+        "current": {
+          "text": "FS-GBT-ACKTEST-01",
+          "value": "FS-GBT-ACKTEST-01"
+        },
+        "datasource": {
+          "type": "grafana-postgresql-datasource",
+          "uid": "bg7834giqzjlse"
+        },
+        "definition": "SELECT DISTINCT station_id\r\nFROM public.samples\r\nORDER BY station_id;",
+        "description": "Select Fixed Station ID",
+        "hide": 0,
+        "includeAll": false,
+        "label": "Station",
+        "multi": false,
+        "name": "station_id",
+        "options": [],
+        "query": {
+          "dataset": "fixed_station",
+          "editorMode": "code",
+          "format": "table",
+          "query": "SELECT DISTINCT station_id\r\nFROM public.samples\r\nORDER BY station_id;",
+          "rawQuery": true,
+          "rawSql": "SELECT DISTINCT station_id\r\nFROM public.samples\r\nORDER BY station_id;",
+          "refId": "SQLVariableQueryEditor-VariableQuery",
+          "sql": {
+            "columns": [
+              {
+                "parameters": [],
+                "type": "function"
+              }
+            ],
+            "groupBy": [
+              {
+                "property": {
+                  "type": "string"
+                },
+                "type": "groupBy"
+              }
+            ],
+            "limit": 50
+          }
+        },
+        "refresh": 1,
+        "regex": "",
+        "regexApplyTo": "value",
+        "skipUrlSync": false,
+        "sort": 0,
+        "type": "query"
+      }
+    ]
+  },
+  "time": {
+    "from": "now-7d",
+    "to": "now"
+  },
+  "timepicker": {
+    "refresh_intervals": [
+      "5s",
+      "10s",
+      "30s",
+      "1m",
+      "5m",
+      "15m",
+      "30m",
+      "1h",
+      "2h",
+      "1d"
+    ]
+  },
+  "timezone": "Asia/Jakarta",
+  "title": "Fixed Station Gambut - Development",
+  "version": 47,
+  "uid": "ad8487v",
+  "id": 2165802738200576
+}

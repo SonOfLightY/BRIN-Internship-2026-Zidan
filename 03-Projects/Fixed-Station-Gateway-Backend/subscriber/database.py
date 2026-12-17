@@ -23,7 +23,7 @@ class MessageIdConflictError(ValueError):
 
 ENV_FILE = (
     Path(os.environ["LOCALAPPDATA"])
-    / "Fixed-Station-Gateway-Backend"
+    / "Fixed-Station-Gateway-Backend-Dev"
     / ".env"
 )
 
@@ -65,6 +65,16 @@ def load_database_config():
 
         raise ValueError(
             "Database password has not been configured"
+        )
+
+    if (
+        config["DB_HOST"] != "127.0.0.1"
+        or config["DB_PORT"] != "5432"
+        or config["DB_NAME"] != "fixed_station_dev"
+        or config["DB_USER"] != "fixed_station_ingest_dev"
+    ):
+        raise ValueError(
+            "Unsafe Development database configuration"
         )
 
     return config

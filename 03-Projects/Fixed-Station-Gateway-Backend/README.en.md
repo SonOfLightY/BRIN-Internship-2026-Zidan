@@ -174,3 +174,14 @@ See [Stage 04 — SIM800L Cellular MQTT](../IoT-Communication-Gateway/README.en.
 This repository is a personal learning and development portfolio created during my internship at BRIN, not an official institutional repository. Published documentation is limited to personal materials.
 
 [← Back to Engineering Projects](../README.en.md) · [Main Repository](../../README.en.md)
+
+
+## Fixed Station Gambut — Development Checkpoint Phase 10.9
+
+The latest Development checkpoint covers the MQTT Data Contract, PostgreSQL ingestion, Application ACK, an SQLite-backed Station Simulator with offline recovery, a 24-panel Grafana Dashboard, and 7 Grafana alert rules.
+
+This is a **Development checkpoint using simulated telemetry**, not a production Fixed Station deployment.
+
+**Technical documentation:**
+- [English — Phase 10.9 Development Checkpoint](docs/phase-10-9-development-checkpoint.en.md)
+- [Bahasa Indonesia — Phase 10.9 Development Checkpoint](docs/phase-10-9-development-checkpoint.md)

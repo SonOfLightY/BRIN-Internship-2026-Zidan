@@ -135,3 +135,27 @@ Documentation in other folders may still be available in only one language and w
 <sub>Maintained by Zidan Fadil Yahya · Personal portfolio · 2026</sub>
 
 </div>
+
+
+## Fixed Station Gambut — Development Checkpoint Phase 10.9
+
+The **IoT Communication Gateway and Backend development using simulated data** has reached Development checkpoint Phase 10.9.
+
+| Component | Development Achievement |
+| :-- | :-- |
+| MQTT & Backend | Data Contract, validation, PostgreSQL ingestion, retry, duplicate handling, and Application ACK after database COMMIT |
+| PostgreSQL | `samples` and `device_events` tables, SQL migrations, and separated database roles |
+| Station Simulator | SQLite persistent queue, offline recovery, automatic retry, hourly measurement slots, and ACK-based retirement |
+| Grafana Dashboard | 24 monitoring panels, including 4 Business Charts |
+| Grafana Alerting | 7 alert rules tested under Firing conditions |
+| Regression Testing | 164 unit tests PASS in the previously documented Development checkpoint |
+
+**Status:** Phase 10.9 has been completed as a Development checkpoint using dummy/simulated telemetry. Physical Fixed Station end-to-end integration, final Data Contract approval, and production deployment remain outstanding.
+
+**Technical documentation:**
+- [English — Phase 10.9 Development Checkpoint](03-Projects/Fixed-Station-Gateway-Backend/docs/phase-10-9-development-checkpoint.en.md)
+- [Bahasa Indonesia — Phase 10.9 Development Checkpoint](03-Projects/Fixed-Station-Gateway-Backend/docs/phase-10-9-development-checkpoint.md)
+
+**Source code:** [Fixed Station Gateway Backend](03-Projects/Fixed-Station-Gateway-Backend/README.md)
+
+> Phase 10.10, including ESP32-S3 and Cloudflare development, is tracked separately and is not claimed as completed in this checkpoint.

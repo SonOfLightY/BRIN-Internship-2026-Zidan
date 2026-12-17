@@ -15,7 +15,7 @@ WIB = timezone(timedelta(hours=7))
 
 LOG_DIRECTORY = (
     Path(os.environ["LOCALAPPDATA"])
-    / "Fixed-Station-Gateway-Backend"
+    / "Fixed-Station-Gateway-Backend-Dev"
     / "logs"
 )
 
@@ -50,7 +50,7 @@ class WIBFormatter(logging.Formatter):
 def setup_logger():
 
     logger = logging.getLogger(
-        "fixed_station_ingestion"
+        "fixed_station_ingestion_dev"
     )
 
     logger.setLevel(logging.DEBUG)

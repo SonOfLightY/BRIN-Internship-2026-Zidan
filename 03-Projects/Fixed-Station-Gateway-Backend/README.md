@@ -176,3 +176,14 @@ Rincian hasil, pemisahan sesi PowerShell pagi (50/100/5) dan SIM800L fisik siang
 Repository ini merupakan portofolio pembelajaran dan pengembangan pribadi selama menjalani program magang di BRIN, bukan repository resmi lembaga. Dokumentasi yang dipublikasikan dibatasi pada materi pribadi.
 
 [← Kembali ke Engineering Projects](../README.md) · [Repository Utama](../../README.md)
+
+
+## Fixed Station Gambut — Development Checkpoint Phase 10.9
+
+Pengembangan terbaru mencakup MQTT Data Contract, PostgreSQL ingestion, Application ACK, SQLite Station Simulator dengan offline recovery, Grafana Dashboard 24 panel, serta Grafana Alerting dengan 7 alert rules.
+
+Dokumentasi ini merupakan checkpoint **Development menggunakan data simulasi**, bukan implementasi Fixed Station produksi.
+
+**Dokumentasi teknis:**
+- [Bahasa Indonesia — Phase 10.9 Development Checkpoint](docs/phase-10-9-development-checkpoint.md)
+- [English — Phase 10.9 Development Checkpoint](docs/phase-10-9-development-checkpoint.en.md)
