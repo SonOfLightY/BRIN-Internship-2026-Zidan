@@ -1,3 +1,4 @@
+
 <div align="center">
 
 <img src="assets/brin-logo.png" alt="BRIN Logo - National Research and Innovation Agency" width="380">
@@ -6,20 +7,20 @@
 
 ### Zidan Fadil Yahya
 
-**PRE — Research Assistant for IoT Data Processing and Digital Dashboard**
+**PRE — Research Assistant for IoT Data Processing and Digital Dashboards**
 
-**Research Organization for Electronics and Informatics (OREI)**  
+**Electronics and Informatics Research Organization (OREI)**  
 **Serpong Science and Technology Area (KST Serpong)**
 
 `Batch 3` · `Cohort 2` · `2026`
 
-**🌐 Pilih Bahasa / Choose Language**
+**🌐 Choose Language / Pilih Bahasa**
 
 [🇮🇩 Bahasa Indonesia](README.md) · [🇬🇧 English](README.en.md)
 
-*A personal learning journal and engineering portfolio developed during my internship.*
+*A personal learning journal and engineering portfolio documenting my internship experience.*
 
-[Learning Notes](02-Learning-Notes/README.en.md) · [Projects](03-Projects/README.en.md) · [Activity Logs](04-Activity-Logs/README.md)
+[Learning Notes](02-Learning-Notes/README.md) · [Projects](03-Projects/README.md) · [Activity Logs](04-Activity-Logs/README.md)
 
 </div>
 
@@ -27,36 +28,36 @@
 
 ## 👋 About This Repository
 
-Hello! I am **Zidan Fadil Yahya**. This repository documents my **personal learning, experiments, and engineering practice** during an internship at the **National Research and Innovation Agency (BRIN)**, **KST Serpong**, focusing on data processing for **IoT Digital Dashboards**.
+Hello! I'm **Zidan Fadil Yahya**. This repository documents my **personal learning, experiments, and engineering practice** during an internship at the **National Research and Innovation Agency (BRIN)**, KST Serpong, with a focus on data processing for **IoT Digital Dashboards**.
 
-The documentation is organized incrementally so that learning progress, technical decisions, problems, testing, and improvements remain traceable. Activities include KiCad circuit and PCB design, along with prototype development for IoT communication and data monitoring.
+The documentation is organized progressively so that learning activities, technical understanding, challenges, testing, and improvements can be traced and revisited. Activities include learning KiCad, designing schematics and PCBs, and developing IoT communication and data-monitoring prototypes.
 
-> **Publication note:** This is a personal portfolio, **not an official BRIN repository**. Internal materials, institutional source code or data not cleared for sharing, confidential information, agreements, and unpublished work without authorization **must not be made public**. This repository is **public** and should contain only materials appropriate and permitted for publication.
+> **Publication notice:** This is a personal portfolio, **not an official BRIN repository**. Internal materials, institutional source code or data without publication permission, confidential agreements, restricted information, and work that has not been approved for public release must not be published. This repository is **public** and should contain only materials appropriate and authorized for publication.
 
 ## 🪪 Internship Profile
 
 | Information | Details |
 | :-- | :-- |
 | **Name** | Zidan Fadil Yahya |
-| **Program / Research Center** | PRE |
-| **Role** | Research Assistant for IoT Data Processing and Digital Dashboard |
+| **Program** | PRE |
+| **Role** | Research Assistant for IoT Data Processing and Digital Dashboards |
 | **Institution** | National Research and Innovation Agency (BRIN) |
-| **Research Organization** | Research Organization for Electronics and Informatics (OREI) |
+| **Research Organization** | Electronics and Informatics Research Organization (OREI) |
 | **Location** | KST Serpong |
 | **Cohort** | Batch 3, Cohort 2 — 2026 |
 | **GitHub** | [@SonOfLightY](https://github.com/SonOfLightY) |
 
 ## 🧭 Navigation
 
-| Section | Contents |
+| Section | Description |
 | :-- | :-- |
-| 🏛️ [01 — About Internship](01-About-Internship/README.en.md) | Internship profile and learning objectives |
-| 📚 [02 — Learning Notes](02-Learning-Notes/README.en.md) | Concepts, notes, and technical exercises |
-| 🛠️ [03 — Projects](03-Projects/README.en.md) | Personal projects and materials suitable for publication |
-| 🗓️ [04 — Activity Logs](04-Activity-Logs/README.md) | Learning progress and activity records |
+| 🏛️ [01 — About Internship](01-About-Internship/README.md) | Internship profile and learning objectives |
+| 📚 [02 — Learning Notes](02-Learning-Notes/README.md) | Technical concepts, summaries, and exercises |
+| 🛠️ [03 — Projects](03-Projects/README.md) | Personal and publicly shareable development projects |
+| 🗓️ [04 — Activity Logs](04-Activity-Logs/README.md) | Learning activities and progress |
 | 🔗 [05 — References](05-References/README.md) | Public technical references |
-| 📝 [Templates](templates/README.md) | Standard documentation templates |
-| 🔐 [Publication Checklist](docs/PUBLICATION-CHECKLIST.md) | Publication permission and information-security checks |
+| 📝 [Templates](templates/README.md) | Standard documentation formats |
+| 🔐 [Publication Checklist](docs/PUBLICATION-CHECKLIST.md) | Publication permission and security checks |
 
 ## 📖 Learning Index
 
@@ -64,52 +65,63 @@ The documentation is organized incrementally so that learning progress, technica
 
 | Topic | Documentation | Status |
 | :-- | :-- | :-- |
-| KiCad Beginner — LDR and LM393 schematic and PCB | [View notes](02-Learning-Notes/KiCad-PCB/Beginner/README.en.md) | ERC and DRC passed; physical testing not demonstrated |
-| KiCad Advanced — ESP32-S3, HX711, HC-SR04, and OLED | [View notes](02-Learning-Notes/KiCad-PCB/Advanced/README.en.md) | ERC and DRC passed; physical testing not demonstrated |
-| SIM800L Gateway Carrier Board V0.2 | [View project](03-Projects/SIM800L-Gateway-Carrier-Board/README.en.md) | Digital design and DRC completed; hardware validation pending |
-| ESP32-S3 Cellular Communication Gateway V0.3 | [View project](03-Projects/ESP32-S3-Cellular-Communication-Gateway/README.md) | Two-layer schematic and PCB baseline; KiCad library checks and final ERC/DRC pending |
+| KiCad Beginner — LDR and LM393 schematic and PCB | [Open notes](02-Learning-Notes/KiCad-PCB/Beginner/README.md) | ERC and DRC passed; physical testing not yet demonstrated |
+| KiCad Advanced — ESP32-S3, HX711, HC-SR04, and OLED | [Open notes](02-Learning-Notes/KiCad-PCB/Advanced/README.md) | ERC and DRC passed; physical testing not yet demonstrated |
+| SIM800L Gateway Carrier Board V0.2 | [Open project](03-Projects/SIM800L-Gateway-Carrier-Board/README.md) | Digital design and DRC completed; hardware validation pending |
+| ESP32-S3 Cellular Communication Gateway V0.3 | [Open project](03-Projects/ESP32-S3-Cellular-Communication-Gateway/README.md) | Two-layer schematic and PCB baseline; final KiCad and ERC/DRC verification pending |
 
-The complete KiCad learning index is available at [KiCad — Schematic & PCB](02-Learning-Notes/KiCad-PCB/README.en.md).
+The complete KiCad learning index is available in [KiCad — Schematic & PCB](02-Learning-Notes/KiCad-PCB/README.md).
 
 ### 02 · IoT & Data Processing
 
-**IoT Communication Gateway** development is documented in four stages: local backend testing with dummy data, physical ESP8266 telemetry over Wi-Fi, cross-network MQTT testing through a Pinggy Reverse TCP Tunnel with a PowerShell publisher, and cellular communication testing using a teammate's physical SIM800L modem. Sensor values throughout these tests remained **dummy data**.
+The **IoT Communication Gateway** was developed through four stages: local backend development using dummy data, telemetry transmission using a physical ESP8266 over Wi-Fi, cross-network MQTT access through a Pinggy Reverse TCP Tunnel with a PowerShell publisher, and cellular communication testing using a physical SIM800L modem belonging to a teammate. All sensor values in these experiments remained **dummy data**.
 
 | Stage | Documentation | Focus |
 | :-- | :-- | :-- |
-| 01 — IoT Backend Development (Dummy Data) | [View documentation](03-Projects/IoT-Communication-Gateway/01-IoT-Backend-Development/README.en.md) | MQTT, Python subscriber, PostgreSQL, and Grafana |
-| 02 — ESP8266 MQTT Telemetry Integration | [View documentation](03-Projects/IoT-Communication-Gateway/02-ESP8266-MQTT-Telemetry/README.en.md) | Wemos D1 Mini, Wi-Fi, MQTT QoS 1, and LittleFS sequence persistence |
-| 03 — Remote MQTT Server Development (Dummy Data) | [View documentation](03-Projects/IoT-Communication-Gateway/03-Remote-MQTT-Server/README.en.md) | Mosquitto, authentication/ACL, and Pinggy reverse TCP tunnel |
-| 04 — SIM800L Cellular MQTT Integration (Dummy Data) | [View stage 04 documentation](03-Projects/IoT-Communication-Gateway/README.en.md) | Physical SIM800L modem over cellular data to MQTT, PostgreSQL, and Grafana |
+| 01 — IoT Backend Development (Dummy Data) | [Open documentation](03-Projects/IoT-Communication-Gateway/01-IoT-Backend-Development/README.md) | MQTT, Python subscriber, PostgreSQL, and Grafana |
+| 02 — ESP8266 MQTT Telemetry Integration | [Open documentation](03-Projects/IoT-Communication-Gateway/02-ESP8266-MQTT-Telemetry/README.md) | Wemos D1 Mini, Wi-Fi, MQTT QoS 1, and LittleFS sequence persistence |
+| 03 — Remote MQTT Server Development (Dummy Data) | [Open documentation](03-Projects/IoT-Communication-Gateway/03-Remote-MQTT-Server/README.md) | Mosquitto, authentication/ACL, and Pinggy reverse TCP tunnel |
+| 04 — SIM800L Cellular MQTT Integration (Dummy Data) | [Open Stage 04 documentation](03-Projects/IoT-Communication-Gateway/README.md) | Physical SIM800L modem communicating over a cellular network with an MQTT broker, PostgreSQL, and Grafana |
 
-The architecture and relationships between stages are documented in [IoT Communication Gateway](03-Projects/IoT-Communication-Gateway/README.en.md). The shared backend implementation remains in [Fixed Station Gateway Backend](03-Projects/Fixed-Station-Gateway-Backend/README.en.md), without duplicating the source code. During the **December 1, 2026** physical SIM800L session, **19 messages and 38 sensor readings** were stored, while two conflicting `message_id` values were rejected. The cumulative database checkpoint reached **69 messages, 138 readings, and 5 stations**. These are historical test results, not a general network-performance benchmark.
+The architecture and relationships among these stages are explained in [IoT Communication Gateway](03-Projects/IoT-Communication-Gateway/README.md). The shared backend implementation remains in [Fixed Station Gateway Backend](03-Projects/Fixed-Station-Gateway-Backend/README.md), without duplicating source code.
+
+During the physical SIM800L testing session on **December 1, 2026**, **19 messages and 38 sensor readings** were stored, while two conflicting `message_id` values were rejected by the backend. The cumulative database checkpoint after that session recorded **69 messages, 138 readings, and 5 stations**. These figures represent historical test results, not a comprehensive assessment of network performance.
 
 ### 03 · Embedded Systems & Programming
 
-The **Wemos D1 Mini (ESP8266) v0.6.0** firmware is documented in [ESP8266 MQTT Telemetry Integration](03-Projects/IoT-Communication-Gateway/02-ESP8266-MQTT-Telemetry/README.en.md). Development includes Wi-Fi connectivity, NTP time synchronization, MQTT JSON publishing, PUBACK monitoring, and sequence persistence using LittleFS. The ESP8266 hardware was used in testing, while sensor measurements remained **dummy data**.
+The **Wemos D1 Mini (ESP8266) v0.6.0** firmware implementation is available in [ESP8266 MQTT Telemetry Integration](03-Projects/IoT-Communication-Gateway/02-ESP8266-MQTT-Telemetry/README.md).
 
-The **ESP32-S3 Cellular Communication Gateway V0.3** is available as a [KiCad hardware-design project](03-Projects/ESP32-S3-Cellular-Communication-Gateway/README.md). It is a design baseline, not completed ESP32-S3 firmware or evidence of physical hardware validation.
+Development includes Wi-Fi connectivity, NTP synchronization, JSON telemetry publishing over MQTT, PUBACK monitoring, and sequence persistence using LittleFS. The physical ESP8266 was used during testing, while the sensor measurements remained **dummy data**.
 
-> The learning index is updated as work is completed and deemed appropriate for public documentation.
+The **ESP32-S3 Cellular Communication Gateway V0.3** baseline is documented as a [KiCad hardware design project](03-Projects/ESP32-S3-Cellular-Communication-Gateway/README.md), not as completed ESP32-S3 firmware or a physically validated hardware implementation.
+
+> The learning index is updated according to topics that have actually been studied and are suitable for public documentation.
 
 ## ⚙️ Project Index
 
-Project documentation is organized under [03 — Projects](03-Projects/README.en.md).
+Project documentation is available in [03 — Projects](03-Projects/README.md).
+
+**Total documented main projects: 5.**
 
 | Project | Summary | Status |
 | :-- | :-- | :-- |
-| [Fixed Station Gateway Backend](03-Projects/Fixed-Station-Gateway-Backend/README.en.md) | Local IoT backend prototype using Python, MQTT, PostgreSQL, and a 12-panel Grafana dashboard with simulated telemetry | Local backend prototype; not a complete Fixed Station implementation |
-| [IoT Communication Gateway](03-Projects/IoT-Communication-Gateway/README.en.md) | Four stages: dummy-data backend, ESP8266 over Wi-Fi, PowerShell-based remote MQTT, and physical SIM800L cellular tests | Dummy SIM800L telemetry reached the backend, PostgreSQL, and Grafana; not a final system validation |
-| [SIM800L Gateway Carrier Board V0.2](03-Projects/SIM800L-Gateway-Carrier-Board/README.en.md) | KiCad schematic and PCB for a SIM800L EVB module, external ESP, external power switch, and test points | Digital prototype; DRC passed, fabrication and physical testing pending |
-| [ESP32-S3 Cellular Communication Gateway V0.3](03-Projects/ESP32-S3-Cellular-Communication-Gateway/README.md) | KiCad 10 schematic and 120 × 90 mm two-layer PCB with ESP32-S3, SIM800L, input protection, OLED, UART, and diagnostics | Pre-fabrication design-review baseline; library checks and final ERC/DRC not yet reverified |
+| [Fixed Station Gateway Backend](03-Projects/Fixed-Station-Gateway-Backend/README.md) | Local IoT backend prototype using Python, MQTT, PostgreSQL, and a 12-panel Grafana dashboard with simulated telemetry | Local backend prototype; not a complete Fixed Station implementation |
+| [Fixed Station Gambut Development](03-Projects/Fixed-Station-Gambut-Development/README.md) | Phase 10.9 Development: MQTT Data Contract, PostgreSQL, Application ACK, SQLite offline queue, 24-panel Grafana dashboard, and 7 alert rules | Development checkpoint completed; not production-ready |
+| [IoT Communication Gateway](03-Projects/IoT-Communication-Gateway/README.md) | Four stages: dummy-data backend, ESP8266 over Wi-Fi, remote MQTT via PowerShell, and physical SIM800L cellular testing | Dummy SIM800L telemetry received by the backend, stored in PostgreSQL, and visualized in Grafana; not final system validation |
+| [SIM800L Gateway Carrier Board V0.2](03-Projects/SIM800L-Gateway-Carrier-Board/README.md) | KiCad schematic and PCB design for a SIM800L EVB module, external ESP, external switch, and test points | Digital prototype; DRC passed, fabrication and hardware testing not yet performed |
+| [ESP32-S3 Cellular Communication Gateway V0.3](03-Projects/ESP32-S3-Cellular-Communication-Gateway/README.md) | KiCad 10 two-layer schematic and PCB design measuring 120 × 90 mm, featuring ESP32-S3, SIM800L, power protection, OLED, UART, and diagnostics | Pre-fabrication baseline for design review; final library and ERC/DRC checks remain pending |
 
-**Scope limitations:** Cellular communication was tested using a **teammate's physical SIM800L modem**, not either of the self-designed V0.2 or V0.3 PCBs, which have not been fabricated or physically tested. ESP8266 and SIM800L telemetry still used simulated sensor values. Real sensor integration, final ESP32-S3 firmware, physical PCB validation, end-to-end TLS, and full Fixed Station deployment have not been demonstrated in these milestones. The ESP32-S3 V0.3 design still requires KiCad library verification, final ERC/DRC, and mentor review before fabrication.
+**📊 Grafana Monitoring — Fixed Station Gambut Development**
 
-*Documentation updated: December 11, 2026.*
+[View Grafana Preview (Legacy V1 vs Phase 10.9)](03-Projects/Fixed-Station-Gambut-Development/docs/grafana-preview.en.md) · [Open Project Documentation](03-Projects/Fixed-Station-Gambut-Development/README.en.md)
+
+**Scope limitations:** Cellular communication testing used a **physical SIM800L modem belonging to a teammate**, not a fabricated Carrier Board V0.2 or Gateway V0.3 PCB. The ESP8266 and SIM800L experiments still used simulated sensor values. Actual sensor integration, finalized ESP32-S3 firmware, physical PCB validation, end-to-end TLS, and full Fixed Station implementation have not been demonstrated within these milestones. The ESP32-S3 V0.3 design still requires final library checks, ERC/DRC verification, and mentor review before fabrication.
+
+*Documentation updated: December 17, 2026.*
 
 ## 📆 Activity Logs
 
-Personal learning activity records are available in [04 — Activity Logs](04-Activity-Logs/README.md). Public documentation must not disclose restricted internal reports, research data, or other people's identities without permission.
+The personal learning history is available in [04 — Activity Logs](04-Activity-Logs/README.md). Public documentation must not disclose internal reports, restricted research data, or other individuals' identities without permission.
 
 ## ⬇️ Download / Clone Repository
 
@@ -117,14 +129,14 @@ Personal learning activity records are available in [04 — Activity Logs](04-Ac
 git clone https://github.com/SonOfLightY/BRIN-Internship-2026-Zidan.git
 ```
 
-This repository is **public**, so it can be accessed and cloned without being a collaborator. Reuse of materials must respect attribution and applicable terms; publication on GitHub does not itself grant a license to reuse all content.
+This repository is **public** and can be accessed or cloned without collaborator permissions. Reuse of its contents remains subject to applicable attribution and licensing requirements. Publication on GitHub does not automatically grant permission to reuse all materials.
 
 ## 🌐 Language Versions
 
 - [🇮🇩 Bahasa Indonesia — README.md](README.md)
 - [🇬🇧 English — README.en.md](README.en.md)
 
-Documentation in other folders may still be available in only one language and will be aligned gradually.
+Documentation in other directories may still be available in only one language and will be aligned progressively.
 
 ---
 
@@ -132,29 +144,6 @@ Documentation in other folders may still be available in only one language and w
 
 **Learning • Documenting • Building**
 
-<sub>Maintained by Zidan Fadil Yahya · Personal portfolio · 2026</sub>
+<sub>Maintained by Zidan Fadil Yahya · Personal Portfolio · 2026</sub>
 
 </div>
-
-
-## Fixed Station Gambut — Development Checkpoint Phase 10.9
-
-This Development project is documented **separately from the previous Gateway Backend**, preserving the earlier project while presenting the latest experimental checkpoint independently.
-
-| Component | Development Achievement |
-| :-- | :-- |
-| MQTT & Backend | Data Contract, PostgreSQL ingestion, Application ACK after COMMIT, retry and duplicate handling |
-| Station Simulator | SQLite persistent queue, offline recovery, and ACK-based retirement |
-| Grafana Dashboard | 24 panels, including 4 Business Charts |
-| Grafana Alerting | 7 alert rules with Firing-condition tests |
-| Regression Testing | 164 unit tests PASS in the documented checkpoint |
-
-**Status:** Development prototype using simulated/dummy telemetry; not production-ready. ESP32-S3 and Cloudflare Phase 10.10 development is tracked separately.
-
-**Explore this project:**
-- [Fixed Station Gambut Development Project](03-Projects/Fixed-Station-Gambut-Development/README.en.md)
-- [Grafana Dashboard Preview — V1 and Phase 10.9](03-Projects/Fixed-Station-Gambut-Development/docs/grafana-preview.en.md)
-- [Technical Documentation — English](03-Projects/Fixed-Station-Gambut-Development/docs/phase-10-9-development-checkpoint.en.md)
-- [Technical Documentation — Bahasa Indonesia](03-Projects/Fixed-Station-Gambut-Development/docs/phase-10-9-development-checkpoint.md)
-
-The earlier [Fixed Station Gateway Backend](03-Projects/Fixed-Station-Gateway-Backend/README.md) remains available separately.
