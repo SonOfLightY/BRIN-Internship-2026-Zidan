@@ -1,0 +1,5 @@
+# Preserve archived bytes and accept CRLF line endings.
+* -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+
+# Preserve trailing spaces in the captured terminal transcript.
+ESP32-S3-Fundamental/verification/terminal-logs/rebuild-flash-monitor.txt whitespace=-blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol

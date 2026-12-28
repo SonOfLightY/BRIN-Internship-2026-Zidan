@@ -1,0 +1,15 @@
+
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "type": "gdbtarget",
+            "request": "attach",
+            "name": "ESP32-S3 Manual OpenOCD",
+            "runOpenOCD": false,
+            "initialBreakpoint": "",
+            "verbose": true,
+            "logFile": "${workspaceFolder}/gdb_debug.log"
+        }
+    ]
+}

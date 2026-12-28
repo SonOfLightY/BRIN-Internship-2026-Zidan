@@ -1,0 +1,379 @@
+# Source: user terminal transcript, 28 Dec 2026. MAC redacted; line endings normalized.
+(venv) PS C:\ESP32-Learning\GDB-Laboratory\gdb_counter> idf.py build
+Executing action: all (aliases: build)
+Running cmake in directory C:\ESP32-Learning\GDB-Laboratory\gdb_counter\build
+Executing "cmake -G Ninja -B C:\ESP32-Learning\GDB-Laboratory\gdb_counter\build -DPYTHON_DEPS_CHECKED=1 -DPYTHON=C:\Espressif\tools\python\v6.1.1\venv\Scripts\python.exe -DESP_PLATFORM=1 -DCCACHE_ENABLE=True C:\ESP32-Learning\GDB-Laboratory\gdb_counter"...
+-- Minimal build - OFF
+-- ccache will be used for faster recompilation
+-- git rev-parse returned 'fatal: not a git repository (or any of the parent directories): .git'
+-- Could not use 'git describe' to determine PROJECT_VER.
+-- Building ESP-IDF components for target esp32s3
+-- KCONFIG_REPORT_VERBOSITY not set, using default
+-- Project sdkconfig file C:/ESP32-Learning/GDB-Laboratory/gdb_counter/sdkconfig
+NOTE: C:/esp/v6.1.1/esp-idf/components/bootloader/Kconfig.projbuild:383: Deprecation notice: hex literal '0' without '0x' prefix detected. In the next major version, hex literals will be required to have a '0x' prefix.
+NOTE: C:/esp/v6.1.1/esp-idf/components/bootloader/Kconfig.projbuild:423: Deprecation notice: hex literal '0' without '0x' prefix detected. In the next major version, hex literals will be required to have a '0x' prefix.
+NOTE: C:/esp/v6.1.1/esp-idf/components/bt/common/Kconfig.in:180: Deprecation notice: hex literal '0' without '0x' prefix detected. In the next major version, hex literals will be required to have a '0x' prefix.
+NOTE: C:/esp/v6.1.1/esp-idf/components/bt/host/bluedroid/Kconfig.in:75: Choice symbol BT_ENC_KEY_SIZE_CTRL_STD (member of BT_ENC_KEY_SIZE_CTRL_ENABLED choice) is defined with a warning, which has no effect for choice symbols.
+NOTE: C:/esp/v6.1.1/esp-idf/components/bt/host/bluedroid/Kconfig.in:81: Choice symbol BT_ENC_KEY_SIZE_CTRL_VSC (member of BT_ENC_KEY_SIZE_CTRL_ENABLED choice) is defined with a warning, which has no effect for choice symbols.
+NOTE: C:/esp/v6.1.1/esp-idf/components/bt/host/bluedroid/Kconfig.in:88: Choice symbol BT_ENC_KEY_SIZE_CTRL_NONE (member of BT_ENC_KEY_SIZE_CTRL_ENABLED choice) is defined with a warning, which has no effect for choice symbols.
+NOTE: C:/esp/v6.1.1/esp-idf/components/bt/host/nimble/Kconfig.in:1124: Deprecation notice: hex literal '0' without '0x' prefix detected. In the next major version, hex literals will be required to have a '0x' prefix.
+NOTE: C:/esp/v6.1.1/esp-idf/components/bt/controller/esp32c3/Kconfig.in:649: Deprecation notice: hex literal '0' without '0x' prefix detected. In the next major version, hex literals will be required to have a '0x' prefix.
+NOTE: C:/esp/v6.1.1/esp-idf/components/esp_hw_support\./lowpower/port/esp32p4/Kconfig.p4_rev3_mspi_workaround:6: Deprecation notice: hex literal '0' without '0x' prefix detected. In the next major version, hex literals will be required to have a '0x' prefix.
+NOTE: C:/esp/v6.1.1/esp-idf/components/esp_mm/Kconfig:20: Deprecation notice: hex literal '0' without '0x' prefix detected. In the next major version, hex literals will be required to have a '0x' prefix.
+NOTE: C:/esp/v6.1.1/esp-idf/components/esp_system\./port/soc/esp32s3/Kconfig.memory:21: Deprecation notice: hex literal '0' without '0x' prefix detected. In the next major version, hex literals will be required to have a '0x' prefix.
+NOTE: C:/esp/v6.1.1/esp-idf/components/openthread/Kconfig:106: Deprecation notice: hex literal '0' without '0x' prefix detected. In the next major version, hex literals will be required to have a '0x' prefix.
+NOTE: C:/esp/v6.1.1/esp-idf/components/bt/sdkconfig.rename.esp32s3:4: duplicate rename mapping for CONFIG_BT_NIMBLE_COEX_PHY_CODED_TX_RX_TLIM_EN: previous target CONFIG_BT_LE_COEX_PHY_CODED_TX_RX_TLIM_EN, new target CONFIG_BT_CTRL_COEX_PHY_CODED_TX_RX_TLIM_EN - last mapping is used
+NOTE: C:/esp/v6.1.1/esp-idf/components/bt/sdkconfig.rename.esp32s3:5: duplicate rename mapping for CONFIG_BT_NIMBLE_COEX_PHY_CODED_TX_RX_TLIM_DIS: previous target CONFIG_BT_LE_COEX_PHY_CODED_TX_RX_TLIM_DIS, new target CONFIG_BT_CTRL_COEX_PHY_CODED_TX_RX_TLIM_DIS - last mapping is used
+NOTE: Kconfig parser version: 1
+NOTE: Kconfig defaults policy: use sdkconfig
+NOTE: Status: Finished successfully
+-- Compiler supported targets: xtensa-esp-elf
+-- Detecting C compiler ABI info
+-- Detecting C compiler ABI info - done
+-- Detecting CXX compiler ABI info
+-- Detecting CXX compiler ABI info - done
+-- Detecting C compiler ABI info
+-- Detecting C compiler ABI info - done
+-- Detecting CXX compiler ABI info
+-- Detecting CXX compiler ABI info - done
+-- App "gdb_counter" version: 1
+-- Setting up mbedtls configuration
+-- Linkage type is PUBLIC
+-- Adding linker script C:/esp/v6.1.1/esp-idf/components/esp_hal_wdt/esp32s3/rom.wdt.ld
+-- Adding linker script C:/esp/v6.1.1/esp-idf/components/esp_system/ld/esp32s3/memory.ld.in
+--   -> Preprocessing .in script: C:/esp/v6.1.1/esp-idf/components/esp_system/ld/esp32s3/memory.ld.in
+-- Adding linker script C:/esp/v6.1.1/esp-idf/components/esp_system/ld/esp32s3/sections.ld.in
+--   -> Preprocessing .in script: C:/esp/v6.1.1/esp-idf/components/esp_system/ld/esp32s3/sections.ld.in
+--   -> Applying ldgen processing: C:/ESP32-Learning/GDB-Laboratory/gdb_counter/build/esp-idf/esp_system/ld/sections.ld.in
+-- Adding linker script C:/esp/v6.1.1/esp-idf/components/esp_rom/esp32s3/ld/esp32s3.rom.ld
+-- Adding linker script C:/esp/v6.1.1/esp-idf/components/esp_rom/esp32s3/ld/esp32s3.rom.api.ld
+-- Adding linker script C:/esp/v6.1.1/esp-idf/components/esp_rom/esp32s3/ld/esp32s3.rom.bt_funcs.ld
+-- Adding linker script C:/esp/v6.1.1/esp-idf/components/esp_rom/esp32s3/ld/esp32s3.rom.libgcc.ld
+-- Adding linker script C:/esp/v6.1.1/esp-idf/components/esp_rom/esp32s3/ld/esp32s3.rom.version.ld
+-- Adding linker script C:/esp/v6.1.1/esp-idf/components/esp_rom/esp32s3/ld/esp32s3.rom.ble_master.ld
+-- Adding linker script C:/esp/v6.1.1/esp-idf/components/esp_rom/esp32s3/ld/esp32s3.rom.ble_50.ld
+-- Adding linker script C:/esp/v6.1.1/esp-idf/components/esp_rom/esp32s3/ld/esp32s3.rom.ble_smp.ld
+-- Adding linker script C:/esp/v6.1.1/esp-idf/components/esp_rom/esp32s3/ld/esp32s3.rom.ble_dtm.ld
+-- Adding linker script C:/esp/v6.1.1/esp-idf/components/esp_rom/esp32s3/ld/esp32s3.rom.ble_test.ld
+-- Adding linker script C:/esp/v6.1.1/esp-idf/components/esp_rom/esp32s3/ld/esp32s3.rom.ble_scan.ld
+-- Adding linker script C:/esp/v6.1.1/esp-idf/components/esp_rom/esp32s3/ld/esp32s3.rom.libc.ld
+-- Adding linker script C:/esp/v6.1.1/esp-idf/components/soc/esp32s3/ld/esp32s3.peripherals.ld
+-- Adding linker script C:/esp/v6.1.1/esp-idf/components/esp_hal_regi2c/esp32s3/rom.regi2c.ld
+CMake Warning at C:/esp/v6.1.1/esp-idf/tools/cmake/component_validation.cmake:106 (message):
+  Private include directory
+  'C:/esp/v6.1.1/esp-idf/components/esp_wifi/wifi_apps/roaming_app/include'
+  belongs to component esp_wifi but is being used by component
+  wpa_supplicant.  It is recommended to define the component dependency for
+  wpa_supplicant on the component esp_wifi, i.e.  'idf_component_register(...
+  PRIV_REQUIRES esp_wifi)' in the CMakeLists.txt of wpa_supplicant, and
+  specify the included directory as idf_component_register(...
+  PRIV_INCLUDE_DIRS <dir relative to component>) in the CMakeLists.txt of
+  component esp_wifi.
+Call Stack (most recent call first):
+  C:/esp/v6.1.1/esp-idf/tools/cmake/component_validation.cmake:130 (__component_validation_check_include_dirs)
+  C:/esp/v6.1.1/esp-idf/CMakeLists.txt:356 (__component_validation_run_checks)
+
+
+CMake Warning at C:/esp/v6.1.1/esp-idf/tools/cmake/component_validation.cmake:106 (message):
+  Private include directory
+  'C:/esp/v6.1.1/esp-idf/components/esp_wifi/wifi_apps/roaming_app/src'
+  belongs to component esp_wifi but is being used by component
+  wpa_supplicant.  It is recommended to define the component dependency for
+  wpa_supplicant on the component esp_wifi, i.e.  'idf_component_register(...
+  PRIV_REQUIRES esp_wifi)' in the CMakeLists.txt of wpa_supplicant, and
+  specify the included directory as idf_component_register(...
+  PRIV_INCLUDE_DIRS <dir relative to component>) in the CMakeLists.txt of
+  component esp_wifi.
+Call Stack (most recent call first):
+  C:/esp/v6.1.1/esp-idf/tools/cmake/component_validation.cmake:130 (__component_validation_check_include_dirs)
+  C:/esp/v6.1.1/esp-idf/CMakeLists.txt:356 (__component_validation_run_checks)
+
+
+CMake Warning at C:/esp/v6.1.1/esp-idf/tools/cmake/component_validation.cmake:106 (message):
+  Private include directory
+  'C:/esp/v6.1.1/esp-idf/components/esp_wifi/wifi_apps/include/apps_private'
+  belongs to component esp_wifi but is being used by component
+  wpa_supplicant.  It is recommended to define the component dependency for
+  wpa_supplicant on the component esp_wifi, i.e.  'idf_component_register(...
+  PRIV_REQUIRES esp_wifi)' in the CMakeLists.txt of wpa_supplicant, and
+  specify the included directory as idf_component_register(...
+  PRIV_INCLUDE_DIRS <dir relative to component>) in the CMakeLists.txt of
+  component esp_wifi.
+Call Stack (most recent call first):
+  C:/esp/v6.1.1/esp-idf/tools/cmake/component_validation.cmake:130 (__component_validation_check_include_dirs)
+  C:/esp/v6.1.1/esp-idf/CMakeLists.txt:356 (__component_validation_run_checks)
+
+
+CMake Warning at C:/esp/v6.1.1/esp-idf/tools/cmake/component_validation.cmake:106 (message):
+  Private include directory
+  'C:/esp/v6.1.1/esp-idf/components/wpa_supplicant/src' belongs to component
+  wpa_supplicant but is being used by component esp_wifi.  It is recommended
+  to define the component dependency for esp_wifi on the component
+  wpa_supplicant, i.e.  'idf_component_register(...  PRIV_REQUIRES
+  wpa_supplicant)' in the CMakeLists.txt of esp_wifi, and specify the
+  included directory as idf_component_register(...  PRIV_INCLUDE_DIRS <dir
+  relative to component>) in the CMakeLists.txt of component wpa_supplicant.
+Call Stack (most recent call first):
+  C:/esp/v6.1.1/esp-idf/tools/cmake/component_validation.cmake:130 (__component_validation_check_include_dirs)
+  C:/esp/v6.1.1/esp-idf/CMakeLists.txt:356 (__component_validation_run_checks)
+
+
+CMake Warning at C:/esp/v6.1.1/esp-idf/tools/cmake/component_validation.cmake:106 (message):
+  Private include directory
+  'C:/esp/v6.1.1/esp-idf/components/wpa_supplicant/esp_supplicant/src'
+  belongs to component wpa_supplicant but is being used by component
+  esp_wifi.  It is recommended to define the component dependency for
+  esp_wifi on the component wpa_supplicant, i.e.  'idf_component_register(...
+  PRIV_REQUIRES wpa_supplicant)' in the CMakeLists.txt of esp_wifi, and
+  specify the included directory as idf_component_register(...
+  PRIV_INCLUDE_DIRS <dir relative to component>) in the CMakeLists.txt of
+  component wpa_supplicant.
+Call Stack (most recent call first):
+  C:/esp/v6.1.1/esp-idf/tools/cmake/component_validation.cmake:130 (__component_validation_check_include_dirs)
+  C:/esp/v6.1.1/esp-idf/CMakeLists.txt:356 (__component_validation_run_checks)
+
+
+-- Component idf::esp_trace will be linked with -Wl,--whole-archive
+-- Components: app_trace app_update bootloader bootloader_support bt cmock console cxx driver efuse esp-tls esp_adc esp_app_format esp_asrc_adapter esp_blockdev esp_blockdev_util esp_bootloader_format esp_coex esp_common esp_driver_ana_cmpr esp_driver_bitscrambler esp_driver_cam esp_driver_cordic esp_driver_dac esp_driver_dma esp_driver_gpio esp_driver_gptimer esp_driver_i2c esp_driver_i2s esp_driver_i3c esp_driver_isp esp_driver_jpeg esp_driver_ledc esp_driver_mcpwm esp_driver_parlio esp_driver_pcnt esp_driver_ppa esp_driver_rmt esp_driver_sd_intf esp_driver_sdio esp_driver_sdm esp_driver_sdmmc esp_driver_sdspi esp_driver_spi esp_driver_touch_sens esp_driver_tsens esp_driver_twai esp_driver_uart esp_driver_usb_serial_jtag esp_eth esp_event esp_gdbstub esp_hal_ana_cmpr esp_hal_ana_conv esp_hal_asrc esp_hal_cam esp_hal_clock esp_hal_cordic esp_hal_dma esp_hal_emac esp_hal_gpio esp_hal_gpspi esp_hal_i2c esp_hal_i2s esp_hal_i3c esp_hal_ieee802154 esp_hal_jpeg esp_hal_lcd esp_hal_ledc esp_hal_mcpwm esp_hal_mspi esp_hal_parlio esp_hal_pcnt esp_hal_pmu esp_hal_ppa esp_hal_regi2c esp_hal_rmt esp_hal_rtc_timer esp_hal_sd esp_hal_security esp_hal_systimer esp_hal_timg esp_hal_touch_sens esp_hal_twai esp_hal_uart esp_hal_usb esp_hal_wdt esp_hid esp_http_client esp_http_server esp_https_ota esp_https_server esp_hw_support esp_lcd esp_libc esp_local_ctrl esp_mm esp_netif esp_netif_stack esp_partition esp_phy esp_pm esp_psram esp_ringbuf esp_rom esp_security esp_stdio esp_system esp_timer esp_trace esp_usb_cdc_rom_console esp_wifi espcoredump esptool_py fatfs freertos hal heap http_parser ieee802154 log lwip main mbedtls nvs_flash nvs_sec_provider openthread partition_table perfmon protobuf-c protocomm pthread rt sdmmc soc spi_flash spiffs tcp_transport ulp unity vfs wear_levelling wpa_supplicant xtensa
+-- Component paths: C:/esp/v6.1.1/esp-idf/components/app_trace C:/esp/v6.1.1/esp-idf/components/app_update C:/esp/v6.1.1/esp-idf/components/bootloader C:/esp/v6.1.1/esp-idf/components/bootloader_support C:/esp/v6.1.1/esp-idf/components/bt C:/esp/v6.1.1/esp-idf/components/cmock C:/esp/v6.1.1/esp-idf/components/console C:/esp/v6.1.1/esp-idf/components/cxx C:/esp/v6.1.1/esp-idf/components/driver C:/esp/v6.1.1/esp-idf/components/efuse C:/esp/v6.1.1/esp-idf/components/esp-tls C:/esp/v6.1.1/esp-idf/components/esp_adc C:/esp/v6.1.1/esp-idf/components/esp_app_format C:/esp/v6.1.1/esp-idf/components/esp_asrc_adapter C:/esp/v6.1.1/esp-idf/components/esp_blockdev C:/esp/v6.1.1/esp-idf/components/esp_blockdev_util C:/esp/v6.1.1/esp-idf/components/esp_bootloader_format C:/esp/v6.1.1/esp-idf/components/esp_coex C:/esp/v6.1.1/esp-idf/components/esp_common C:/esp/v6.1.1/esp-idf/components/esp_driver_ana_cmpr C:/esp/v6.1.1/esp-idf/components/esp_driver_bitscrambler C:/esp/v6.1.1/esp-idf/components/esp_driver_cam C:/esp/v6.1.1/esp-idf/components/esp_driver_cordic C:/esp/v6.1.1/esp-idf/components/esp_driver_dac C:/esp/v6.1.1/esp-idf/components/esp_driver_dma C:/esp/v6.1.1/esp-idf/components/esp_driver_gpio C:/esp/v6.1.1/esp-idf/components/esp_driver_gptimer C:/esp/v6.1.1/esp-idf/components/esp_driver_i2c C:/esp/v6.1.1/esp-idf/components/esp_driver_i2s C:/esp/v6.1.1/esp-idf/components/esp_driver_i3c C:/esp/v6.1.1/esp-idf/components/esp_driver_isp C:/esp/v6.1.1/esp-idf/components/esp_driver_jpeg C:/esp/v6.1.1/esp-idf/components/esp_driver_ledc C:/esp/v6.1.1/esp-idf/components/esp_driver_mcpwm C:/esp/v6.1.1/esp-idf/components/esp_driver_parlio C:/esp/v6.1.1/esp-idf/components/esp_driver_pcnt C:/esp/v6.1.1/esp-idf/components/esp_driver_ppa C:/esp/v6.1.1/esp-idf/components/esp_driver_rmt C:/esp/v6.1.1/esp-idf/components/esp_driver_sd_intf C:/esp/v6.1.1/esp-idf/components/esp_driver_sdio C:/esp/v6.1.1/esp-idf/components/esp_driver_sdm C:/esp/v6.1.1/esp-idf/components/esp_driver_sdmmc C:/esp/v6.1.1/esp-idf/components/esp_driver_sdspi C:/esp/v6.1.1/esp-idf/components/esp_driver_spi C:/esp/v6.1.1/esp-idf/components/esp_driver_touch_sens C:/esp/v6.1.1/esp-idf/components/esp_driver_tsens C:/esp/v6.1.1/esp-idf/components/esp_driver_twai C:/esp/v6.1.1/esp-idf/components/esp_driver_uart C:/esp/v6.1.1/esp-idf/components/esp_driver_usb_serial_jtag C:/esp/v6.1.1/esp-idf/components/esp_eth C:/esp/v6.1.1/esp-idf/components/esp_event C:/esp/v6.1.1/esp-idf/components/esp_gdbstub C:/esp/v6.1.1/esp-idf/components/esp_hal_ana_cmpr C:/esp/v6.1.1/esp-idf/components/esp_hal_ana_conv C:/esp/v6.1.1/esp-idf/components/esp_hal_asrc C:/esp/v6.1.1/esp-idf/components/esp_hal_cam C:/esp/v6.1.1/esp-idf/components/esp_hal_clock C:/esp/v6.1.1/esp-idf/components/esp_hal_cordic C:/esp/v6.1.1/esp-idf/components/esp_hal_dma C:/esp/v6.1.1/esp-idf/components/esp_hal_emac C:/esp/v6.1.1/esp-idf/components/esp_hal_gpio C:/esp/v6.1.1/esp-idf/components/esp_hal_gpspi C:/esp/v6.1.1/esp-idf/components/esp_hal_i2c C:/esp/v6.1.1/esp-idf/components/esp_hal_i2s C:/esp/v6.1.1/esp-idf/components/esp_hal_i3c C:/esp/v6.1.1/esp-idf/components/esp_hal_ieee802154 C:/esp/v6.1.1/esp-idf/components/esp_hal_jpeg C:/esp/v6.1.1/esp-idf/components/esp_hal_lcd C:/esp/v6.1.1/esp-idf/components/esp_hal_ledc C:/esp/v6.1.1/esp-idf/components/esp_hal_mcpwm C:/esp/v6.1.1/esp-idf/components/esp_hal_mspi C:/esp/v6.1.1/esp-idf/components/esp_hal_parlio C:/esp/v6.1.1/esp-idf/components/esp_hal_pcnt C:/esp/v6.1.1/esp-idf/components/esp_hal_pmu C:/esp/v6.1.1/esp-idf/components/esp_hal_ppa C:/esp/v6.1.1/esp-idf/components/esp_hal_regi2c C:/esp/v6.1.1/esp-idf/components/esp_hal_rmt C:/esp/v6.1.1/esp-idf/components/esp_hal_rtc_timer C:/esp/v6.1.1/esp-idf/components/esp_hal_sd C:/esp/v6.1.1/esp-idf/components/esp_hal_security C:/esp/v6.1.1/esp-idf/components/esp_hal_systimer C:/esp/v6.1.1/esp-idf/components/esp_hal_timg C:/esp/v6.1.1/esp-idf/components/esp_hal_touch_sens C:/esp/v6.1.1/esp-idf/components/esp_hal_twai C:/esp/v6.1.1/esp-idf/components/esp_hal_uart C:/esp/v6.1.1/esp-idf/components/esp_hal_usb C:/esp/v6.1.1/esp-idf/components/esp_hal_wdt C:/esp/v6.1.1/esp-idf/components/esp_hid C:/esp/v6.1.1/esp-idf/components/esp_http_client C:/esp/v6.1.1/esp-idf/components/esp_http_server C:/esp/v6.1.1/esp-idf/components/esp_https_ota C:/esp/v6.1.1/esp-idf/components/esp_https_server C:/esp/v6.1.1/esp-idf/components/esp_hw_support C:/esp/v6.1.1/esp-idf/components/esp_lcd C:/esp/v6.1.1/esp-idf/components/esp_libc C:/esp/v6.1.1/esp-idf/components/esp_local_ctrl C:/esp/v6.1.1/esp-idf/components/esp_mm C:/esp/v6.1.1/esp-idf/components/esp_netif C:/esp/v6.1.1/esp-idf/components/esp_netif_stack C:/esp/v6.1.1/esp-idf/components/esp_partition C:/esp/v6.1.1/esp-idf/components/esp_phy C:/esp/v6.1.1/esp-idf/components/esp_pm C:/esp/v6.1.1/esp-idf/components/esp_psram C:/esp/v6.1.1/esp-idf/components/esp_ringbuf C:/esp/v6.1.1/esp-idf/components/esp_rom C:/esp/v6.1.1/esp-idf/components/esp_security C:/esp/v6.1.1/esp-idf/components/esp_stdio C:/esp/v6.1.1/esp-idf/components/esp_system C:/esp/v6.1.1/esp-idf/components/esp_timer C:/esp/v6.1.1/esp-idf/components/esp_trace C:/esp/v6.1.1/esp-idf/components/esp_usb_cdc_rom_console C:/esp/v6.1.1/esp-idf/components/esp_wifi C:/esp/v6.1.1/esp-idf/components/espcoredump C:/esp/v6.1.1/esp-idf/components/esptool_py C:/esp/v6.1.1/esp-idf/components/fatfs C:/esp/v6.1.1/esp-idf/components/freertos C:/esp/v6.1.1/esp-idf/components/hal C:/esp/v6.1.1/esp-idf/components/heap C:/esp/v6.1.1/esp-idf/components/http_parser C:/esp/v6.1.1/esp-idf/components/ieee802154 C:/esp/v6.1.1/esp-idf/components/log C:/esp/v6.1.1/esp-idf/components/lwip C:/ESP32-Learning/GDB-Laboratory/gdb_counter/main C:/esp/v6.1.1/esp-idf/components/mbedtls C:/esp/v6.1.1/esp-idf/components/nvs_flash C:/esp/v6.1.1/esp-idf/components/nvs_sec_provider C:/esp/v6.1.1/esp-idf/components/openthread C:/esp/v6.1.1/esp-idf/components/partition_table C:/esp/v6.1.1/esp-idf/components/perfmon C:/esp/v6.1.1/esp-idf/components/protobuf-c C:/esp/v6.1.1/esp-idf/components/protocomm C:/esp/v6.1.1/esp-idf/components/pthread C:/esp/v6.1.1/esp-idf/components/rt C:/esp/v6.1.1/esp-idf/components/sdmmc C:/esp/v6.1.1/esp-idf/components/soc C:/esp/v6.1.1/esp-idf/components/spi_flash C:/esp/v6.1.1/esp-idf/components/spiffs C:/esp/v6.1.1/esp-idf/components/tcp_transport C:/esp/v6.1.1/esp-idf/components/ulp C:/esp/v6.1.1/esp-idf/components/unity C:/esp/v6.1.1/esp-idf/components/vfs C:/esp/v6.1.1/esp-idf/components/wear_levelling C:/esp/v6.1.1/esp-idf/components/wpa_supplicant C:/esp/v6.1.1/esp-idf/components/xtensa
+-- Configuring done (36.8s)
+-- Generating done (3.9s)
+-- Build files have been written to: C:/ESP32-Learning/GDB-Laboratory/gdb_counter/build
+Running ninja in directory C:\ESP32-Learning\GDB-Laboratory\gdb_counter\build
+Executing "ninja all"...
+[6/1082] Generating ../../partition_table/partition-table.bin
+Partition table binary generated. Contents:
+*******************************************************************************
+# ESP-IDF Partition Table
+# Name, Type, SubType, Offset, Size, Flags
+nvs,data,nvs,0x9000,24K,
+phy_init,data,phy,0xf000,4K,
+factory,app,factory,0x10000,1M,
+*******************************************************************************
+[1074/1082] Performing configure step for 'bootloader'
+-- Found Git: C:/Program Files/Git/cmd/git.exe (found version "2.50.0.windows.2")
+-- Minimal build - OFF
+-- The C compiler identification is GNU 15.2.0
+-- The CXX compiler identification is GNU 15.2.0
+-- The ASM compiler identification is GNU
+-- Found assembler: C:/Espressif/tools/xtensa-esp-elf/esp-15.2.0_20251204/xtensa-esp-elf/bin/xtensa-esp32s3-elf-gcc.exe
+-- Detecting C compiler ABI info
+-- Detecting C compiler ABI info - done
+-- Check for working C compiler: C:/Espressif/tools/xtensa-esp-elf/esp-15.2.0_20251204/xtensa-esp-elf/bin/xtensa-esp32s3-elf-gcc.exe - skipped
+-- Detecting C compile features
+-- Detecting C compile features - done
+-- Detecting CXX compiler ABI info
+-- Detecting CXX compiler ABI info - done
+-- Check for working CXX compiler: C:/Espressif/tools/xtensa-esp-elf/esp-15.2.0_20251204/xtensa-esp-elf/bin/xtensa-esp32s3-elf-g++.exe - skipped
+-- Detecting CXX compile features
+-- Detecting CXX compile features - done
+-- Building ESP-IDF components for target esp32s3
+-- KCONFIG_REPORT_VERBOSITY not set, using default
+-- Project sdkconfig file C:/ESP32-Learning/GDB-Laboratory/gdb_counter/sdkconfig
+NOTE: C:/esp/v6.1.1/esp-idf/components/bootloader/Kconfig.projbuild:383: Deprecation notice: hex literal '0' without '0x' prefix detected. In the next major version, hex literals will be required to have a '0x' prefix.
+NOTE: C:/esp/v6.1.1/esp-idf/components/bootloader/Kconfig.projbuild:423: Deprecation notice: hex literal '0' without '0x' prefix detected. In the next major version, hex literals will be required to have a '0x' prefix.
+NOTE: C:/esp/v6.1.1/esp-idf/components/esp_hw_support\./lowpower/port/esp32p4/Kconfig.p4_rev3_mspi_workaround:6: Deprecation notice: hex literal '0' without '0x' prefix detected. In the next major version, hex literals will be required to have a '0x' prefix.
+NOTE: C:/esp/v6.1.1/esp-idf/components/esp_system\./port/soc/esp32s3/Kconfig.memory:21: Deprecation notice: hex literal '0' without '0x' prefix detected. In the next major version, hex literals will be required to have a '0x' prefix.
+NOTE: Kconfig parser version: 1
+NOTE: Kconfig defaults policy: use sdkconfig
+NOTE: Status: Finished successfully
+-- Compiler supported targets: xtensa-esp-elf
+-- Detecting C compiler ABI info
+-- Detecting C compiler ABI info - done
+-- Detecting CXX compiler ABI info
+-- Detecting CXX compiler ABI info - done
+-- Detecting C compiler ABI info
+-- Detecting C compiler ABI info - done
+-- Detecting CXX compiler ABI info
+-- Detecting CXX compiler ABI info - done
+-- Adding linker script C:/esp/v6.1.1/esp-idf/components/soc/esp32s3/ld/esp32s3.peripherals.ld
+-- Adding linker script C:/esp/v6.1.1/esp-idf/components/esp_hal_regi2c/esp32s3/rom.regi2c.ld
+-- Bootloader project name: "bootloader" version: 1
+-- Adding linker script C:/esp/v6.1.1/esp-idf/components/esp_hal_wdt/esp32s3/rom.wdt.ld
+-- Adding linker script C:/esp/v6.1.1/esp-idf/components/esp_rom/esp32s3/ld/esp32s3.rom.ld
+-- Adding linker script C:/esp/v6.1.1/esp-idf/components/esp_rom/esp32s3/ld/esp32s3.rom.api.ld
+-- Adding linker script C:/esp/v6.1.1/esp-idf/components/esp_rom/esp32s3/ld/esp32s3.rom.bt_funcs.ld
+-- Adding linker script C:/esp/v6.1.1/esp-idf/components/esp_rom/esp32s3/ld/esp32s3.rom.libgcc.ld
+-- Adding linker script C:/esp/v6.1.1/esp-idf/components/esp_rom/esp32s3/ld/esp32s3.rom.version.ld
+-- Adding linker script C:/esp/v6.1.1/esp-idf/components/esp_rom/esp32s3/ld/esp32s3.rom.libc.ld
+-- Components: bootloader bootloader_support efuse esp_app_format esp_blockdev esp_bootloader_format esp_common esp_hal_ana_conv esp_hal_clock esp_hal_dma esp_hal_gpio esp_hal_gpspi esp_hal_mspi esp_hal_pmu esp_hal_regi2c esp_hal_rtc_timer esp_hal_security esp_hal_systimer esp_hal_timg esp_hal_uart esp_hal_usb esp_hal_wdt esp_hw_support esp_libc esp_rom esp_security esp_stdio esp_system esptool_py freertos hal log main micro-ecc partition_table soc spi_flash xtensa
+-- Component paths: C:/esp/v6.1.1/esp-idf/components/bootloader C:/esp/v6.1.1/esp-idf/components/bootloader_support C:/esp/v6.1.1/esp-idf/components/efuse C:/esp/v6.1.1/esp-idf/components/esp_app_format C:/esp/v6.1.1/esp-idf/components/esp_blockdev C:/esp/v6.1.1/esp-idf/components/esp_bootloader_format C:/esp/v6.1.1/esp-idf/components/esp_common C:/esp/v6.1.1/esp-idf/components/esp_hal_ana_conv C:/esp/v6.1.1/esp-idf/components/esp_hal_clock C:/esp/v6.1.1/esp-idf/components/esp_hal_dma C:/esp/v6.1.1/esp-idf/components/esp_hal_gpio C:/esp/v6.1.1/esp-idf/components/esp_hal_gpspi C:/esp/v6.1.1/esp-idf/components/esp_hal_mspi C:/esp/v6.1.1/esp-idf/components/esp_hal_pmu C:/esp/v6.1.1/esp-idf/components/esp_hal_regi2c C:/esp/v6.1.1/esp-idf/components/esp_hal_rtc_timer C:/esp/v6.1.1/esp-idf/components/esp_hal_security C:/esp/v6.1.1/esp-idf/components/esp_hal_systimer C:/esp/v6.1.1/esp-idf/components/esp_hal_timg C:/esp/v6.1.1/esp-idf/components/esp_hal_uart C:/esp/v6.1.1/esp-idf/components/esp_hal_usb C:/esp/v6.1.1/esp-idf/components/esp_hal_wdt C:/esp/v6.1.1/esp-idf/components/esp_hw_support C:/esp/v6.1.1/esp-idf/components/esp_libc C:/esp/v6.1.1/esp-idf/components/esp_rom C:/esp/v6.1.1/esp-idf/components/esp_security C:/esp/v6.1.1/esp-idf/components/esp_stdio C:/esp/v6.1.1/esp-idf/components/esp_system C:/esp/v6.1.1/esp-idf/components/esptool_py C:/esp/v6.1.1/esp-idf/components/freertos C:/esp/v6.1.1/esp-idf/components/hal C:/esp/v6.1.1/esp-idf/components/log C:/esp/v6.1.1/esp-idf/components/bootloader/subproject/main C:/esp/v6.1.1/esp-idf/components/bootloader/subproject/components/micro-ecc C:/esp/v6.1.1/esp-idf/components/partition_table C:/esp/v6.1.1/esp-idf/components/soc C:/esp/v6.1.1/esp-idf/components/spi_flash C:/esp/v6.1.1/esp-idf/components/xtensa
+-- Adding linker script C:/esp/v6.1.1/esp-idf/components/bootloader/subproject/main/ld/esp32s3/bootloader.memory.ld.in
+--   -> Preprocessing .in script: C:/esp/v6.1.1/esp-idf/components/bootloader/subproject/main/ld/esp32s3/bootloader.memory.ld.in
+-- Adding linker script C:/esp/v6.1.1/esp-idf/components/bootloader/subproject/main/ld/esp32s3/bootloader.sections.ld.in
+--   -> Preprocessing .in script: C:/esp/v6.1.1/esp-idf/components/bootloader/subproject/main/ld/esp32s3/bootloader.sections.ld.in
+-- Configuring done (30.5s)
+-- Generating done (1.0s)
+-- Build files have been written to: C:/ESP32-Learning/GDB-Laboratory/gdb_counter/build/bootloader
+[158/159] Generating binary image from built executable
+esptool v5.7.0
+Creating ESP32-S3 image...
+Merged 2 ELF sections.
+Successfully created ESP32-S3 image.
+Generated C:/ESP32-Learning/GDB-Laboratory/gdb_counter/build/bootloader/bootloader.bin
+[159/159] C:\WINDOWS\system32\cmd.exe /C "cd /D ...ory/gdb_counter/build/bootloader/bootloader.bin"
+Bootloader binary size 0x50d0 bytes. 0x2f30 bytes (37%) free.
+[1078/1082] Generating esp-idf/esp_system/ld/sections.ld
+NOTE: C:/esp/v6.1.1/esp-idf/components/bootloader/Kconfig.projbuild:383: Deprecation notice: hex literal '0' without '0x' prefix detected. In the next major version, hex literals will be required to have a '0x' prefix.
+NOTE: C:/esp/v6.1.1/esp-idf/components/bootloader/Kconfig.projbuild:423: Deprecation notice: hex literal '0' without '0x' prefix detected. In the next major version, hex literals will be required to have a '0x' prefix.
+NOTE: C:/esp/v6.1.1/esp-idf/components/bt/common/Kconfig.in:180: Deprecation notice: hex literal '0' without '0x' prefix detected. In the next major version, hex literals will be required to have a '0x' prefix.
+NOTE: C:/esp/v6.1.1/esp-idf/components/bt/host/bluedroid/Kconfig.in:75: Choice symbol BT_ENC_KEY_SIZE_CTRL_STD (member of BT_ENC_KEY_SIZE_CTRL_ENABLED choice) is defined with a warning, which has no effect for choice symbols.
+NOTE: C:/esp/v6.1.1/esp-idf/components/bt/host/bluedroid/Kconfig.in:81: Choice symbol BT_ENC_KEY_SIZE_CTRL_VSC (member of BT_ENC_KEY_SIZE_CTRL_ENABLED choice) is defined with a warning, which has no effect for choice symbols.
+NOTE: C:/esp/v6.1.1/esp-idf/components/bt/host/bluedroid/Kconfig.in:88: Choice symbol BT_ENC_KEY_SIZE_CTRL_NONE (member of BT_ENC_KEY_SIZE_CTRL_ENABLED choice) is defined with a warning, which has no effect for choice symbols.
+NOTE: C:/esp/v6.1.1/esp-idf/components/bt/host/nimble/Kconfig.in:1124: Deprecation notice: hex literal '0' without '0x' prefix detected. In the next major version, hex literals will be required to have a '0x' prefix.
+NOTE: C:/esp/v6.1.1/esp-idf/components/bt/controller/esp32c3/Kconfig.in:649: Deprecation notice: hex literal '0' without '0x' prefix detected. In the next major version, hex literals will be required to have a '0x' prefix.
+NOTE: C:/esp/v6.1.1/esp-idf/components/esp_hw_support\./lowpower/port/esp32p4/Kconfig.p4_rev3_mspi_workaround:6: Deprecation notice: hex literal '0' without '0x' prefix detected. In the next major version, hex literals will be required to have a '0x' prefix.
+NOTE: C:/esp/v6.1.1/esp-idf/components/esp_mm/Kconfig:20: Deprecation notice: hex literal '0' without '0x' prefix detected. In the next major version, hex literals will be required to have a '0x' prefix.
+NOTE: C:/esp/v6.1.1/esp-idf/components/esp_system\./port/soc/esp32s3/Kconfig.memory:21: Deprecation notice: hex literal '0' without '0x' prefix detected. In the next major version, hex literals will be required to have a '0x' prefix.
+NOTE: C:/esp/v6.1.1/esp-idf/components/openthread/Kconfig:106: Deprecation notice: hex literal '0' without '0x' prefix detected. In the next major version, hex literals will be required to have a '0x' prefix.
+[1081/1082] Generating binary image from built executable
+esptool v5.7.0
+Creating ESP32-S3 image...
+Merged 3 ELF sections.
+Successfully created ESP32-S3 image.
+Generated C:/ESP32-Learning/GDB-Laboratory/gdb_counter/build/gdb_counter.bin
+[1082/1082] C:\WINDOWS\system32\cmd.exe /C "cd /...DB-Laboratory/gdb_counter/build/gdb_counter.bin"
+gdb_counter.bin binary size 0x3e720 bytes. Smallest app partition is 0x100000 bytes. 0xc18e0 bytes (76%) free.
+
+Project build complete. To flash, run:
+ idf.py flash
+or
+ idf.py -p PORT flash
+or
+ python -m esptool --chip esp32s3 -b 460800 --before default-reset --after hard-reset write-flash --flash-mode dio --flash-size 16MB --flash-freq 40m 0x0 build\bootloader\bootloader.bin 0x8000 build\partition_table\partition-table.bin 0x10000 build\gdb_counter.bin
+or from the "C:\ESP32-Learning\GDB-Laboratory\gdb_counter\build" directory
+ python -m esptool --chip esp32s3 -b 460800 --before default-reset --after hard-reset write-flash "@flash_args"
+(venv) PS C:\ESP32-Learning\GDB-Laboratory\gdb_counter> idf.py -p COM12 flash
+Adding "flash"'s dependency "all" to list of commands with default set of options.
+Executing action: all (aliases: build)
+Running ninja in directory C:\ESP32-Learning\GDB-Laboratory\gdb_counter\build
+Executing "ninja all"...
+[1/4] C:\WINDOWS\system32\cmd.exe /C "cd /D C:\E...DB-Laboratory/gdb_counter/build/gdb_counter.bin"
+gdb_counter.bin binary size 0x3e720 bytes. Smallest app partition is 0x100000 bytes. 0xc18e0 bytes (76%) free.
+[1/1] C:\WINDOWS\system32\cmd.exe /C "cd /D C:\E...ory/gdb_counter/build/bootloader/bootloader.bin"
+Bootloader binary size 0x50d0 bytes. 0x2f30 bytes (37%) free.
+[4/4] Completed 'bootloader'Executing action: flash
+Running ninja in directory C:\ESP32-Learning\GDB-Laboratory\gdb_counter\build
+Executing "ninja flash"...
+[1/5] C:\WINDOWS\system32\cmd.exe /C "cd /D C:\ESP32-Learning\GDB-Laboratory\gdb_counter\build && C:\Espressif\tools\python\v6.1.1\venv\Scripts\python.exe C:/esp/v6.1.1/esp-idf/components/partition_table/check_sizes.py --offset 0x8000 partition --type app C:/ESP32-Learning/GDB-Laboratory/gdb_counter/build/partition_table/partition-table.bin C:/ESP32-Learning/GDB-Laboratory/gdb_counter/build/gdb_counter.bin"
+gdb_counter.bin binary size 0x3e720 bytes. Smallest app partition is 0x100000 bytes. 0xc18e0 bytes (76%) free.
+[2/5] Performing build step for 'bootloader'
+[1/1] C:\WINDOWS\system32\cmd.exe /C "cd /D C:\ESP32-Learning\GDB-Laboratory\gdb_counter\build\bootloader && C:\Espressif\tools\python\v6.1.1\venv\Scripts\python.exe C:/esp/v6.1.1/esp-idf/components/partition_table/check_sizes.py --offset 0x8000 bootloader 0x0 C:/ESP32-Learning/GDB-Laboratory/gdb_counter/build/bootloader/bootloader.bin"
+Bootloader binary size 0x50d0 bytes. 0x2f30 bytes (37%) free.
+[3/5] No install step for 'bootloader'
+[4/5] Completed 'bootloader'
+[4/5] Running utility command for flash
+esptool --chip esp32s3 -p COM12 -b 460800 --before=default-reset --after=hard-reset write-flash --flash-mode dio --flash-freq 40m --flash-size 16MB 0x0 bootloader/bootloader.bin 0x8000 partition_table/partition-table.bin 0x10000 gdb_counter.bin --skip-flashed
+esptool v5.7.0
+Serial port COM12:
+Connecting...
+Connected to ESP32-S3 on COM12:
+Chip type:          ESP32-S3 (QFN56) (revision v0.2)
+Features:           Wi-Fi, BT 5 (LE), Dual Core + LP Core, 240MHz, Embedded PSRAM 8MB (AP_3v3)
+Crystal frequency:  40MHz
+USB mode:           USB-Serial/JTAG
+MAC:                [REDACTED]
+
+Uploading stub flasher...
+Running stub flasher...
+Stub flasher running.
+Changing baud rate to 460800...
+Changed.
+
+Configuring flash size...
+
+Writing 'bootloader/bootloader.bin' at 0x00000000...
+SHA digest in image updated.
+Comparing flash contents against new data...
+Flash will be erased from 0x00000000 to 0x00005fff...
+Compressed 20688 bytes to 13409...
+Writing at 0x000050d0 ------------------------------ 100.0% 13.09kB/13.09kB [0s] 
+Wrote 20688 bytes (13409 compressed) at 0x00000000 in 0.6 seconds (282.4 kbit/s).
+Verifying written data...
+Hash of data verified.
+
+Writing 'partition_table/partition-table.bin' at 0x00008000...
+Comparing flash contents against new data...
+'partition_table/partition-table.bin' at 0x00008000 already in flash, skipping write.
+
+Writing 'gdb_counter.bin' at 0x00010000...
+Comparing flash contents against new data...
+Flash will be erased from 0x00010000 to 0x0004efff...
+Compressed 255776 bytes to 122084...
+Writing at 0x0004e720 ------------------------------ 100.0% 119.22kB/119.22kB [1s] 
+Wrote 255776 bytes (122084 compressed) at 0x00010000 in 2.6 seconds (795.3 kbit/s).
+Verifying written data...
+Hash of data verified.
+
+Hard resetting via RTS pin...
+Done
+(venv) PS C:\ESP32-Learning\GDB-Laboratory\gdb_counter> idf.py -p COM12 monitor
+Executing action: monitor
+Running idf_monitor in directory C:\ESP32-Learning\GDB-Laboratory\gdb_counter
+Executing "C:\Espressif\tools\python\v6.1.1\venv\Scripts\python.exe C:\esp\v6.1.1\esp-idf\tools/idf_monitor.py -p COM12 -b 115200 --toolchain-prefix xtensa-esp32s3-elf- --target esp32s3 --revision 0 C:\ESP32-Learning\GDB-Laboratory\gdb_counter\build\gdb_counter.elf C:\ESP32-Learning\GDB-Laboratory\gdb_counter\build\bootloader\bootloader.elf -m 'C:\Espressif\tools\python\v6.1.1\venv\Scripts\python.exe' 'C:\esp\v6.1.1\esp-idf\tools\idf.py' '-p' 'COM12' --force-color"...
+--- WARNING: GDB cannot open serial ports accessed as COMx
+--- NOTE: Using \\.\COM12 instead...
+--- esp-idf-monitor 1.11.0 on \\.\COM12 115200
+--- Quit: Ctrl+] | Menu: Ctrl+T | Help: Ctrl+T followed by Ctrl+H
+ESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0x15 (USB_UART_CHIP_RESET),boot:0x8 (SPI_FAST_FLASH_BOOT)
+Saved PC:0x4037b938
+--- 0x4037b938: xt_utils_wait_for_intr at C:/esp/v6.1.1/esp-idf/components/xtensa/include/xt_utils.h:83(inlined by) esp_cpu_wait_for_intr at SPIWP:0xee
+mode:DIO, clock div:2
+load:0x3fce2820,len:0x1424
+load:0x403c8700,len:0xd54
+C:/esp/v6.1.1/esp-idf/components/esp_hw_support/cpu.c:55
+--- 0x403c8700: _stext at ??:?
+load:0x403cb700,len:0x2f00
+entry 0x403c88f4
+--- 0x403c88f4: call_start_cpu0 at C:/esp/v6.1.1/esp-idf/components/bootloader/subproject/main/bootloader_start.c:27
+I (26) boot: ESP-IDF v6.1.1 2nd stage bootloader
+I (27) boot: compile time Dec 28 2026 09:50:47
+I (27) boot: chip revision: v0.2
+I (27) boot.esp32s3: Boot SPI Speed : 40MHz
+I (27) boot.esp32s3: SPI Mode       : DIO
+I (27) boot.esp32s3: SPI Flash Size : 16MB
+I (28) boot: Partition Table:
+I (28) boot: ## Label            Usage          Type ST Offset   Length
+I (28) boot:  0 nvs              WiFi data        01 02 00009000 00006000
+I (28) boot:  1 phy_init         RF data          01 01 0000f000 00001000
+I (29) boot:  2 factory          factory app      00 00 00010000 00100000
+I (29) esp_image: segment 0: paddr=00010020 vaddr=3c020020 size=0c83ch ( 51260) map
+I (43) esp_image: segment 1: paddr=0001c864 vaddr=3fc99900 size=02fach ( 12204) load
+I (47) esp_image: segment 2: paddr=0001f818 vaddr=40374000 size=00800h (  2048) load
+I (48) esp_image: segment 3: paddr=00020020 vaddr=42000020 size=19650h (104016) map
+I (74) esp_image: segment 4: paddr=00039678 vaddr=40374800 size=15050h ( 86096) load
+I (100) esp_image: segment 5: paddr=0004e6d0 vaddr=50000000 size=00024h (    36) load
+I (109) boot: Loaded app from partition at offset 0x10000
+I (111) cpu_start: Multicore app
+I (122) cpu_start: Pro cpu start user code
+I (122) cpu_start: cpu freq: 160000000 Hz
+I (122) app_init: Application information:
+I (122) app_init: Project name:     gdb_counter
+I (122) app_init: App version:      1
+I (122) app_init: Compile time:     Dec 28 2026 09:50:24
+I (122) app_init: ELF file SHA256:  9b1b47e4a...
+I (123) app_init: ESP-IDF:          v6.1.1
+I (123) efuse_init: Min chip rev:     v0.0
+I (123) efuse_init: Max chip rev:     v0.99 
+I (123) efuse_init: Chip rev:         v0.2
+I (124) heap_init: Initializing. RAM available for dynamic allocation:
+I (124) heap_init: At 3FC9D2E0 len 0004C430 (305 KiB): RAM
+I (124) heap_init: At 3FCE9710 len 00005724 (21 KiB): RAM
+I (125) heap_init: At 3FCF0000 len 00008000 (32 KiB): DRAM
+I (125) heap_init: At 600FE000 len 00001FE8 (7 KiB): RTCRAM
+I (128) spi_flash: detected chip: generic
+I (128) spi_flash: flash io: dio
+I (129) sleep_gpio: Configure to isolate all GPIO pins in sleep state
+I (130) sleep_gpio: Enable automatic switching of GPIO sleep configuration
+I (132) main_task: Started on CPU0
+I (132) main_task: Calling app_main()
+GDB Debugging Laboratory
+Counter: 1 | Result: 2
+Counter: 2 | Result: 4
+Counter: 3 | Result: 6
+Counter: 4 | Result: 8
+Counter: 5 | Result: 10
+
+(venv) PS C:\ESP32-Learning\GDB-Laboratory\gdb_counter> 

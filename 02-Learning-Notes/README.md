@@ -1,11 +1,23 @@
-# KiCad — Schematic & PCB Learning Hub
+# Engineering Learning Hub
 
 **🌐 Pilih Bahasa / Choose Language**  
 [🇮🇩 Bahasa Indonesia](README.md) · [🇬🇧 English](README.en.md)
 
-Dokumentasi pembelajaran KiCad oleh **Zidan Fadil Yahya**. Berisi latihan pribadi selama periode pemagangan di lingkungan BRIN, KST Serpong, OREI; **bukan** repositori atau dokumentasi resmi BRIN. Studi kasus Advanced berasal dari proyek skripsi pribadi sebagaimana nama berkas sumber.
+Dokumentasi pembelajaran engineering oleh **Zidan Fadil Yahya**. Berisi latihan pribadi selama periode pemagangan di lingkungan BRIN, KST Serpong, OREI; **bukan** repositori atau dokumentasi resmi BRIN. Studi kasus Advanced berasal dari proyek skripsi pribadi sebagaimana nama berkas sumber.
 
-## Learning Path
+## ESP32 Firmware Debugging
+
+| Tingkat | Materi | Status |
+|:--|:--|:--|
+| **Fundamental** | [ESP32-S3 Hardware Debugging](ESP32-GDB-Debugging/ESP32-S3-Fundamental/README.md) | Teruji pada hardware fisik |
+
+Materi mencakup ESP-IDF, Native USB JTAG, GDB,
+OpenOCD, breakpoint, watchpoint, inspeksi memori,
+dan debugging melalui Visual Studio Code.
+
+- [ESP32 GDB Debugging Hub](ESP32-GDB-Debugging/README.md)
+
+## KiCad Learning Path
 
 | Tingkat | Materi | Studi kasus | Bukti dokumentasi |
 |:--|:--|:--|:--|

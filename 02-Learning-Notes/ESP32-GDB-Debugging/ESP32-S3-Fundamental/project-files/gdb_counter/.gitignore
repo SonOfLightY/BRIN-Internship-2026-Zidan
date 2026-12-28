@@ -1,0 +1,15 @@
+# Generated files, private firmware backups and machine-specific caches
+/build/
+/backup/
+/sdkconfig.old
+/sdkconfig.generated.bak
+/gdb_debug.log
+/.cache/
+/.vscode/ipch/
+/managed_components/
+*.bin
+*.elf
+*.map
+*.log
+.env
+.env.*
