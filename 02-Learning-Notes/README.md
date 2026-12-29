@@ -17,6 +17,16 @@ dan debugging melalui Visual Studio Code.
 
 - [ESP32 GDB Debugging Hub](ESP32-GDB-Debugging/README.md)
 
+## ESP32 LVGL Development
+
+| Materi | Status |
+|:--|:--|
+| [ESP32 LVGL Learning Notes](ESP32-LVGL/README.md) | 18 experiment selesai |
+| [Standalone HMI Validation](ESP32-LVGL/docs/VALIDATION.md) | Diterima dengan catatan pengujian |
+
+Materi mencakup TFT, SPI, RGB565, capacitive touchscreen,
+LVGL, modular HMI, dan validasi standalone Cellular Gateway HMI.
+
 ## KiCad Learning Path
 
 | Tingkat | Materi | Studi kasus | Bukti dokumentasi |

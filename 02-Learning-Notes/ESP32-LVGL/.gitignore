@@ -1,0 +1,13 @@
+.pio/
+.venv/
+.vscode/
+__pycache__/
+*.pyc
+*.bin
+*.elf
+*.log
+backup/
+logs/
+.env
+secrets.h
+credentials.h

@@ -1,0 +1,429 @@
+[SAMPLE] Time: 953691 ms | ID: 875 | Stage: GPRS READY | CSQ: 20 | Signal: 65 | History: 60/60 | Page: DATA | Model: 30 us | UI: 3512 us
+[STATUS] Uptime: 953 s | Page: DATA | Flushes: 6878 | Pixels: 28217392 | Last flush: 5163 us | Touch OK: 42723 | Failed: 0 | Invalid: 0 | Heap: 252736 B | Min heap: 222992 B | Largest: 110580 B
+[APP] Source: SIM | Stage: GPRS READY | Power: ON | Running: YES | CSQ: 20 | Signal: 65 | GSM: YES | GPRS: YES | MQTT: NO | Samples: 875 | History: 60/60
+[EVENTS] Navigation: 12 | Power: 2 | Sampling: 2 | Reset: 1
+[LVGL MEM] Total: 61172 B | Free: 34092 B | Largest: 33024 B | Used: 45% | Fragmentation: 4% | Peak used: 28976 B
+[SAMPLE] Time: 954692 ms | ID: 876 | Stage: ONLINE | CSQ: 22 | Signal: 71 | History: 60/60 | Page: DATA | Model: 14 us | UI: 3414 us
+[SAMPLE] Time: 955695 ms | ID: 877 | Stage: ONLINE | CSQ: 25 | Signal: 81 | History: 60/60 | Page: DATA | Model: 30 us | UI: 3327 us
+[SAMPLE] Time: 956697 ms | ID: 878 | Stage: ONLINE | CSQ: 23 | Signal: 74 | History: 60/60 | Page: DATA | Model: 30 us | UI: 3307 us
+[SAMPLE] Time: 957699 ms | ID: 879 | Stage: BOOTING | CSQ: 99 | Signal: -1 | History: 60/60 | Page: DATA | Model: 30 us | UI: 3101 us
+[SAMPLE] Time: 958703 ms | ID: 880 | Stage: SEARCHING | CSQ: 99 | Signal: -1 | History: 60/60 | Page: DATA | Model: 30 us | UI: 2054 us
+[STATUS] Uptime: 958 s | Page: DATA | Flushes: 6917 | Pixels: 28400764 | Last flush: 5161 us | Touch OK: 42946 | Failed: 0 | Invalid: 0 | Heap: 252736 B | Min heap: 222992 B | Largest: 110580 B
+[APP] Source: SIM | Stage: SEARCHING | Power: ON | Running: YES | CSQ: 99 | Signal: -1 | GSM: NO | GPRS: NO | MQTT: NO | Samples: 880 | History: 60/60
+[EVENTS] Navigation: 12 | Power: 2 | Sampling: 2 | Reset: 1
+[LVGL MEM] Total: 61172 B | Free: 34092 B | Largest: 33024 B | Used: 45% | Fragmentation: 4% | Peak used: 28976 B
+[SAMPLE] Time: 959704 ms | ID: 881 | Stage: SEARCHING | CSQ: 4 | Signal: 13 | History: 60/60 | Page: DATA | Model: 14 us | UI: 3658 us
+[SAMPLE] Time: 960709 ms | ID: 882 | Stage: REGISTERED | CSQ: 12 | Signal: 39 | History: 60/60 | Page: DATA | Model: 30 us | UI: 3523 us
+[SAMPLE] Time: 961714 ms | ID: 883 | Stage: GPRS READY | CSQ: 18 | Signal: 58 | History: 60/60 | Page: DATA | Model: 30 us | UI: 3327 us
+[SAMPLE] Time: 962717 ms | ID: 884 | Stage: ONLINE | CSQ: 22 | Signal: 71 | History: 60/60 | Page: DATA | Model: 30 us | UI: 3515 us
+[SAMPLE] Time: 963722 ms | ID: 885 | Stage: ONLINE | CSQ: 26 | Signal: 84 | History: 60/60 | Page: DATA | Model: 30 us | UI: 3331 us
+[STATUS] Uptime: 963 s | Page: DATA | Flushes: 6957 | Pixels: 28585460 | Last flush: 5164 us | Touch OK: 43169 | Failed: 0 | Invalid: 0 | Heap: 252736 B | Min heap: 222992 B | Largest: 110580 B
+[APP] Source: SIM | Stage: ONLINE | Power: ON | Running: YES | CSQ: 26 | Signal: 84 | GSM: YES | GPRS: YES | MQTT: YES | Samples: 885 | History: 60/60
+[EVENTS] Navigation: 12 | Power: 2 | Sampling: 2 | Reset: 1
+[LVGL MEM] Total: 61172 B | Free: 34092 B | Largest: 33024 B | Used: 45% | Fragmentation: 4% | Peak used: 28976 B
+[SAMPLE] Time: 964723 ms | ID: 886 | Stage: ONLINE | CSQ: 31 | Signal: 100 | History: 60/60 | Page: DATA | Model: 14 us | UI: 3339 us
+[SAMPLE] Time: 965726 ms | ID: 887 | Stage: ONLINE | CSQ: 24 | Signal: 77 | History: 60/60 | Page: DATA | Model: 30 us | UI: 3319 us
+[SAMPLE] Time: 966730 ms | ID: 888 | Stage: ONLINE | CSQ: 18 | Signal: 58 | History: 60/60 | Page: DATA | Model: 30 us | UI: 3509 us
+[SAMPLE] Time: 967735 ms | ID: 889 | Stage: ONLINE | CSQ: 9 | Signal: 29 | History: 60/60 | Page: DATA | Model: 30 us | UI: 3519 us
+[SAMPLE] Time: 968739 ms | ID: 890 | Stage: MQTT DOWN | CSQ: 5 | Signal: 16 | History: 60/60 | Page: DATA | Model: 30 us | UI: 3290 us
+[STATUS] Uptime: 968 s | Page: DATA | Flushes: 6997 | Pixels: 28769388 | Last flush: 5164 us | Touch OK: 43392 | Failed: 0 | Invalid: 0 | Heap: 252736 B | Min heap: 222992 B | Largest: 110580 B
+[APP] Source: SIM | Stage: MQTT DOWN | Power: ON | Running: YES | CSQ: 5 | Signal: 16 | GSM: YES | GPRS: YES | MQTT: NO | Samples: 890 | History: 60/60
+[EVENTS] Navigation: 12 | Power: 2 | Sampling: 2 | Reset: 1
+[LVGL MEM] Total: 61172 B | Free: 34096 B | Largest: 33024 B | Used: 45% | Fragmentation: 4% | Peak used: 28976 B
+[SAMPLE] Time: 969740 ms | ID: 891 | Stage: MQTT DOWN | CSQ: 0 | Signal: 0 | History: 60/60 | Page: DATA | Model: 14 us | UI: 3339 us
+[SAMPLE] Time: 970742 ms | ID: 892 | Stage: SEARCHING | CSQ: 99 | Signal: -1 | History: 60/60 | Page: DATA | Model: 30 us | UI: 2722 us
+[SAMPLE] Time: 971745 ms | ID: 893 | Stage: SEARCHING | CSQ: 7 | Signal: 23 | History: 60/60 | Page: DATA | Model: 30 us | UI: 3540 us
+[SAMPLE] Time: 972750 ms | ID: 894 | Stage: REGISTERED | CSQ: 14 | Signal: 45 | History: 60/60 | Page: DATA | Model: 30 us | UI: 3489 us
+[SAMPLE] Time: 973754 ms | ID: 895 | Stage: GPRS READY | CSQ: 20 | Signal: 65 | History: 60/60 | Page: DATA | Model: 30 us | UI: 3516 us
+[STATUS] Uptime: 973 s | Page: DATA | Flushes: 7036 | Pixels: 28956520 | Last flush: 5162 us | Touch OK: 43615 | Failed: 0 | Invalid: 0 | Heap: 252736 B | Min heap: 222992 B | Largest: 110580 B
+[APP] Source: SIM | Stage: GPRS READY | Power: ON | Running: YES | CSQ: 20 | Signal: 65 | GSM: YES | GPRS: YES | MQTT: NO | Samples: 895 | History: 60/60
+[EVENTS] Navigation: 12 | Power: 2 | Sampling: 2 | Reset: 1
+[LVGL MEM] Total: 61172 B | Free: 34092 B | Largest: 33024 B | Used: 45% | Fragmentation: 4% | Peak used: 28976 B
+[SAMPLE] Time: 974755 ms | ID: 896 | Stage: ONLINE | CSQ: 22 | Signal: 71 | History: 60/60 | Page: DATA | Model: 14 us | UI: 3413 us
+[SAMPLE] Time: 975758 ms | ID: 897 | Stage: ONLINE | CSQ: 25 | Signal: 81 | History: 60/60 | Page: DATA | Model: 30 us | UI: 3327 us
+[SAMPLE] Time: 976760 ms | ID: 898 | Stage: ONLINE | CSQ: 23 | Signal: 74 | History: 60/60 | Page: DATA | Model: 30 us | UI: 3303 us
+[SAMPLE] Time: 977762 ms | ID: 899 | Stage: BOOTING | CSQ: 99 | Signal: -1 | History: 60/60 | Page: DATA | Model: 30 us | UI: 3105 us
+[SAMPLE] Time: 978766 ms | ID: 900 | Stage: SEARCHING | CSQ: 99 | Signal: -1 | History: 60/60 | Page: DATA | Model: 30 us | UI: 2054 us
+[STATUS] Uptime: 978 s | Page: DATA | Flushes: 7075 | Pixels: 29139892 | Last flush: 5161 us | Touch OK: 43838 | Failed: 0 | Invalid: 0 | Heap: 252736 B | Min heap: 222992 B | Largest: 110580 B
+[APP] Source: SIM | Stage: SEARCHING | Power: ON | Running: YES | CSQ: 99 | Signal: -1 | GSM: NO | GPRS: NO | MQTT: NO | Samples: 900 | History: 60/60
+[EVENTS] Navigation: 12 | Power: 2 | Sampling: 2 | Reset: 1
+[LVGL MEM] Total: 61172 B | Free: 34092 B | Largest: 33024 B | Used: 45% | Fragmentation: 4% | Peak used: 28976 B
+[SAMPLE] Time: 979767 ms | ID: 901 | Stage: SEARCHING | CSQ: 4 | Signal: 13 | History: 60/60 | Page: DATA | Model: 14 us | UI: 3658 us
+[SAMPLE] Time: 980772 ms | ID: 902 | Stage: REGISTERED | CSQ: 12 | Signal: 39 | History: 60/60 | Page: DATA | Model: 30 us | UI: 3523 us
+[SAMPLE] Time: 981777 ms | ID: 903 | Stage: GPRS READY | CSQ: 18 | Signal: 58 | History: 60/60 | Page: DATA | Model: 30 us | UI: 3327 us
+[SAMPLE] Time: 982780 ms | ID: 904 | Stage: ONLINE | CSQ: 22 | Signal: 71 | History: 60/60 | Page: DATA | Model: 30 us | UI: 3507 us
+[SAMPLE] Time: 983785 ms | ID: 905 | Stage: ONLINE | CSQ: 26 | Signal: 84 | History: 60/60 | Page: DATA | Model: 30 us | UI: 3340 us
+[STATUS] Uptime: 983 s | Page: DATA | Flushes: 7115 | Pixels: 29324588 | Last flush: 5164 us | Touch OK: 44061 | Failed: 0 | Invalid: 0 | Heap: 252736 B | Min heap: 222992 B | Largest: 110580 B
+[APP] Source: SIM | Stage: ONLINE | Power: ON | Running: YES | CSQ: 26 | Signal: 84 | GSM: YES | GPRS: YES | MQTT: YES | Samples: 905 | History: 60/60
+[EVENTS] Navigation: 12 | Power: 2 | Sampling: 2 | Reset: 1
+[LVGL MEM] Total: 61172 B | Free: 34092 B | Largest: 33024 B | Used: 45% | Fragmentation: 4% | Peak used: 28976 B
+[SAMPLE] Time: 984786 ms | ID: 906 | Stage: ONLINE | CSQ: 31 | Signal: 100 | History: 60/60 | Page: DATA | Model: 14 us | UI: 3335 us
+[SAMPLE] Time: 985789 ms | ID: 907 | Stage: ONLINE | CSQ: 24 | Signal: 77 | History: 60/60 | Page: DATA | Model: 30 us | UI: 3315 us
+[SAMPLE] Time: 986793 ms | ID: 908 | Stage: ONLINE | CSQ: 18 | Signal: 58 | History: 60/60 | Page: DATA | Model: 30 us | UI: 3509 us
+[SAMPLE] Time: 987798 ms | ID: 909 | Stage: ONLINE | CSQ: 9 | Signal: 29 | History: 60/60 | Page: DATA | Model: 30 us | UI: 3519 us
+[SAMPLE] Time: 988802 ms | ID: 910 | Stage: MQTT DOWN | CSQ: 5 | Signal: 16 | History: 60/60 | Page: DATA | Model: 30 us | UI: 3297 us
+[STATUS] Uptime: 988 s | Page: DATA | Flushes: 7155 | Pixels: 29508516 | Last flush: 5162 us | Touch OK: 44284 | Failed: 0 | Invalid: 0 | Heap: 252736 B | Min heap: 222992 B | Largest: 110580 B
+[APP] Source: SIM | Stage: MQTT DOWN | Power: ON | Running: YES | CSQ: 5 | Signal: 16 | GSM: YES | GPRS: YES | MQTT: NO | Samples: 910 | History: 60/60
+[EVENTS] Navigation: 12 | Power: 2 | Sampling: 2 | Reset: 1
+[LVGL MEM] Total: 61172 B | Free: 34096 B | Largest: 33024 B | Used: 45% | Fragmentation: 4% | Peak used: 28976 B
+[SAMPLE] Time: 989803 ms | ID: 911 | Stage: MQTT DOWN | CSQ: 0 | Signal: 0 | History: 60/60 | Page: DATA | Model: 14 us | UI: 3335 us
+[SAMPLE] Time: 990805 ms | ID: 912 | Stage: SEARCHING | CSQ: 99 | Signal: -1 | History: 60/60 | Page: DATA | Model: 30 us | UI: 2722 us
+[SAMPLE] Time: 991808 ms | ID: 913 | Stage: SEARCHING | CSQ: 7 | Signal: 23 | History: 60/60 | Page: DATA | Model: 30 us | UI: 3540 us
+[SAMPLE] Time: 992813 ms | ID: 914 | Stage: REGISTERED | CSQ: 14 | Signal: 45 | History: 60/60 | Page: DATA | Model: 30 us | UI: 3489 us
+[SAMPLE] Time: 993817 ms | ID: 915 | Stage: GPRS READY | CSQ: 20 | Signal: 65 | History: 60/60 | Page: DATA | Model: 30 us | UI: 3512 us
+[STATUS] Uptime: 993 s | Page: DATA | Flushes: 7194 | Pixels: 29695648 | Last flush: 5163 us | Touch OK: 44507 | Failed: 0 | Invalid: 0 | Heap: 252736 B | Min heap: 222992 B | Largest: 110580 B
+[APP] Source: SIM | Stage: GPRS READY | Power: ON | Running: YES | CSQ: 20 | Signal: 65 | GSM: YES | GPRS: YES | MQTT: NO | Samples: 915 | History: 60/60
+[EVENTS] Navigation: 12 | Power: 2 | Sampling: 2 | Reset: 1
+[LVGL MEM] Total: 61172 B | Free: 34092 B | Largest: 33024 B | Used: 45% | Fragmentation: 4% | Peak used: 28976 B
+[SAMPLE] Time: 994818 ms | ID: 916 | Stage: ONLINE | CSQ: 22 | Signal: 71 | History: 60/60 | Page: DATA | Model: 14 us | UI: 3414 us
+[SAMPLE] Time: 995821 ms | ID: 917 | Stage: ONLINE | CSQ: 25 | Signal: 81 | History: 60/60 | Page: DATA | Model: 30 us | UI: 3327 us
+[SAMPLE] Time: 996823 ms | ID: 918 | Stage: ONLINE | CSQ: 23 | Signal: 74 | History: 60/60 | Page: DATA | Model: 30 us | UI: 3307 us
+[SAMPLE] Time: 997825 ms | ID: 919 | Stage: BOOTING | CSQ: 99 | Signal: -1 | History: 60/60 | Page: DATA | Model: 30 us | UI: 3101 us
+[SAMPLE] Time: 998829 ms | ID: 920 | Stage: SEARCHING | CSQ: 99 | Signal: -1 | History: 60/60 | Page: DATA | Model: 30 us | UI: 2054 us
+[STATUS] Uptime: 998 s | Page: DATA | Flushes: 7233 | Pixels: 29879020 | Last flush: 5161 us | Touch OK: 44730 | Failed: 0 | Invalid: 0 | Heap: 252736 B | Min heap: 222992 B | Largest: 110580 B
+[APP] Source: SIM | Stage: SEARCHING | Power: ON | Running: YES | CSQ: 99 | Signal: -1 | GSM: NO | GPRS: NO | MQTT: NO | Samples: 920 | History: 60/60
+[EVENTS] Navigation: 12 | Power: 2 | Sampling: 2 | Reset: 1
+[LVGL MEM] Total: 61172 B | Free: 34092 B | Largest: 33024 B | Used: 45% | Fragmentation: 4% | Peak used: 28976 B
+[SAMPLE] Time: 999830 ms | ID: 921 | Stage: SEARCHING | CSQ: 4 | Signal: 13 | History: 60/60 | Page: DATA | Model: 14 us | UI: 3658 us
+[SAMPLE] Time: 1000835 ms | ID: 922 | Stage: REGISTERED | CSQ: 12 | Signal: 39 | History: 60/60 | Page: DATA | Model: 30 us | UI: 3523 us
+[SAMPLE] Time: 1001840 ms | ID: 923 | Stage: GPRS READY | CSQ: 18 | Signal: 58 | History: 60/60 | Page: DATA | Model: 30 us | UI: 3327 us
+[NAV] Event: 13 | DATA -> HOME | Samples: 923
+[SAMPLE] Time: 1002871 ms | ID: 924 | Stage: ONLINE | CSQ: 22 | Signal: 71 | History: 60/60 | Page: HOME | Model: 50 us | UI: 1761 us
+[NAV] Event: 14 | HOME -> DATA | Samples: 924
+[STATUS] Uptime: 1003 s | Page: DATA | Flushes: 7289 | Pixels: 30164164 | Last flush: 5576 us | Touch OK: 44945 | Failed: 0 | Invalid: 0 | Heap: 252736 B | Min heap: 222992 B | Largest: 110580 B
+[APP] Source: SIM | Stage: ONLINE | Power: ON | Running: YES | CSQ: 22 | Signal: 71 | GSM: YES | GPRS: YES | MQTT: YES | Samples: 924 | History: 60/60
+[EVENTS] Navigation: 14 | Power: 2 | Sampling: 2 | Reset: 1
+[LVGL MEM] Total: 61172 B | Free: 34092 B | Largest: 33024 B | Used: 45% | Fragmentation: 4% | Peak used: 28976 B
+[SAMPLE] Time: 1003981 ms | ID: 925 | Stage: ONLINE | CSQ: 26 | Signal: 84 | History: 60/60 | Page: DATA | Model: 30 us | UI: 3297 us
+[NAV] Event: 15 | DATA -> DIAG | Samples: 925
+[NAV] Event: 16 | DIAG -> SET | Samples: 925
+[SAMPLE] Time: 1004985 ms | ID: 926 | Stage: ONLINE | CSQ: 31 | Signal: 100 | History: 60/60 | Page: SET | Model: 30 us | UI: 25 us
+[NAV] Event: 17 | SET -> HOME | Samples: 926
+[SAMPLE] Time: 1005985 ms | ID: 927 | Stage: ONLINE | CSQ: 24 | Signal: 77 | History: 60/60 | Page: HOME | Model: 26 us | UI: 1634 us
+[NAV] Event: 18 | HOME -> DATA | Samples: 927
+[NAV] Event: 19 | DATA -> DIAG | Samples: 927
+[SAMPLE] Time: 1006987 ms | ID: 928 | Stage: ONLINE | CSQ: 18 | Signal: 58 | History: 60/60 | Page: DIAG | Model: 30 us | UI: 0 us
+[NAV] Event: 20 | DIAG -> SET | Samples: 928
+[SAMPLE] Time: 1007988 ms | ID: 929 | Stage: ONLINE | CSQ: 9 | Signal: 29 | History: 60/60 | Page: SET | Model: 30 us | UI: 25 us
+[NAV] Event: 21 | SET -> HOME | Samples: 929
+[STATUS] Uptime: 1008 s | Page: HOME | Flushes: 7399 | Pixels: 30774516 | Last flush: 5575 us | Touch OK: 45136 | Failed: 0 | Invalid: 0 | Heap: 252736 B | Min heap: 222992 B | Largest: 110580 B
+[APP] Source: SIM | Stage: ONLINE | Power: ON | Running: YES | CSQ: 9 | Signal: 29 | GSM: YES | GPRS: YES | MQTT: YES | Samples: 929 | History: 60/60
+[EVENTS] Navigation: 21 | Power: 2 | Sampling: 2 | Reset: 1
+[LVGL MEM] Total: 61172 B | Free: 34092 B | Largest: 33024 B | Used: 45% | Fragmentation: 4% | Peak used: 28976 B
+[SAMPLE] Time: 1008992 ms | ID: 930 | Stage: MQTT DOWN | CSQ: 5 | Signal: 16 | History: 60/60 | Page: HOME | Model: 14 us | UI: 2141 us
+[NAV] Event: 22 | HOME -> DATA | Samples: 930
+[NAV] Event: 23 | DATA -> DIAG | Samples: 930
+[SAMPLE] Time: 1009992 ms | ID: 931 | Stage: MQTT DOWN | CSQ: 0 | Signal: 0 | History: 60/60 | Page: DIAG | Model: 30 us | UI: 0 us
+[NAV] Event: 24 | DIAG -> SET | Samples: 931
+[SAMPLE] Time: 1010995 ms | ID: 932 | Stage: SEARCHING | CSQ: 99 | Signal: -1 | History: 60/60 | Page: SET | Model: 30 us | UI: 26 us
+[SAMPLE] Time: 1011997 ms | ID: 933 | Stage: SEARCHING | CSQ: 7 | Signal: 23 | History: 60/60 | Page: SET | Model: 14 us | UI: 9 us
+[NAV] Event: 25 | SET -> HOME | Samples: 933
+[NAV] Event: 26 | HOME -> DATA | Samples: 933
+[SAMPLE] Time: 1013001 ms | ID: 934 | Stage: REGISTERED | CSQ: 14 | Signal: 45 | History: 60/60 | Page: DATA | Model: 30 us | UI: 3512 us
+[NAV] Event: 27 | DATA -> DIAG | Samples: 934
+[NAV] Event: 28 | DIAG -> SET | Samples: 934
+[STATUS] Uptime: 1013 s | Page: SET | Flushes: 7509 | Pixels: 31385708 | Last flush: 5578 us | Touch OK: 45327 | Failed: 0 | Invalid: 0 | Heap: 252736 B | Min heap: 222992 B | Largest: 110580 B
+[APP] Source: SIM | Stage: REGISTERED | Power: ON | Running: YES | CSQ: 14 | Signal: 45 | GSM: YES | GPRS: NO | MQTT: NO | Samples: 934 | History: 60/60
+[EVENTS] Navigation: 28 | Power: 2 | Sampling: 2 | Reset: 1
+[LVGL MEM] Total: 61172 B | Free: 34092 B | Largest: 33024 B | Used: 45% | Fragmentation: 4% | Peak used: 28976 B
+[SAMPLE] Time: 1014002 ms | ID: 935 | Stage: GPRS READY | CSQ: 20 | Signal: 65 | History: 60/60 | Page: SET | Model: 14 us | UI: 25 us
+[SAMPLE] Time: 1015002 ms | ID: 936 | Stage: ONLINE | CSQ: 22 | Signal: 71 | History: 60/60 | Page: SET | Model: 22 us | UI: 21 us
+[NAV] Event: 29 | SET -> HOME | Samples: 936
+[NAV] Event: 30 | HOME -> DATA | Samples: 936
+[SAMPLE] Time: 1016003 ms | ID: 937 | Stage: ONLINE | CSQ: 25 | Signal: 81 | History: 60/60 | Page: DATA | Model: 30 us | UI: 3319 us
+[NAV] Event: 31 | DATA -> DIAG | Samples: 937
+[SAMPLE] Time: 1017008 ms | ID: 938 | Stage: ONLINE | CSQ: 23 | Signal: 74 | History: 60/60 | Page: DIAG | Model: 30 us | UI: 1 us
+[NAV] Event: 32 | DIAG -> SET | Samples: 938
+[NAV] Event: 33 | SET -> HOME | Samples: 938
+[SAMPLE] Time: 1018008 ms | ID: 939 | Stage: BOOTING | CSQ: 99 | Signal: -1 | History: 60/60 | Page: HOME | Model: 26 us | UI: 2407 us
+[NAV] Event: 34 | HOME -> DATA | Samples: 939
+[STATUS] Uptime: 1018 s | Page: DATA | Flushes: 7606 | Pixels: 31917796 | Last flush: 5575 us | Touch OK: 45522 | Failed: 0 | Invalid: 0 | Heap: 252736 B | Min heap: 222992 B | Largest: 110580 B
+[APP] Source: SIM | Stage: BOOTING | Power: ON | Running: YES | CSQ: 99 | Signal: -1 | GSM: NO | GPRS: NO | MQTT: NO | Samples: 939 | History: 60/60
+[EVENTS] Navigation: 34 | Power: 2 | Sampling: 2 | Reset: 1
+[LVGL MEM] Total: 61172 B | Free: 34092 B | Largest: 33024 B | Used: 45% | Fragmentation: 4% | Peak used: 28976 B
+[SAMPLE] Time: 1019009 ms | ID: 940 | Stage: SEARCHING | CSQ: 99 | Signal: -1 | History: 60/60 | Page: DATA | Model: 14 us | UI: 2188 us
+[SAMPLE] Time: 1020012 ms | ID: 941 | Stage: SEARCHING | CSQ: 4 | Signal: 13 | History: 60/60 | Page: DATA | Model: 30 us | UI: 3533 us
+[SAMPLE] Time: 1021013 ms | ID: 942 | Stage: REGISTERED | CSQ: 12 | Signal: 39 | History: 60/60 | Page: DATA | Model: 30 us | UI: 3533 us
+[SAMPLE] Time: 1022018 ms | ID: 943 | Stage: GPRS READY | CSQ: 18 | Signal: 58 | History: 60/60 | Page: DATA | Model: 30 us | UI: 3301 us
+[NAV] Event: 35 | DATA -> DIAG | Samples: 943
+[NAV] Event: 36 | DIAG -> SET | Samples: 943
+[SAMPLE] Time: 1023073 ms | ID: 944 | Stage: ONLINE | CSQ: 22 | Signal: 71 | History: 60/60 | Page: SET | Model: 54 us | UI: 42 us
+[STATUS] Uptime: 1023 s | Page: SET | Flushes: 7664 | Pixels: 32223372 | Last flush: 2148 us | Touch OK: 45735 | Failed: 0 | Invalid: 0 | Heap: 252736 B | Min heap: 222992 B | Largest: 110580 B
+[APP] Source: SIM | Stage: ONLINE | Power: ON | Running: YES | CSQ: 22 | Signal: 71 | GSM: YES | GPRS: YES | MQTT: YES | Samples: 944 | History: 60/60
+[EVENTS] Navigation: 36 | Power: 2 | Sampling: 2 | Reset: 1
+[LVGL MEM] Total: 61172 B | Free: 34092 B | Largest: 33024 B | Used: 45% | Fragmentation: 4% | Peak used: 28976 B
+[NAV] Event: 37 | SET -> HOME | Samples: 944
+[SAMPLE] Time: 1024122 ms | ID: 945 | Stage: ONLINE | CSQ: 26 | Signal: 84 | History: 60/60 | Page: HOME | Model: 54 us | UI: 1443 us
+[NAV] Event: 38 | HOME -> DATA | Samples: 945
+[NAV] Event: 39 | DATA -> DIAG | Samples: 945
+[SAMPLE] Time: 1025168 ms | ID: 946 | Stage: ONLINE | CSQ: 31 | Signal: 100 | History: 60/60 | Page: DIAG | Model: 54 us | UI: 21 us
+[NAV] Event: 40 | DIAG -> SET | Samples: 946
+[SAMPLE] Time: 1026215 ms | ID: 947 | Stage: ONLINE | CSQ: 24 | Signal: 77 | History: 60/60 | Page: SET | Model: 54 us | UI: 42 us
+[SAMPLE] Time: 1027217 ms | ID: 948 | Stage: ONLINE | CSQ: 18 | Signal: 58 | History: 60/60 | Page: SET | Model: 6 us | UI: 9 us
+[NAV] Event: 41 | SET -> HOME | Samples: 948
+[SAMPLE] Time: 1028219 ms | ID: 949 | Stage: ONLINE | CSQ: 9 | Signal: 29 | History: 60/60 | Page: HOME | Model: 30 us | UI: 1624 us
+[NAV] Event: 42 | HOME -> DATA | Samples: 949
+[STATUS] Uptime: 1028 s | Page: DATA | Flushes: 7758 | Pixels: 32731068 | Last flush: 5575 us | Touch OK: 45931 | Failed: 0 | Invalid: 0 | Heap: 252736 B | Min heap: 222992 B | Largest: 110580 B
+[APP] Source: SIM | Stage: ONLINE | Power: ON | Running: YES | CSQ: 9 | Signal: 29 | GSM: YES | GPRS: YES | MQTT: YES | Samples: 949 | History: 60/60
+[EVENTS] Navigation: 42 | Power: 2 | Sampling: 2 | Reset: 1
+[LVGL MEM] Total: 61172 B | Free: 34096 B | Largest: 33024 B | Used: 45% | Fragmentation: 4% | Peak used: 28976 B
+[SAMPLE] Time: 1029232 ms | ID: 950 | Stage: MQTT DOWN | CSQ: 5 | Signal: 16 | History: 60/60 | Page: DATA | Model: 42 us | UI: 3138 us
+[NAV] Event: 43 | DATA -> DIAG | Samples: 950
+[SAMPLE] Time: 1030233 ms | ID: 951 | Stage: MQTT DOWN | CSQ: 0 | Signal: 0 | History: 60/60 | Page: DIAG | Model: 30 us | UI: 1 us
+[NAV] Event: 44 | DIAG -> SET | Samples: 951
+[NAV] Event: 45 | SET -> HOME | Samples: 951
+[SAMPLE] Time: 1031296 ms | ID: 952 | Stage: SEARCHING | CSQ: 99 | Signal: -1 | History: 60/60 | Page: HOME | Model: 50 us | UI: 1927 us
+[NAV] Event: 46 | HOME -> DATA | Samples: 952
+[SAMPLE] Time: 1032296 ms | ID: 953 | Stage: SEARCHING | CSQ: 7 | Signal: 23 | History: 60/60 | Page: DATA | Model: 42 us | UI: 3464 us
+[NAV] Event: 47 | DATA -> DIAG | Samples: 953
+[SAMPLE] Time: 1033296 ms | ID: 954 | Stage: REGISTERED | CSQ: 14 | Signal: 45 | History: 60/60 | Page: DIAG | Model: 30 us | UI: 1 us
+[STATUS] Uptime: 1033 s | Page: DIAG | Flushes: 7855 | Pixels: 33227116 | Last flush: 840 us | Touch OK: 46129 | Failed: 0 | Invalid: 0 | Heap: 252736 B | Min heap: 222992 B | Largest: 110580 B
+[APP] Source: SIM | Stage: REGISTERED | Power: ON | Running: YES | CSQ: 14 | Signal: 45 | GSM: YES | GPRS: NO | MQTT: NO | Samples: 954 | History: 60/60
+[EVENTS] Navigation: 47 | Power: 2 | Sampling: 2 | Reset: 1
+[LVGL MEM] Total: 61172 B | Free: 34096 B | Largest: 33024 B | Used: 45% | Fragmentation: 4% | Peak used: 28976 B
+[SAMPLE] Time: 1034300 ms | ID: 955 | Stage: GPRS READY | CSQ: 20 | Signal: 65 | History: 60/60 | Page: DIAG | Model: 14 us | UI: 0 us
+[NAV] Event: 48 | DIAG -> SET | Samples: 955
+[NAV] Event: 49 | SET -> HOME | Samples: 955
+[SAMPLE] Time: 1035354 ms | ID: 956 | Stage: ONLINE | CSQ: 22 | Signal: 71 | History: 60/60 | Page: HOME | Model: 50 us | UI: 1756 us
+[NAV] Event: 50 | HOME -> DATA | Samples: 956
+[NAV] Event: 51 | DATA -> DIAG | Samples: 956
+[SAMPLE] Time: 1036404 ms | ID: 957 | Stage: ONLINE | CSQ: 25 | Signal: 81 | History: 60/60 | Page: DIAG | Model: 54 us | UI: 21 us
+[NAV] Event: 52 | DIAG -> SET | Samples: 957
+[SAMPLE] Time: 1037404 ms | ID: 958 | Stage: ONLINE | CSQ: 23 | Signal: 74 | History: 60/60 | Page: SET | Model: 22 us | UI: 25 us
+[NAV] Event: 53 | SET -> HOME | Samples: 958
+[SAMPLE] Time: 1038406 ms | ID: 959 | Stage: BOOTING | CSQ: 99 | Signal: -1 | History: 60/60 | Page: HOME | Model: 30 us | UI: 2367 us
+[STATUS] Uptime: 1038 s | Page: HOME | Flushes: 7945 | Pixels: 33732988 | Last flush: 4545 us | Touch OK: 46328 | Failed: 0 | Invalid: 0 | Heap: 252736 B | Min heap: 222992 B | Largest: 110580 B
+[APP] Source: SIM | Stage: BOOTING | Power: ON | Running: YES | CSQ: 99 | Signal: -1 | GSM: NO | GPRS: NO | MQTT: NO | Samples: 959 | History: 60/60
+[EVENTS] Navigation: 53 | Power: 2 | Sampling: 2 | Reset: 1
+[LVGL MEM] Total: 61172 B | Free: 34092 B | Largest: 33024 B | Used: 45% | Fragmentation: 4% | Peak used: 28976 B
+[SAMPLE] Time: 1039410 ms | ID: 960 | Stage: SEARCHING | CSQ: 99 | Signal: -1 | History: 60/60 | Page: HOME | Model: 14 us | UI: 2194 us
+[NAV] Event: 54 | HOME -> DIAG | Samples: 960
+[SAMPLE] Time: 1040410 ms | ID: 961 | Stage: SEARCHING | CSQ: 4 | Signal: 13 | History: 60/60 | Page: DIAG | Model: 30 us | UI: 0 us
+[NAV] Event: 55 | DIAG -> DATA | Samples: 961
+[SAMPLE] Time: 1041411 ms | ID: 962 | Stage: REGISTERED | CSQ: 12 | Signal: 39 | History: 60/60 | Page: DATA | Model: 30 us | UI: 3483 us
+[NAV] Event: 56 | DATA -> SET | Samples: 962
+[SAMPLE] Time: 1042415 ms | ID: 963 | Stage: GPRS READY | CSQ: 18 | Signal: 58 | History: 60/60 | Page: SET | Model: 30 us | UI: 26 us
+[SAMPLE] Time: 1043419 ms | ID: 964 | Stage: ONLINE | CSQ: 22 | Signal: 71 | History: 60/60 | Page: SET | Model: 22 us | UI: 21 us
+[NAV] Event: 57 | SET -> HOME | Samples: 964
+[STATUS] Uptime: 1043 s | Page: HOME | Flushes: 8016 | Pixels: 34106052 | Last flush: 5578 us | Touch OK: 46535 | Failed: 0 | Invalid: 0 | Heap: 252736 B | Min heap: 222992 B | Largest: 110580 B
+[APP] Source: SIM | Stage: ONLINE | Power: ON | Running: YES | CSQ: 22 | Signal: 71 | GSM: YES | GPRS: YES | MQTT: YES | Samples: 964 | History: 60/60
+[EVENTS] Navigation: 57 | Power: 2 | Sampling: 2 | Reset: 1
+[LVGL MEM] Total: 61172 B | Free: 34092 B | Largest: 33024 B | Used: 45% | Fragmentation: 4% | Peak used: 28976 B
+[SAMPLE] Time: 1044420 ms | ID: 965 | Stage: ONLINE | CSQ: 26 | Signal: 84 | History: 60/60 | Page: HOME | Model: 14 us | UI: 1703 us
+[SAMPLE] Time: 1045422 ms | ID: 966 | Stage: ONLINE | CSQ: 31 | Signal: 100 | History: 60/60 | Page: HOME | Model: 22 us | UI: 1603 us
+[SAMPLE] Time: 1046424 ms | ID: 967 | Stage: ONLINE | CSQ: 24 | Signal: 77 | History: 60/60 | Page: HOME | Model: 22 us | UI: 1611 us
+[SAMPLE] Time: 1047426 ms | ID: 968 | Stage: ONLINE | CSQ: 18 | Signal: 58 | History: 60/60 | Page: HOME | Model: 22 us | UI: 1611 us
+[SAMPLE] Time: 1048428 ms | ID: 969 | Stage: ONLINE | CSQ: 9 | Signal: 29 | History: 60/60 | Page: HOME | Model: 22 us | UI: 1611 us
+[STATUS] Uptime: 1048 s | Page: HOME | Flushes: 8046 | Pixels: 34182132 | Last flush: 4556 us | Touch OK: 46764 | Failed: 0 | Invalid: 0 | Heap: 252736 B | Min heap: 222992 B | Largest: 110580 B
+[APP] Source: SIM | Stage: ONLINE | Power: ON | Running: YES | CSQ: 9 | Signal: 29 | GSM: YES | GPRS: YES | MQTT: YES | Samples: 969 | History: 60/60
+[EVENTS] Navigation: 57 | Power: 2 | Sampling: 2 | Reset: 1
+[LVGL MEM] Total: 61172 B | Free: 34092 B | Largest: 33024 B | Used: 45% | Fragmentation: 4% | Peak used: 28976 B
+[SAMPLE] Time: 1049428 ms | ID: 970 | Stage: MQTT DOWN | CSQ: 5 | Signal: 16 | History: 60/60 | Page: HOME | Model: 14 us | UI: 2108 us
+[SAMPLE] Time: 1050429 ms | ID: 971 | Stage: MQTT DOWN | CSQ: 0 | Signal: 0 | History: 60/60 | Page: HOME | Model: 22 us | UI: 1603 us
+[SAMPLE] Time: 1051432 ms | ID: 972 | Stage: SEARCHING | CSQ: 99 | Signal: -1 | History: 60/60 | Page: HOME | Model: 22 us | UI: 2149 us
+[SAMPLE] Time: 1052433 ms | ID: 973 | Stage: SEARCHING | CSQ: 7 | Signal: 23 | History: 60/60 | Page: HOME | Model: 22 us | UI: 1603 us
+[SAMPLE] Time: 1053434 ms | ID: 974 | Stage: REGISTERED | CSQ: 14 | Signal: 45 | History: 60/60 | Page: HOME | Model: 22 us | UI: 1971 us
+[STATUS] Uptime: 1053 s | Page: HOME | Flushes: 8076 | Pixels: 34258044 | Last flush: 4536 us | Touch OK: 46993 | Failed: 0 | Invalid: 0 | Heap: 252736 B | Min heap: 222992 B | Largest: 110580 B
+[APP] Source: SIM | Stage: REGISTERED | Power: ON | Running: YES | CSQ: 14 | Signal: 45 | GSM: YES | GPRS: NO | MQTT: NO | Samples: 974 | History: 60/60
+[EVENTS] Navigation: 57 | Power: 2 | Sampling: 2 | Reset: 1
+[LVGL MEM] Total: 61172 B | Free: 34092 B | Largest: 33024 B | Used: 45% | Fragmentation: 4% | Peak used: 28976 B
+[SAMPLE] Time: 1054436 ms | ID: 975 | Stage: GPRS READY | CSQ: 20 | Signal: 65 | History: 60/60 | Page: HOME | Model: 14 us | UI: 2089 us
+[SAMPLE] Time: 1055440 ms | ID: 976 | Stage: ONLINE | CSQ: 22 | Signal: 71 | History: 60/60 | Page: HOME | Model: 22 us | UI: 1938 us
+[SAMPLE] Time: 1056440 ms | ID: 977 | Stage: ONLINE | CSQ: 25 | Signal: 81 | History: 60/60 | Page: HOME | Model: 22 us | UI: 1607 us
+[SAMPLE] Time: 1057442 ms | ID: 978 | Stage: ONLINE | CSQ: 23 | Signal: 74 | History: 60/60 | Page: HOME | Model: 22 us | UI: 1615 us
+[SAMPLE] Time: 1058444 ms | ID: 979 | Stage: BOOTING | CSQ: 99 | Signal: -1 | History: 60/60 | Page: HOME | Model: 22 us | UI: 2318 us
+[STATUS] Uptime: 1058 s | Page: HOME | Flushes: 8106 | Pixels: 34335900 | Last flush: 4545 us | Touch OK: 47221 | Failed: 0 | Invalid: 0 | Heap: 252736 B | Min heap: 222992 B | Largest: 110580 B
+[APP] Source: SIM | Stage: BOOTING | Power: ON | Running: YES | CSQ: 99 | Signal: -1 | GSM: NO | GPRS: NO | MQTT: NO | Samples: 979 | History: 60/60
+[EVENTS] Navigation: 57 | Power: 2 | Sampling: 2 | Reset: 1
+[LVGL MEM] Total: 61172 B | Free: 34092 B | Largest: 33024 B | Used: 45% | Fragmentation: 4% | Peak used: 28976 B
+[SAMPLE] Time: 1059449 ms | ID: 980 | Stage: SEARCHING | CSQ: 99 | Signal: -1 | History: 60/60 | Page: HOME | Model: 14 us | UI: 2215 us
+[SAMPLE] Time: 1060449 ms | ID: 981 | Stage: SEARCHING | CSQ: 4 | Signal: 13 | History: 60/60 | Page: HOME | Model: 22 us | UI: 1571 us
+[SAMPLE] Time: 1061451 ms | ID: 982 | Stage: REGISTERED | CSQ: 12 | Signal: 39 | History: 60/60 | Page: HOME | Model: 22 us | UI: 1985 us
+[SAMPLE] Time: 1062455 ms | ID: 983 | Stage: GPRS READY | CSQ: 18 | Signal: 58 | History: 60/60 | Page: HOME | Model: 22 us | UI: 1994 us
+[SAMPLE] Time: 1063459 ms | ID: 984 | Stage: ONLINE | CSQ: 22 | Signal: 71 | History: 60/60 | Page: HOME | Model: 22 us | UI: 1958 us
+[STATUS] Uptime: 1063 s | Page: HOME | Flushes: 8136 | Pixels: 34411212 | Last flush: 4563 us | Touch OK: 47450 | Failed: 0 | Invalid: 0 | Heap: 252736 B | Min heap: 222992 B | Largest: 110580 B
+[APP] Source: SIM | Stage: ONLINE | Power: ON | Running: YES | CSQ: 22 | Signal: 71 | GSM: YES | GPRS: YES | MQTT: YES | Samples: 984 | History: 60/60
+[EVENTS] Navigation: 57 | Power: 2 | Sampling: 2 | Reset: 1
+[LVGL MEM] Total: 61172 B | Free: 34092 B | Largest: 33024 B | Used: 45% | Fragmentation: 4% | Peak used: 28976 B
+[SAMPLE] Time: 1064463 ms | ID: 985 | Stage: ONLINE | CSQ: 26 | Signal: 84 | History: 60/60 | Page: HOME | Model: 14 us | UI: 1711 us
+[SAMPLE] Time: 1065465 ms | ID: 986 | Stage: ONLINE | CSQ: 31 | Signal: 100 | History: 60/60 | Page: HOME | Model: 22 us | UI: 1607 us
+[SAMPLE] Time: 1066467 ms | ID: 987 | Stage: ONLINE | CSQ: 24 | Signal: 77 | History: 60/60 | Page: HOME | Model: 22 us | UI: 1607 us
+[SAMPLE] Time: 1067469 ms | ID: 988 | Stage: ONLINE | CSQ: 18 | Signal: 58 | History: 60/60 | Page: HOME | Model: 22 us | UI: 1615 us
+[SAMPLE] Time: 1068471 ms | ID: 989 | Stage: ONLINE | CSQ: 9 | Signal: 29 | History: 60/60 | Page: HOME | Model: 22 us | UI: 1607 us
+[STATUS] Uptime: 1068 s | Page: HOME | Flushes: 8166 | Pixels: 34487292 | Last flush: 4560 us | Touch OK: 47679 | Failed: 0 | Invalid: 0 | Heap: 252736 B | Min heap: 222992 B | Largest: 110580 B
+[APP] Source: SIM | Stage: ONLINE | Power: ON | Running: YES | CSQ: 9 | Signal: 29 | GSM: YES | GPRS: YES | MQTT: YES | Samples: 989 | History: 60/60
+[EVENTS] Navigation: 57 | Power: 2 | Sampling: 2 | Reset: 1
+[LVGL MEM] Total: 61172 B | Free: 34092 B | Largest: 33024 B | Used: 45% | Fragmentation: 4% | Peak used: 28976 B
+[SAMPLE] Time: 1069471 ms | ID: 990 | Stage: MQTT DOWN | CSQ: 5 | Signal: 16 | History: 60/60 | Page: HOME | Model: 14 us | UI: 2120 us
+[SAMPLE] Time: 1070471 ms | ID: 991 | Stage: MQTT DOWN | CSQ: 0 | Signal: 0 | History: 60/60 | Page: HOME | Model: 22 us | UI: 1607 us
+[SAMPLE] Time: 1071474 ms | ID: 992 | Stage: SEARCHING | CSQ: 99 | Signal: -1 | History: 60/60 | Page: HOME | Model: 22 us | UI: 2140 us
+[SAMPLE] Time: 1072474 ms | ID: 993 | Stage: SEARCHING | CSQ: 7 | Signal: 23 | History: 60/60 | Page: HOME | Model: 22 us | UI: 1607 us
+[SAMPLE] Time: 1073475 ms | ID: 994 | Stage: REGISTERED | CSQ: 14 | Signal: 45 | History: 60/60 | Page: HOME | Model: 22 us | UI: 1971 us
+[STATUS] Uptime: 1073 s | Page: HOME | Flushes: 8196 | Pixels: 34563324 | Last flush: 4564 us | Touch OK: 47907 | Failed: 0 | Invalid: 0 | Heap: 252736 B | Min heap: 222992 B | Largest: 110580 B
+[APP] Source: SIM | Stage: REGISTERED | Power: ON | Running: YES | CSQ: 14 | Signal: 45 | GSM: YES | GPRS: NO | MQTT: NO | Samples: 994 | History: 60/60
+[EVENTS] Navigation: 57 | Power: 2 | Sampling: 2 | Reset: 1
+[LVGL MEM] Total: 61172 B | Free: 34092 B | Largest: 33024 B | Used: 45% | Fragmentation: 4% | Peak used: 28976 B
+[SAMPLE] Time: 1074478 ms | ID: 995 | Stage: GPRS READY | CSQ: 20 | Signal: 65 | History: 60/60 | Page: HOME | Model: 14 us | UI: 2089 us
+[SAMPLE] Time: 1075478 ms | ID: 996 | Stage: ONLINE | CSQ: 22 | Signal: 71 | History: 60/60 | Page: HOME | Model: 22 us | UI: 1934 us
+[SAMPLE] Time: 1076478 ms | ID: 997 | Stage: ONLINE | CSQ: 25 | Signal: 81 | History: 60/60 | Page: HOME | Model: 22 us | UI: 1603 us
+[SAMPLE] Time: 1077480 ms | ID: 998 | Stage: ONLINE | CSQ: 23 | Signal: 74 | History: 60/60 | Page: HOME | Model: 22 us | UI: 1615 us
+[SAMPLE] Time: 1078482 ms | ID: 999 | Stage: BOOTING | CSQ: 99 | Signal: -1 | History: 60/60 | Page: HOME | Model: 22 us | UI: 2318 us
+[STATUS] Uptime: 1078 s | Page: HOME | Flushes: 8226 | Pixels: 34641324 | Last flush: 4559 us | Touch OK: 48136 | Failed: 0 | Invalid: 0 | Heap: 252736 B | Min heap: 222992 B | Largest: 110580 B
+[APP] Source: SIM | Stage: BOOTING | Power: ON | Running: YES | CSQ: 99 | Signal: -1 | GSM: NO | GPRS: NO | MQTT: NO | Samples: 999 | History: 60/60
+[EVENTS] Navigation: 57 | Power: 2 | Sampling: 2 | Reset: 1
+[LVGL MEM] Total: 61172 B | Free: 34092 B | Largest: 33024 B | Used: 45% | Fragmentation: 4% | Peak used: 28976 B
+[SAMPLE] Time: 1079482 ms | ID: 1000 | Stage: SEARCHING | CSQ: 99 | Signal: -1 | History: 60/60 | Page: HOME | Model: 14 us | UI: 2204 us
+[SAMPLE] Time: 1080482 ms | ID: 1001 | Stage: SEARCHING | CSQ: 4 | Signal: 13 | History: 60/60 | Page: HOME | Model: 22 us | UI: 1578 us
+[SAMPLE] Time: 1081484 ms | ID: 1002 | Stage: REGISTERED | CSQ: 12 | Signal: 39 | History: 60/60 | Page: HOME | Model: 22 us | UI: 1971 us
+[SAMPLE] Time: 1082488 ms | ID: 1003 | Stage: GPRS READY | CSQ: 18 | Signal: 58 | History: 60/60 | Page: HOME | Model: 22 us | UI: 1980 us
+[SAMPLE] Time: 1083492 ms | ID: 1004 | Stage: ONLINE | CSQ: 22 | Signal: 71 | History: 60/60 | Page: HOME | Model: 22 us | UI: 1946 us
+[STATUS] Uptime: 1083 s | Page: HOME | Flushes: 8256 | Pixels: 34717236 | Last flush: 4655 us | Touch OK: 48365 | Failed: 0 | Invalid: 0 | Heap: 252736 B | Min heap: 222992 B | Largest: 110580 B
+[APP] Source: SIM | Stage: ONLINE | Power: ON | Running: YES | CSQ: 22 | Signal: 71 | GSM: YES | GPRS: YES | MQTT: YES | Samples: 1004 | History: 60/60
+[EVENTS] Navigation: 57 | Power: 2 | Sampling: 2 | Reset: 1
+[LVGL MEM] Total: 61172 B | Free: 34092 B | Largest: 33024 B | Used: 45% | Fragmentation: 4% | Peak used: 28976 B
+[SAMPLE] Time: 1084496 ms | ID: 1005 | Stage: ONLINE | CSQ: 26 | Signal: 84 | History: 60/60 | Page: HOME | Model: 14 us | UI: 1706 us
+[SAMPLE] Time: 1085498 ms | ID: 1006 | Stage: ONLINE | CSQ: 31 | Signal: 100 | History: 60/60 | Page: HOME | Model: 22 us | UI: 1614 us
+[SAMPLE] Time: 1086500 ms | ID: 1007 | Stage: ONLINE | CSQ: 24 | Signal: 77 | History: 60/60 | Page: HOME | Model: 22 us | UI: 1610 us
+[SAMPLE] Time: 1087502 ms | ID: 1008 | Stage: ONLINE | CSQ: 18 | Signal: 58 | History: 60/60 | Page: HOME | Model: 22 us | UI: 1622 us
+[SAMPLE] Time: 1088504 ms | ID: 1009 | Stage: ONLINE | CSQ: 9 | Signal: 29 | History: 60/60 | Page: HOME | Model: 22 us | UI: 1606 us
+[STATUS] Uptime: 1088 s | Page: HOME | Flushes: 8286 | Pixels: 34793916 | Last flush: 4648 us | Touch OK: 48594 | Failed: 0 | Invalid: 0 | Heap: 252736 B | Min heap: 222992 B | Largest: 110580 B
+[APP] Source: SIM | Stage: ONLINE | Power: ON | Running: YES | CSQ: 9 | Signal: 29 | GSM: YES | GPRS: YES | MQTT: YES | Samples: 1009 | History: 60/60
+[EVENTS] Navigation: 57 | Power: 2 | Sampling: 2 | Reset: 1
+[LVGL MEM] Total: 61172 B | Free: 34092 B | Largest: 33024 B | Used: 45% | Fragmentation: 4% | Peak used: 28976 B
+[SAMPLE] Time: 1089504 ms | ID: 1010 | Stage: MQTT DOWN | CSQ: 5 | Signal: 16 | History: 60/60 | Page: HOME | Model: 14 us | UI: 2115 us
+[SAMPLE] Time: 1090505 ms | ID: 1011 | Stage: MQTT DOWN | CSQ: 0 | Signal: 0 | History: 60/60 | Page: HOME | Model: 22 us | UI: 1614 us
+[SAMPLE] Time: 1091508 ms | ID: 1012 | Stage: SEARCHING | CSQ: 99 | Signal: -1 | History: 60/60 | Page: HOME | Model: 22 us | UI: 2139 us
+[SAMPLE] Time: 1092509 ms | ID: 1013 | Stage: SEARCHING | CSQ: 7 | Signal: 23 | History: 60/60 | Page: HOME | Model: 22 us | UI: 1606 us
+[SAMPLE] Time: 1093510 ms | ID: 1014 | Stage: REGISTERED | CSQ: 14 | Signal: 45 | History: 60/60 | Page: HOME | Model: 22 us | UI: 1971 us
+[STATUS] Uptime: 1093 s | Page: HOME | Flushes: 8316 | Pixels: 34870164 | Last flush: 4571 us | Touch OK: 48822 | Failed: 0 | Invalid: 0 | Heap: 252736 B | Min heap: 222992 B | Largest: 110580 B
+[APP] Source: SIM | Stage: REGISTERED | Power: ON | Running: YES | CSQ: 14 | Signal: 45 | GSM: YES | GPRS: NO | MQTT: NO | Samples: 1014 | History: 60/60
+[EVENTS] Navigation: 57 | Power: 2 | Sampling: 2 | Reset: 1
+[LVGL MEM] Total: 61172 B | Free: 34092 B | Largest: 33024 B | Used: 45% | Fragmentation: 4% | Peak used: 28976 B
+[SAMPLE] Time: 1094513 ms | ID: 1015 | Stage: GPRS READY | CSQ: 20 | Signal: 65 | History: 60/60 | Page: HOME | Model: 14 us | UI: 2091 us
+[SAMPLE] Time: 1095513 ms | ID: 1016 | Stage: ONLINE | CSQ: 22 | Signal: 71 | History: 60/60 | Page: HOME | Model: 22 us | UI: 1942 us
+[SAMPLE] Time: 1096513 ms | ID: 1017 | Stage: ONLINE | CSQ: 25 | Signal: 81 | History: 60/60 | Page: HOME | Model: 22 us | UI: 1606 us
+[SAMPLE] Time: 1097515 ms | ID: 1018 | Stage: ONLINE | CSQ: 23 | Signal: 74 | History: 60/60 | Page: HOME | Model: 22 us | UI: 1622 us
+[SAMPLE] Time: 1098517 ms | ID: 1019 | Stage: BOOTING | CSQ: 99 | Signal: -1 | History: 60/60 | Page: HOME | Model: 22 us | UI: 2317 us
+[STATUS] Uptime: 1098 s | Page: HOME | Flushes: 8346 | Pixels: 34948284 | Last flush: 4568 us | Touch OK: 49050 | Failed: 0 | Invalid: 0 | Heap: 252736 B | Min heap: 222992 B | Largest: 110580 B
+[APP] Source: SIM | Stage: BOOTING | Power: ON | Running: YES | CSQ: 99 | Signal: -1 | GSM: NO | GPRS: NO | MQTT: NO | Samples: 1019 | History: 60/60
+[EVENTS] Navigation: 57 | Power: 2 | Sampling: 2 | Reset: 1
+[LVGL MEM] Total: 61172 B | Free: 34092 B | Largest: 33024 B | Used: 45% | Fragmentation: 4% | Peak used: 28976 B
+[SAMPLE] Time: 1099517 ms | ID: 1020 | Stage: SEARCHING | CSQ: 99 | Signal: -1 | History: 60/60 | Page: HOME | Model: 14 us | UI: 2222 us
+[SAMPLE] Time: 1100517 ms | ID: 1021 | Stage: SEARCHING | CSQ: 4 | Signal: 13 | History: 60/60 | Page: HOME | Model: 22 us | UI: 1586 us
+[SAMPLE] Time: 1101519 ms | ID: 1022 | Stage: REGISTERED | CSQ: 12 | Signal: 39 | History: 60/60 | Page: HOME | Model: 22 us | UI: 1978 us
+[SAMPLE] Time: 1102523 ms | ID: 1023 | Stage: GPRS READY | CSQ: 18 | Signal: 58 | History: 60/60 | Page: HOME | Model: 22 us | UI: 1990 us
+[SAMPLE] Time: 1103527 ms | ID: 1024 | Stage: ONLINE | CSQ: 22 | Signal: 71 | History: 60/60 | Page: HOME | Model: 22 us | UI: 1954 us
+[STATUS] Uptime: 1103 s | Page: HOME | Flushes: 8376 | Pixels: 35024076 | Last flush: 4642 us | Touch OK: 49279 | Failed: 0 | Invalid: 0 | Heap: 252736 B | Min heap: 222992 B | Largest: 110580 B
+[APP] Source: SIM | Stage: ONLINE | Power: ON | Running: YES | CSQ: 22 | Signal: 71 | GSM: YES | GPRS: YES | MQTT: YES | Samples: 1024 | History: 60/60
+[EVENTS] Navigation: 57 | Power: 2 | Sampling: 2 | Reset: 1
+[LVGL MEM] Total: 61172 B | Free: 34092 B | Largest: 33024 B | Used: 45% | Fragmentation: 4% | Peak used: 28976 B
+[SAMPLE] Time: 1104531 ms | ID: 1025 | Stage: ONLINE | CSQ: 26 | Signal: 84 | History: 60/60 | Page: HOME | Model: 14 us | UI: 1725 us
+[SAMPLE] Time: 1105533 ms | ID: 1026 | Stage: ONLINE | CSQ: 31 | Signal: 100 | History: 60/60 | Page: HOME | Model: 22 us | UI: 1618 us
+[SAMPLE] Time: 1106535 ms | ID: 1027 | Stage: ONLINE | CSQ: 24 | Signal: 77 | History: 60/60 | Page: HOME | Model: 22 us | UI: 1618 us
+[SAMPLE] Time: 1107537 ms | ID: 1028 | Stage: ONLINE | CSQ: 18 | Signal: 58 | History: 60/60 | Page: HOME | Model: 22 us | UI: 1626 us
+[SAMPLE] Time: 1108539 ms | ID: 1029 | Stage: ONLINE | CSQ: 9 | Signal: 29 | History: 60/60 | Page: HOME | Model: 22 us | UI: 1614 us
+[STATUS] Uptime: 1108 s | Page: HOME | Flushes: 8406 | Pixels: 35100636 | Last flush: 4640 us | Touch OK: 49508 | Failed: 0 | Invalid: 0 | Heap: 252736 B | Min heap: 222992 B | Largest: 110580 B
+[APP] Source: SIM | Stage: ONLINE | Power: ON | Running: YES | CSQ: 9 | Signal: 29 | GSM: YES | GPRS: YES | MQTT: YES | Samples: 1029 | History: 60/60
+[EVENTS] Navigation: 57 | Power: 2 | Sampling: 2 | Reset: 1
+[LVGL MEM] Total: 61172 B | Free: 34092 B | Largest: 33024 B | Used: 45% | Fragmentation: 4% | Peak used: 28976 B
+[SAMPLE] Time: 1109539 ms | ID: 1030 | Stage: MQTT DOWN | CSQ: 5 | Signal: 16 | History: 60/60 | Page: HOME | Model: 14 us | UI: 2127 us
+[SAMPLE] Time: 1110539 ms | ID: 1031 | Stage: MQTT DOWN | CSQ: 0 | Signal: 0 | History: 60/60 | Page: HOME | Model: 22 us | UI: 1626 us
+[SAMPLE] Time: 1111542 ms | ID: 1032 | Stage: SEARCHING | CSQ: 99 | Signal: -1 | History: 60/60 | Page: HOME | Model: 22 us | UI: 2143 us
+[SAMPLE] Time: 1112543 ms | ID: 1033 | Stage: SEARCHING | CSQ: 7 | Signal: 23 | History: 60/60 | Page: HOME | Model: 22 us | UI: 1618 us
+[SAMPLE] Time: 1113544 ms | ID: 1034 | Stage: REGISTERED | CSQ: 14 | Signal: 45 | History: 60/60 | Page: HOME | Model: 22 us | UI: 1985 us
+[STATUS] Uptime: 1113 s | Page: HOME | Flushes: 8436 | Pixels: 35177148 | Last flush: 4647 us | Touch OK: 49736 | Failed: 0 | Invalid: 0 | Heap: 252736 B | Min heap: 222992 B | Largest: 110580 B
+[APP] Source: SIM | Stage: REGISTERED | Power: ON | Running: YES | CSQ: 14 | Signal: 45 | GSM: YES | GPRS: NO | MQTT: NO | Samples: 1034 | History: 60/60
+[EVENTS] Navigation: 57 | Power: 2 | Sampling: 2 | Reset: 1
+[LVGL MEM] Total: 61172 B | Free: 34092 B | Largest: 33024 B | Used: 45% | Fragmentation: 4% | Peak used: 28976 B
+[SAMPLE] Time: 1114547 ms | ID: 1035 | Stage: GPRS READY | CSQ: 20 | Signal: 65 | History: 60/60 | Page: HOME | Model: 14 us | UI: 2112 us
+[SAMPLE] Time: 1115547 ms | ID: 1036 | Stage: ONLINE | CSQ: 22 | Signal: 71 | History: 60/60 | Page: HOME | Model: 22 us | UI: 1954 us
+[SAMPLE] Time: 1116547 ms | ID: 1037 | Stage: ONLINE | CSQ: 25 | Signal: 81 | History: 60/60 | Page: HOME | Model: 22 us | UI: 1618 us
+[SAMPLE] Time: 1117549 ms | ID: 1038 | Stage: ONLINE | CSQ: 23 | Signal: 74 | History: 60/60 | Page: HOME | Model: 22 us | UI: 1630 us
+[SAMPLE] Time: 1118552 ms | ID: 1039 | Stage: BOOTING | CSQ: 99 | Signal: -1 | History: 60/60 | Page: HOME | Model: 22 us | UI: 2329 us
+[STATUS] Uptime: 1118 s | Page: HOME | Flushes: 8466 | Pixels: 35255628 | Last flush: 4638 us | Touch OK: 49964 | Failed: 0 | Invalid: 0 | Heap: 252736 B | Min heap: 222992 B | Largest: 110580 B
+[APP] Source: SIM | Stage: BOOTING | Power: ON | Running: YES | CSQ: 99 | Signal: -1 | GSM: NO | GPRS: NO | MQTT: NO | Samples: 1039 | History: 60/60
+[EVENTS] Navigation: 57 | Power: 2 | Sampling: 2 | Reset: 1
+[LVGL MEM] Total: 61172 B | Free: 34092 B | Largest: 33024 B | Used: 45% | Fragmentation: 4% | Peak used: 28976 B
+[SAMPLE] Time: 1119553 ms | ID: 1040 | Stage: SEARCHING | CSQ: 99 | Signal: -1 | History: 60/60 | Page: HOME | Model: 14 us | UI: 2217 us
+[SAMPLE] Time: 1120553 ms | ID: 1041 | Stage: SEARCHING | CSQ: 4 | Signal: 13 | History: 60/60 | Page: HOME | Model: 22 us | UI: 1586 us
+[SAMPLE] Time: 1121555 ms | ID: 1042 | Stage: REGISTERED | CSQ: 12 | Signal: 39 | History: 60/60 | Page: HOME | Model: 22 us | UI: 1971 us
+[SAMPLE] Time: 1122559 ms | ID: 1043 | Stage: GPRS READY | CSQ: 18 | Signal: 58 | History: 60/60 | Page: HOME | Model: 22 us | UI: 1981 us
+[SAMPLE] Time: 1123563 ms | ID: 1044 | Stage: ONLINE | CSQ: 22 | Signal: 71 | History: 60/60 | Page: HOME | Model: 22 us | UI: 1950 us
+[STATUS] Uptime: 1124 s | Page: HOME | Flushes: 8496 | Pixels: 35331540 | Last flush: 4655 us | Touch OK: 50193 | Failed: 0 | Invalid: 0 | Heap: 252736 B | Min heap: 222992 B | Largest: 110580 B
+[APP] Source: SIM | Stage: ONLINE | Power: ON | Running: YES | CSQ: 22 | Signal: 71 | GSM: YES | GPRS: YES | MQTT: YES | Samples: 1044 | History: 60/60
+[EVENTS] Navigation: 57 | Power: 2 | Sampling: 2 | Reset: 1
+[LVGL MEM] Total: 61172 B | Free: 34092 B | Largest: 33024 B | Used: 45% | Fragmentation: 4% | Peak used: 28976 B
+[SAMPLE] Time: 1124567 ms | ID: 1045 | Stage: ONLINE | CSQ: 26 | Signal: 84 | History: 60/60 | Page: HOME | Model: 14 us | UI: 1717 us
+[SAMPLE] Time: 1125569 ms | ID: 1046 | Stage: ONLINE | CSQ: 31 | Signal: 100 | History: 60/60 | Page: HOME | Model: 22 us | UI: 1614 us
+[SAMPLE] Time: 1126571 ms | ID: 1047 | Stage: ONLINE | CSQ: 24 | Signal: 77 | History: 60/60 | Page: HOME | Model: 22 us | UI: 1614 us
+[SAMPLE] Time: 1127573 ms | ID: 1048 | Stage: ONLINE | CSQ: 18 | Signal: 58 | History: 60/60 | Page: HOME | Model: 22 us | UI: 1626 us
+[SAMPLE] Time: 1128576 ms | ID: 1049 | Stage: ONLINE | CSQ: 9 | Signal: 29 | History: 60/60 | Page: HOME | Model: 22 us | UI: 1614 us
+[STATUS] Uptime: 1129 s | Page: HOME | Flushes: 8526 | Pixels: 35408268 | Last flush: 4696 us | Touch OK: 50421 | Failed: 0 | Invalid: 0 | Heap: 252736 B | Min heap: 222992 B | Largest: 110580 B
+[APP] Source: SIM | Stage: ONLINE | Power: ON | Running: YES | CSQ: 9 | Signal: 29 | GSM: YES | GPRS: YES | MQTT: YES | Samples: 1049 | History: 60/60
+[EVENTS] Navigation: 57 | Power: 2 | Sampling: 2 | Reset: 1
+[LVGL MEM] Total: 61172 B | Free: 34092 B | Largest: 33024 B | Used: 45% | Fragmentation: 4% | Peak used: 28976 B
+[SAMPLE] Time: 1129577 ms | ID: 1050 | Stage: MQTT DOWN | CSQ: 5 | Signal: 16 | History: 60/60 | Page: HOME | Model: 14 us | UI: 2124 us
+[SAMPLE] Time: 1130578 ms | ID: 1051 | Stage: MQTT DOWN | CSQ: 0 | Signal: 0 | History: 60/60 | Page: HOME | Model: 22 us | UI: 1622 us
+[SAMPLE] Time: 1131581 ms | ID: 1052 | Stage: SEARCHING | CSQ: 99 | Signal: -1 | History: 60/60 | Page: HOME | Model: 22 us | UI: 2135 us
+[SAMPLE] Time: 1132582 ms | ID: 1053 | Stage: SEARCHING | CSQ: 7 | Signal: 23 | History: 60/60 | Page: HOME | Model: 22 us | UI: 1614 us
+[SAMPLE] Time: 1133583 ms | ID: 1054 | Stage: REGISTERED | CSQ: 14 | Signal: 45 | History: 60/60 | Page: HOME | Model: 22 us | UI: 1978 us
+[STATUS] Uptime: 1134 s | Page: HOME | Flushes: 8556 | Pixels: 35484804 | Last flush: 4644 us | Touch OK: 50650 | Failed: 0 | Invalid: 0 | Heap: 252736 B | Min heap: 222992 B | Largest: 110580 B
+[APP] Source: SIM | Stage: REGISTERED | Power: ON | Running: YES | CSQ: 14 | Signal: 45 | GSM: YES | GPRS: NO | MQTT: NO | Samples: 1054 | History: 60/60
+[EVENTS] Navigation: 57 | Power: 2 | Sampling: 2 | Reset: 1
+[LVGL MEM] Total: 61172 B | Free: 34092 B | Largest: 33024 B | Used: 45% | Fragmentation: 4% | Peak used: 28976 B
+[SAMPLE] Time: 1134586 ms | ID: 1055 | Stage: GPRS READY | CSQ: 20 | Signal: 65 | History: 60/60 | Page: HOME | Model: 14 us | UI: 2092 us
+[SAMPLE] Time: 1135586 ms | ID: 1056 | Stage: ONLINE | CSQ: 22 | Signal: 71 | History: 60/60 | Page: HOME | Model: 22 us | UI: 1942 us
+[SAMPLE] Time: 1136586 ms | ID: 1057 | Stage: ONLINE | CSQ: 25 | Signal: 81 | History: 60/60 | Page: HOME | Model: 22 us | UI: 1614 us
+[SAMPLE] Time: 1137588 ms | ID: 1058 | Stage: ONLINE | CSQ: 23 | Signal: 74 | History: 60/60 | Page: HOME | Model: 22 us | UI: 1626 us
+[SAMPLE] Time: 1138590 ms | ID: 1059 | Stage: BOOTING | CSQ: 99 | Signal: -1 | History: 60/60 | Page: HOME | Model: 22 us | UI: 2317 us
+[STATUS] Uptime: 1139 s | Page: HOME | Flushes: 8586 | Pixels: 35563284 | Last flush: 4643 us | Touch OK: 50878 | Failed: 0 | Invalid: 0 | Heap: 252736 B | Min heap: 222992 B | Largest: 110580 B
+[APP] Source: SIM | Stage: BOOTING | Power: ON | Running: YES | CSQ: 99 | Signal: -1 | GSM: NO | GPRS: NO | MQTT: NO | Samples: 1059 | History: 60/60
+[EVENTS] Navigation: 57 | Power: 2 | Sampling: 2 | Reset: 1
+[LVGL MEM] Total: 61172 B | Free: 34092 B | Largest: 33024 B | Used: 45% | Fragmentation: 4% | Peak used: 28976 B
+[SAMPLE] Time: 1139591 ms | ID: 1060 | Stage: SEARCHING | CSQ: 99 | Signal: -1 | History: 60/60 | Page: HOME | Model: 14 us | UI: 2222 us
+[SAMPLE] Time: 1140591 ms | ID: 1061 | Stage: SEARCHING | CSQ: 4 | Signal: 13 | History: 60/60 | Page: HOME | Model: 22 us | UI: 1582 us
+[SAMPLE] Time: 1141593 ms | ID: 1062 | Stage: REGISTERED | CSQ: 12 | Signal: 39 | History: 60/60 | Page: HOME | Model: 22 us | UI: 1978 us
+[SAMPLE] Time: 1142597 ms | ID: 1063 | Stage: GPRS READY | CSQ: 18 | Signal: 58 | History: 60/60 | Page: HOME | Model: 22 us | UI: 1981 us
+[SAMPLE] Time: 1143601 ms | ID: 1064 | Stage: ONLINE | CSQ: 22 | Signal: 71 | History: 60/60 | Page: HOME | Model: 22 us | UI: 1950 us
+[STATUS] Uptime: 1144 s | Page: HOME | Flushes: 8616 | Pixels: 35639196 | Last flush: 4651 us | Touch OK: 51106 | Failed: 0 | Invalid: 0 | Heap: 252736 B | Min heap: 222992 B | Largest: 110580 B
+[APP] Source: SIM | Stage: ONLINE | Power: ON | Running: YES | CSQ: 22 | Signal: 71 | GSM: YES | GPRS: YES | MQTT: YES | Samples: 1064 | History: 60/60
+[EVENTS] Navigation: 57 | Power: 2 | Sampling: 2 | Reset: 1
+[LVGL MEM] Total: 61172 B | Free: 34092 B | Largest: 33024 B | Used: 45% | Fragmentation: 4% | Peak used: 28976 B
+[SAMPLE] Time: 1144605 ms | ID: 1065 | Stage: ONLINE | CSQ: 26 | Signal: 84 | History: 60/60 | Page: HOME | Model: 14 us | UI: 1710 us
+[SAMPLE] Time: 1145607 ms | ID: 1066 | Stage: ONLINE | CSQ: 31 | Signal: 100 | History: 60/60 | Page: HOME | Model: 22 us | UI: 1618 us
+[SAMPLE] Time: 1146609 ms | ID: 1067 | Stage: ONLINE | CSQ: 24 | Signal: 77 | History: 60/60 | Page: HOME | Model: 22 us | UI: 1614 us
+[SAMPLE] Time: 1147611 ms | ID: 1068 | Stage: ONLINE | CSQ: 18 | Signal: 58 | History: 60/60 | Page: HOME | Model: 22 us | UI: 1626 us
+[SAMPLE] Time: 1148613 ms | ID: 1069 | Stage: ONLINE | CSQ: 9 | Signal: 29 | History: 60/60 | Page: HOME | Model: 22 us | UI: 1610 us
+[STATUS] Uptime: 1149 s | Page: HOME | Flushes: 8646 | Pixels: 35715876 | Last flush: 4650 us | Touch OK: 51335 | Failed: 0 | Invalid: 0 | Heap: 252736 B | Min heap: 222992 B | Largest: 110580 B
+[APP] Source: SIM | Stage: ONLINE | Power: ON | Running: YES | CSQ: 9 | Signal: 29 | GSM: YES | GPRS: YES | MQTT: YES | Samples: 1069 | History: 60/60
+[EVENTS] Navigation: 57 | Power: 2 | Sampling: 2 | Reset: 1
+[LVGL MEM] Total: 61172 B | Free: 34092 B | Largest: 33024 B | Used: 45% | Fragmentation: 4% | Peak used: 28976 B
+[SAMPLE] Time: 1149613 ms | ID: 1070 | Stage: MQTT DOWN | CSQ: 5 | Signal: 16 | History: 60/60 | Page: HOME | Model: 14 us | UI: 2119 us
+[SAMPLE] Time: 1150614 ms | ID: 1071 | Stage: MQTT DOWN | CSQ: 0 | Signal: 0 | History: 60/60 | Page: HOME | Model: 22 us | UI: 1618 us
+[SAMPLE] Time: 1151617 ms | ID: 1072 | Stage: SEARCHING | CSQ: 99 | Signal: -1 | History: 60/60 | Page: HOME | Model: 22 us | UI: 2143 us
+[SAMPLE] Time: 1152618 ms | ID: 1073 | Stage: SEARCHING | CSQ: 7 | Signal: 23 | History: 60/60 | Page: HOME | Model: 22 us | UI: 1614 us
+[SAMPLE] Time: 1153619 ms | ID: 1074 | Stage: REGISTERED | CSQ: 14 | Signal: 45 | History: 60/60 | Page: HOME | Model: 22 us | UI: 1981 us
+[STATUS] Uptime: 1154 s | Page: HOME | Flushes: 8676 | Pixels: 35792388 | Last flush: 4630 us | Touch OK: 51564 | Failed: 0 | Invalid: 0 | Heap: 252736 B | Min heap: 222992 B | Largest: 110580 B
+[APP] Source: SIM | Stage: REGISTERED | Power: ON | Running: YES | CSQ: 14 | Signal: 45 | GSM: YES | GPRS: NO | MQTT: NO | Samples: 1074 | History: 60/60
+[EVENTS] Navigation: 57 | Power: 2 | Sampling: 2 | Reset: 1
+[LVGL MEM] Total: 61172 B | Free: 34092 B | Largest: 33024 B | Used: 45% | Fragmentation: 4% | Peak used: 28976 B
+[SAMPLE] Time: 1154622 ms | ID: 1075 | Stage: GPRS READY | CSQ: 20 | Signal: 65 | History: 60/60 | Page: HOME | Model: 14 us | UI: 2104 us
+[SAMPLE] Time: 1155626 ms | ID: 1076 | Stage: ONLINE | CSQ: 22 | Signal: 71 | History: 60/60 | Page: HOME | Model: 22 us | UI: 1954 us
+[SAMPLE] Time: 1156626 ms | ID: 1077 | Stage: ONLINE | CSQ: 25 | Signal: 81 | History: 60/60 | Page: HOME | Model: 22 us | UI: 1614 us
+[SAMPLE] Time: 1157628 ms | ID: 1078 | Stage: ONLINE | CSQ: 23 | Signal: 74 | History: 60/60 | Page: HOME | Model: 22 us | UI: 1626 us
+[SAMPLE] Time: 1158630 ms | ID: 1079 | Stage: BOOTING | CSQ: 99 | Signal: -1 | History: 60/60 | Page: HOME | Model: 22 us | UI: 2317 us
+[STATUS] Uptime: 1159 s | Page: HOME | Flushes: 8706 | Pixels: 35870844 | Last flush: 4640 us | Touch OK: 51792 | Failed: 0 | Invalid: 0 | Heap: 252736 B | Min heap: 222992 B | Largest: 110580 B
+[APP] Source: SIM | Stage: BOOTING | Power: ON | Running: YES | CSQ: 99 | Signal: -1 | GSM: NO | GPRS: NO | MQTT: NO | Samples: 1079 | History: 60/60
+[EVENTS] Navigation: 57 | Power: 2 | Sampling: 2 | Reset: 1
+[LVGL MEM] Total: 61172 B | Free: 34092 B | Largest: 33024 B | Used: 45% | Fragmentation: 4% | Peak used: 28976 B
+[SAMPLE] Time: 1159635 ms | ID: 1080 | Stage: SEARCHING | CSQ: 99 | Signal: -1 | History: 60/60 | Page: HOME | Model: 14 us | UI: 2214 us
+[SAMPLE] Time: 1160635 ms | ID: 1081 | Stage: SEARCHING | CSQ: 4 | Signal: 13 | History: 60/60 | Page: HOME | Model: 22 us | UI: 1574 us
+[SAMPLE] Time: 1161637 ms | ID: 1082 | Stage: REGISTERED | CSQ: 12 | Signal: 39 | History: 60/60 | Page: HOME | Model: 22 us | UI: 1985 us
+[SAMPLE] Time: 1162641 ms | ID: 1083 | Stage: GPRS READY | CSQ: 18 | Signal: 58 | History: 60/60 | Page: HOME | Model: 22 us | UI: 1985 us
+[SAMPLE] Time: 1163645 ms | ID: 1084 | Stage: ONLINE | CSQ: 22 | Signal: 71 | History: 60/60 | Page: HOME | Model: 22 us | UI: 1958 us
+[STATUS] Uptime: 1164 s | Page: HOME | Flushes: 8736 | Pixels: 35946756 | Last flush: 4655 us | Touch OK: 52021 | Failed: 0 | Invalid: 0 | Heap: 252736 B | Min heap: 222992 B | Largest: 110580 B
+[APP] Source: SIM | Stage: ONLINE | Power: ON | Running: YES | CSQ: 22 | Signal: 71 | GSM: YES | GPRS: YES | MQTT: YES | Samples: 1084 | History: 60/60
+[EVENTS] Navigation: 57 | Power: 2 | Sampling: 2 | Reset: 1
+[LVGL MEM] Total: 61172 B | Free: 34092 B | Largest: 33024 B | Used: 45% | Fragmentation: 4% | Peak used: 28976 B
+[SAMPLE] Time: 1164649 ms | ID: 1085 | Stage: ONLINE | CSQ: 26 | Signal: 84 | History: 60/60 | Page: HOME | Model: 14 us | UI: 1714 us
+[SAMPLE] Time: 1165652 ms | ID: 1086 | Stage: ONLINE | CSQ: 31 | Signal: 100 | History: 60/60 | Page: HOME | Model: 22 us | UI: 1610 us
