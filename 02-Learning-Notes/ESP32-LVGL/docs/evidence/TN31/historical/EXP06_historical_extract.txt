@@ -1,0 +1,350 @@
+EXTRACT — Teks yang ditempel (1)(10).txt
+Source SHA-256: 985da7e9b2bbf595b8d7866a7aa9ac77506db249fd8f6c309d691bfbcc704e3e
+Selected build metadata and runtime lines; line numbers refer to original transcript. LF serialization, private local paths and MAC not included.
+
+0012:  - framework-arduinoespressif32 @ 4.40000.0 (4.0.0) 
+0014:  - tool-esptool @ 2.50400.0 (5.4.0) 
+0025: |-- TFT_eSPI @ 2.5.43
+0036: RAM:   [=         ]   7.2% (used 23556 bytes from 327680 bytes)
+0037: Flash: [==        ]  23.6% (used 309373 bytes from 1310720 bytes)
+0043: =================================== [SUCCESS] Took 23.04 seconds ===================================
+0053:  - framework-arduinoespressif32 @ 4.40000.0 (4.0.0) 
+0055:  - tool-esptool @ 2.50400.0 (5.4.0) 
+0069: |-- TFT_eSPI @ 2.5.43
+0074: RAM:   [=         ]   7.2% (used 23556 bytes from 327680 bytes)
+0075: Flash: [==        ]  23.6% (used 309373 bytes from 1310720 bytes)
+0104: Hash of data verified.
+0112: Hash of data verified.
+0120: Hash of data verified.
+0139: Hash of data verified.
+0142: =================================== [SUCCESS] Took 30.70 seconds ===================================
+0159:  TEXT RENDERING AND TYPOGRAPHY
+0160:  Phase 01.6
+0161: ================================
+0162: Resolution: 320 x 240
+0163: Font mask: 0x0006
+0164: 
+0165: [TEST 1] FONT METRICS
+0166: Font: 1 | Size: 1 | Width: 42 px | Height: 8 px
+0167: Font: 1 | Size: 2 | Width: 84 px | Height: 16 px
+0168: Font: 2 | Size: 1 | Width: 53 px | Height: 16 px
+0169: Font: 2 | Size: 2 | Width: 106 px | Height: 32 px
+0170: 
+0171: [TEST 2] DYNAMIC TEXT
+0172: 
+0173: [TEST SAMPLE 1]
+0174: RSSI: -75 dBm | Status: ONLINE | Progress: 100%
+0175: RSSI | Font: 2 | Size: 2 | Box: 102 x 32 px | Fit: PASS
+0176: STATUS | Font: 2 | Size: 2 | Box: 86 x 32 px | Fit: PASS
+0177: Render time: 21.50 ms
+0178: Free heap: 335984 bytes
+0179: Minimum heap: 304308 bytes
+0180: Largest block: 110580 bytes
+0181: 
+0182: [SYSTEM READY]
+0183: 
+0184: [TEST SAMPLE 2]
+0185: RSSI: -113 dBm | Status: CONNECTING | Progress: 9%
+0186: RSSI | Font: 2 | Size: 2 | Box: 118 x 32 px | Fit: PASS
+0187: STATUS | Font: 2 | Size: 1 | Box: 76 x 16 px | Fit: PASS
+0188: Render time: 18.92 ms
+0189: Free heap: 335984 bytes
+0190: Minimum heap: 304308 bytes
+0191: Largest block: 110580 bytes
+0192: 
+0193: [TEST SAMPLE 3]
+0194: RSSI: N/A | Status: DISCONNECTED | Progress: 0%
+0195: RSSI | Font: 2 | Size: 2 | Box: 46 x 32 px | Fit: PASS
+0196: STATUS | Font: 2 | Size: 1 | Box: 92 x 16 px | Fit: PASS
+0197: Render time: 16.03 ms
+0198: Free heap: 335984 bytes
+0199: Minimum heap: 304308 bytes
+0200: Largest block: 110580 bytes
+0201: 
+0202: [TEST SAMPLE 4]
+0203: RSSI: -91 dBm | Status: ONLINE | Progress: 75%
+0204: RSSI | Font: 2 | Size: 2 | Box: 102 x 32 px | Fit: PASS
+0205: STATUS | Font: 2 | Size: 2 | Box: 86 x 32 px | Fit: PASS
+0206: Render time: 21.19 ms
+0207: Free heap: 335984 bytes
+0208: Minimum heap: 304308 bytes
+0209: Largest block: 110580 bytes
+0210: 
+0211: [TEST SAMPLE 1]
+0212: RSSI: -75 dBm | Status: ONLINE | Progress: 100%
+0213: RSSI | Font: 2 | Size: 2 | Box: 102 x 32 px | Fit: PASS
+0214: STATUS | Font: 2 | Size: 2 | Box: 86 x 32 px | Fit: PASS
+0215: Render time: 21.54 ms
+0216: Free heap: 335984 bytes
+0217: Minimum heap: 304308 bytes
+0218: Largest block: 110580 bytes
+0219: 
+0220: [TEST SAMPLE 2]
+0221: RSSI: -113 dBm | Status: CONNECTING | Progress: 9%
+0222: RSSI | Font: 2 | Size: 2 | Box: 118 x 32 px | Fit: PASS
+0223: STATUS | Font: 2 | Size: 1 | Box: 76 x 16 px | Fit: PASS
+0224: Render time: 18.88 ms
+0225: Free heap: 335984 bytes
+0226: Minimum heap: 304308 bytes
+0227: Largest block: 110580 bytes
+0228: 
+0229: [TEST SAMPLE 3]
+0230: RSSI: N/A | Status: DISCONNECTED | Progress: 0%
+0231: RSSI | Font: 2 | Size: 2 | Box: 46 x 32 px | Fit: PASS
+0232: STATUS | Font: 2 | Size: 1 | Box: 92 x 16 px | Fit: PASS
+0233: Render time: 16.03 ms
+0234: Free heap: 335984 bytes
+0235: Minimum heap: 304308 bytes
+0236: Largest block: 110580 bytes
+0237: 
+0238: [TEST SAMPLE 4]
+0239: RSSI: -91 dBm | Status: ONLINE | Progress: 75%
+0240: RSSI | Font: 2 | Size: 2 | Box: 102 x 32 px | Fit: PASS
+0241: STATUS | Font: 2 | Size: 2 | Box: 86 x 32 px | Fit: PASS
+0242: Render time: 21.18 ms
+0243: Free heap: 335984 bytes
+0244: Minimum heap: 304308 bytes
+0245: Largest block: 110580 bytes
+0246: 
+0247: [TEST SAMPLE 1]
+0248: RSSI: -75 dBm | Status: ONLINE | Progress: 100%
+0249: RSSI | Font: 2 | Size: 2 | Box: 102 x 32 px | Fit: PASS
+0250: STATUS | Font: 2 | Size: 2 | Box: 86 x 32 px | Fit: PASS
+0251: Render time: 21.54 ms
+0252: Free heap: 335984 bytes
+0253: Minimum heap: 304308 bytes
+0254: Largest block: 110580 bytes
+0255: 
+0256: [TEST SAMPLE 2]
+0257: RSSI: -113 dBm | Status: CONNECTING | Progress: 9%
+0258: RSSI | Font: 2 | Size: 2 | Box: 118 x 32 px | Fit: PASS
+0259: STATUS | Font: 2 | Size: 1 | Box: 76 x 16 px | Fit: PASS
+0260: Render time: 18.88 ms
+0261: Free heap: 335984 bytes
+0262: Minimum heap: 304308 bytes
+0263: Largest block: 110580 bytes
+0264: 
+0265: [TEST SAMPLE 3]
+0266: RSSI: N/A | Status: DISCONNECTED | Progress: 0%
+0267: RSSI | Font: 2 | Size: 2 | Box: 46 x 32 px | Fit: PASS
+0268: STATUS | Font: 2 | Size: 1 | Box: 92 x 16 px | Fit: PASS
+0269: Render time: 16.03 ms
+0270: Free heap: 335984 bytes
+0271: Minimum heap: 304308 bytes
+0272: Largest block: 110580 bytes
+0273: 
+0274: [TEST SAMPLE 4]
+0275: RSSI: -91 dBm | Status: ONLINE | Progress: 75%
+0276: RSSI | Font: 2 | Size: 2 | Box: 102 x 32 px | Fit: PASS
+0277: STATUS | Font: 2 | Size: 2 | Box: 86 x 32 px | Fit: PASS
+0278: Render time: 21.18 ms
+0279: Free heap: 335984 bytes
+0280: Minimum heap: 304308 bytes
+0281: Largest block: 110580 bytes
+0282: 
+0283: [TEST SAMPLE 1]
+0284: RSSI: -75 dBm | Status: ONLINE | Progress: 100%
+0285: RSSI | Font: 2 | Size: 2 | Box: 102 x 32 px | Fit: PASS
+0286: STATUS | Font: 2 | Size: 2 | Box: 86 x 32 px | Fit: PASS
+0287: Render time: 21.54 ms
+0288: Free heap: 335984 bytes
+0289: Minimum heap: 304308 bytes
+0290: Largest block: 110580 bytes
+0291: 
+0292: [TEST SAMPLE 2]
+0293: RSSI: -113 dBm | Status: CONNECTING | Progress: 9%
+0294: RSSI | Font: 2 | Size: 2 | Box: 118 x 32 px | Fit: PASS
+0295: STATUS | Font: 2 | Size: 1 | Box: 76 x 16 px | Fit: PASS
+0296: Render time: 18.88 ms
+0297: Free heap: 335984 bytes
+0298: Minimum heap: 304308 bytes
+0299: Largest block: 110580 bytes
+0300: 
+0301: [TEST SAMPLE 3]
+0302: RSSI: N/A | Status: DISCONNECTED | Progress: 0%
+0303: RSSI | Font: 2 | Size: 2 | Box: 46 x 32 px | Fit: PASS
+0304: STATUS | Font: 2 | Size: 1 | Box: 92 x 16 px | Fit: PASS
+0305: Render time: 16.03 ms
+0306: Free heap: 335984 bytes
+0307: Minimum heap: 304308 bytes
+0308: Largest block: 110580 bytes
+0309: 
+0310: [TEST SAMPLE 4]
+0311: RSSI: -91 dBm | Status: ONLINE | Progress: 75%
+0312: RSSI | Font: 2 | Size: 2 | Box: 102 x 32 px | Fit: PASS
+0313: STATUS | Font: 2 | Size: 2 | Box: 86 x 32 px | Fit: PASS
+0314: Render time: 21.18 ms
+0315: Free heap: 335984 bytes
+0316: Minimum heap: 304308 bytes
+0317: Largest block: 110580 bytes
+0318: 
+0319: [TEST SAMPLE 1]
+0320: RSSI: -75 dBm | Status: ONLINE | Progress: 100%
+0321: RSSI | Font: 2 | Size: 2 | Box: 102 x 32 px | Fit: PASS
+0322: STATUS | Font: 2 | Size: 2 | Box: 86 x 32 px | Fit: PASS
+0323: Render time: 21.54 ms
+0324: Free heap: 335984 bytes
+0325: Minimum heap: 304308 bytes
+0326: Largest block: 110580 bytes
+0327: 
+0328: [TEST SAMPLE 2]
+0329: RSSI: -113 dBm | Status: CONNECTING | Progress: 9%
+0330: RSSI | Font: 2 | Size: 2 | Box: 118 x 32 px | Fit: PASS
+0331: STATUS | Font: 2 | Size: 1 | Box: 76 x 16 px | Fit: PASS
+0332: Render time: 18.88 ms
+0333: Free heap: 335984 bytes
+0334: Minimum heap: 304308 bytes
+0335: Largest block: 110580 bytes
+0336: 
+0337: [TEST SAMPLE 3]
+0338: RSSI: N/A | Status: DISCONNECTED | Progress: 0%
+0339: RSSI | Font: 2 | Size: 2 | Box: 46 x 32 px | Fit: PASS
+0340: STATUS | Font: 2 | Size: 1 | Box: 92 x 16 px | Fit: PASS
+0341: Render time: 16.03 ms
+0342: Free heap: 335984 bytes
+0343: Minimum heap: 304308 bytes
+0344: Largest block: 110580 bytes
+0345: 
+0346: [TEST SAMPLE 4]
+0347: RSSI: -91 dBm | Status: ONLINE | Progress: 75%
+0348: RSSI | Font: 2 | Size: 2 | Box: 102 x 32 px | Fit: PASS
+0349: STATUS | Font: 2 | Size: 2 | Box: 86 x 32 px | Fit: PASS
+0350: Render time: 21.18 ms
+0351: Free heap: 335984 bytes
+0352: Minimum heap: 304308 bytes
+0353: Largest block: 110580 bytes
+0354: 
+0355: [TEST SAMPLE 1]
+0356: RSSI: -75 dBm | Status: ONLINE | Progress: 100%
+0357: RSSI | Font: 2 | Size: 2 | Box: 102 x 32 px | Fit: PASS
+0358: STATUS | Font: 2 | Size: 2 | Box: 86 x 32 px | Fit: PASS
+0359: Render time: 21.54 ms
+0360: Free heap: 335984 bytes
+0361: Minimum heap: 304308 bytes
+0362: Largest block: 110580 bytes
+0363: 
+0364: [TEST SAMPLE 2]
+0365: RSSI: -113 dBm | Status: CONNECTING | Progress: 9%
+0366: RSSI | Font: 2 | Size: 2 | Box: 118 x 32 px | Fit: PASS
+0367: STATUS | Font: 2 | Size: 1 | Box: 76 x 16 px | Fit: PASS
+0368: Render time: 18.88 ms
+0369: Free heap: 335984 bytes
+0370: Minimum heap: 304308 bytes
+0371: Largest block: 110580 bytes
+0372: 
+0373: [TEST SAMPLE 3]
+0374: RSSI: N/A | Status: DISCONNECTED | Progress: 0%
+0375: RSSI | Font: 2 | Size: 2 | Box: 46 x 32 px | Fit: PASS
+0376: STATUS | Font: 2 | Size: 1 | Box: 92 x 16 px | Fit: PASS
+0377: Render time: 16.03 ms
+0378: Free heap: 335984 bytes
+0379: Minimum heap: 304308 bytes
+0380: Largest block: 110580 bytes
+0381: 
+0382: [TEST SAMPLE 4]
+0383: RSSI: -91 dBm | Status: ONLINE | Progress: 75%
+0384: RSSI | Font: 2 | Size: 2 | Box: 102 x 32 px | Fit: PASS
+0385: STATUS | Font: 2 | Size: 2 | Box: 86 x 32 px | Fit: PASS
+0386: Render time: 21.18 ms
+0387: Free heap: 335984 bytes
+0388: Minimum heap: 304308 bytes
+0389: Largest block: 110580 bytes
+0390: 
+0391: [TEST SAMPLE 1]
+0392: RSSI: -75 dBm | Status: ONLINE | Progress: 100%
+0393: RSSI | Font: 2 | Size: 2 | Box: 102 x 32 px | Fit: PASS
+0394: STATUS | Font: 2 | Size: 2 | Box: 86 x 32 px | Fit: PASS
+0395: Render time: 21.55 ms
+0396: Free heap: 335984 bytes
+0397: Minimum heap: 304308 bytes
+0398: Largest block: 110580 bytes
+0399: 
+0400: [TEST SAMPLE 2]
+0401: RSSI: -113 dBm | Status: CONNECTING | Progress: 9%
+0402: RSSI | Font: 2 | Size: 2 | Box: 118 x 32 px | Fit: PASS
+0403: STATUS | Font: 2 | Size: 1 | Box: 76 x 16 px | Fit: PASS
+0404: Render time: 18.88 ms
+0405: Free heap: 335984 bytes
+0406: Minimum heap: 304308 bytes
+0407: Largest block: 110580 bytes
+0408: 
+0409: [TEST SAMPLE 3]
+0410: RSSI: N/A | Status: DISCONNECTED | Progress: 0%
+0411: RSSI | Font: 2 | Size: 2 | Box: 46 x 32 px | Fit: PASS
+0412: STATUS | Font: 2 | Size: 1 | Box: 92 x 16 px | Fit: PASS
+0413: Render time: 16.03 ms
+0414: Free heap: 335984 bytes
+0415: Minimum heap: 304308 bytes
+0416: Largest block: 110580 bytes
+0417: 
+0418: [TEST SAMPLE 4]
+0419: RSSI: -91 dBm | Status: ONLINE | Progress: 75%
+0420: RSSI | Font: 2 | Size: 2 | Box: 102 x 32 px | Fit: PASS
+0421: STATUS | Font: 2 | Size: 2 | Box: 86 x 32 px | Fit: PASS
+0422: Render time: 21.18 ms
+0423: Free heap: 335984 bytes
+0424: Minimum heap: 304308 bytes
+0425: Largest block: 110580 bytes
+0426: 
+0427: [TEST SAMPLE 1]
+0428: RSSI: -75 dBm | Status: ONLINE | Progress: 100%
+0429: RSSI | Font: 2 | Size: 2 | Box: 102 x 32 px | Fit: PASS
+0430: STATUS | Font: 2 | Size: 2 | Box: 86 x 32 px | Fit: PASS
+0431: Render time: 21.54 ms
+0432: Free heap: 335984 bytes
+0433: Minimum heap: 304308 bytes
+0434: Largest block: 110580 bytes
+0435: 
+0436: [TEST SAMPLE 2]
+0437: RSSI: -113 dBm | Status: CONNECTING | Progress: 9%
+0438: RSSI | Font: 2 | Size: 2 | Box: 118 x 32 px | Fit: PASS
+0439: STATUS | Font: 2 | Size: 1 | Box: 76 x 16 px | Fit: PASS
+0440: Render time: 18.88 ms
+0441: Free heap: 335984 bytes
+0442: Minimum heap: 304308 bytes
+0443: Largest block: 110580 bytes
+0444: 
+0445: [TEST SAMPLE 3]
+0446: RSSI: N/A | Status: DISCONNECTED | Progress: 0%
+0447: RSSI | Font: 2 | Size: 2 | Box: 46 x 32 px | Fit: PASS
+0448: STATUS | Font: 2 | Size: 1 | Box: 92 x 16 px | Fit: PASS
+0449: Render time: 16.03 ms
+0450: Free heap: 335984 bytes
+0451: Minimum heap: 304308 bytes
+0452: Largest block: 110580 bytes
+0453: 
+0454: [TEST SAMPLE 4]
+0455: RSSI: -91 dBm | Status: ONLINE | Progress: 75%
+0456: RSSI | Font: 2 | Size: 2 | Box: 102 x 32 px | Fit: PASS
+0457: STATUS | Font: 2 | Size: 2 | Box: 86 x 32 px | Fit: PASS
+0458: Render time: 21.18 ms
+0459: Free heap: 335984 bytes
+0460: Minimum heap: 304308 bytes
+0461: Largest block: 110580 bytes
+0462: 
+0463: [TEST SAMPLE 1]
+0464: RSSI: -75 dBm | Status: ONLINE | Progress: 100%
+0465: RSSI | Font: 2 | Size: 2 | Box: 102 x 32 px | Fit: PASS
+0466: STATUS | Font: 2 | Size: 2 | Box: 86 x 32 px | Fit: PASS
+0467: Render time: 21.54 ms
+0468: Free heap: 335984 bytes
+0469: Minimum heap: 304308 bytes
+0470: Largest block: 110580 bytes
+0471: 
+0472: [TEST SAMPLE 2]
+0473: RSSI: -113 dBm | Status: CONNECTING | Progress: 9%
+0474: RSSI | Font: 2 | Size: 2 | Box: 118 x 32 px | Fit: PASS
+0475: STATUS | Font: 2 | Size: 1 | Box: 76 x 16 px | Fit: PASS
+0476: Render time: 18.88 ms
+0477: Free heap: 335984 bytes
+0478: Minimum heap: 304308 bytes
+0479: Largest block: 110580 bytes
+0480: 
+0481: [TEST SAMPLE 3]
+0482: RSSI: N/A | Status: DISCONNECTED | Progress: 0%
+0483: RSSI | Font: 2 | Size: 2 | Box: 46 x 32 px | Fit: PASS
+0484: STATUS | Font: 2 | Size: 1 | Box: 92 x 16 px | Fit: PASS
+0485: Render time: 16.03 ms
+0486: Free heap: 335984 bytes
+0487: Minimum heap: 304308 bytes
+0488: Largest block: 110580 bytes

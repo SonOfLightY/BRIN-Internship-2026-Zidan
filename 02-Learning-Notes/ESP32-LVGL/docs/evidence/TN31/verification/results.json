@@ -1,0 +1,79 @@
+{
+  "benchmark": {
+    "FULL": {
+      "n": 100,
+      "mean": 141.50266,
+      "median": 141.366,
+      "minimum": 140.878,
+      "maximum": 142.958,
+      "sample_sd": 0.5958069177446026,
+      "fields": 600,
+      "heap": [
+        335516
+      ],
+      "largest": [
+        110580
+      ],
+      "speedup": 1.0,
+      "reduction_pct": 0.0
+    },
+    "PARTIAL": {
+      "n": 100,
+      "mean": 25.79432,
+      "median": 25.656,
+      "minimum": 25.179,
+      "maximum": 27.244,
+      "sample_sd": 0.5913887248150613,
+      "fields": 600,
+      "heap": [
+        335252
+      ],
+      "largest": [
+        110580
+      ],
+      "speedup": 5.485806952848534,
+      "reduction_pct": 81.77114126335152
+    },
+    "DIRTY": {
+      "n": 100,
+      "mean": 7.405329999999999,
+      "median": 4.778,
+      "minimum": 4.765,
+      "maximum": 26.345,
+      "sample_sd": 5.348378362851887,
+      "fields": 157,
+      "heap": [
+        335252
+      ],
+      "largest": [
+        110580
+      ],
+      "speedup": 19.108217999738027,
+      "reduction_pct": 94.76664961633936
+    }
+  },
+  "stability_reports": 14,
+  "stability_last_s": 140,
+  "hmi": {
+    "n": 79,
+    "mean": 25.916582278481012,
+    "median": 25.76,
+    "minimum": 25.23,
+    "maximum": 27.36,
+    "sample_sd": 0.6343558939544438
+  },
+  "hmi_states": {
+    "ONLINE": 31,
+    "CONNECTING": 24,
+    "OFFLINE": 24
+  },
+  "typography": {
+    "n": 35,
+    "mean": 19.35742857142857,
+    "median": 18.92,
+    "minimum": 16.03,
+    "maximum": 21.55,
+    "sample_sd": 2.2427325020229785
+  },
+  "fits_pass": 70
+}

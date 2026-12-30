@@ -78,6 +78,23 @@ Physical hardware evidence from Experiments 01–03. Select an image to open the
 
 <!-- TN30-GALLERY-END -->
 
+<!-- TN31-GALLERY-START -->
+## Graphics Rendering and HMI Gallery
+
+Experiment 04–07: physical TFT evidence; telemetry is simulated. Select an image to open the experiment gallery.
+
+| RGB565 Color Fundamentals | Graphics Primitives and HMI |
+|:--:|:--:|
+| [![Color Palette](experiments/04-RGB565-Color-Fundamentals/images/01-color-palette.jpg)](experiments/04-RGB565-Color-Fundamentals/README.en.md) | [![ONLINE](experiments/05-Graphics-Primitives-and-HMI/images/01-online.jpg)](experiments/05-Graphics-Primitives-and-HMI/README.en.md) |
+
+| Text Rendering and Typography | Rendering Optimization and Benchmark |
+|:--:|:--:|
+| [![ONLINE 100%](experiments/06-Text-Rendering-and-Typography/images/01-online-100.jpg)](experiments/06-Text-Rendering-and-Typography/README.en.md) | [![ONLINE — offset 37 s](experiments/07-Rendering-Optimization-and-Benchmark/images/01-dashboard-online.png)](experiments/07-Rendering-Optimization-and-Benchmark/README.en.md) |
+
+[Benchmark data, historical extracts and numerical audit](docs/evidence/TN31/README.md)
+
+<!-- TN31-GALLERY-END -->
+
 ## Experiment Index
 
 | No. | Experiment | Topic |

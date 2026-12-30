@@ -1,0 +1,126 @@
+EXTRACT — Teks yang ditempel (1)(9).txt
+Source SHA-256: 285b82869decef448313b9a4151a6e3d0cadf56d4241ea2d2bf3fde7033ecd04
+Selected build metadata and runtime lines; line numbers refer to original transcript. LF serialization, private local paths and MAC not included.
+
+0010:  - framework-arduinoespressif32 @ 4.40000.0 (4.0.0) 
+0012:  - tool-esptool @ 2.50400.0 (5.4.0) 
+0023: |-- TFT_eSPI @ 2.5.43
+0034: RAM:   [=         ]   7.2% (used 23588 bytes from 327680 bytes)
+0035: Flash: [==        ]  23.7% (used 311149 bytes from 1310720 bytes)
+0041: ===================================== [SUCCESS] Took 24.11 seconds =====================================
+0051:  - framework-arduinoespressif32 @ 4.40000.0 (4.0.0) 
+0053:  - tool-esptool @ 2.50400.0 (5.4.0) 
+0067: |-- TFT_eSPI @ 2.5.43
+0072: RAM:   [=         ]   7.2% (used 23588 bytes from 327680 bytes)
+0073: Flash: [==        ]  23.7% (used 311149 bytes from 1310720 bytes)
+0102: Hash of data verified.
+0110: Hash of data verified.
+0118: Hash of data verified.
+0137: Hash of data verified.
+0140: ===================================== [SUCCESS] Took 30.97 seconds =====================================
+0157:  SIM800L HMI PROTOTYPE
+0158:  Phase 01.5 - Graphics Primitives
+0159: ================================
+0160: DATA SOURCE: SIMULATION ONLY
+0161: Resolution: 320 x 240
+0162: Initial full render: 141.63 ms
+0163: Free heap: 335780 bytes
+0164: Largest block: 110580 bytes
+0165: [SYSTEM READY]
+0166: [DEMO] State: ONLINE     | RSSI: -76 dBm  | Progress:  10% | Render: 25.88 ms | Heap: 335780 B
+0167: [DEMO] State: ONLINE     | RSSI: -77 dBm  | Progress:  20% | Render: 26.07 ms | Heap: 335780 B
+0168: [DEMO] State: ONLINE     | RSSI: -78 dBm  | Progress:  30% | Render: 26.27 ms | Heap: 335780 B
+0169: [DEMO] State: ONLINE     | RSSI: -79 dBm  | Progress:  40% | Render: 26.44 ms | Heap: 335780 B
+0170: [DEMO] State: ONLINE     | RSSI: -75 dBm  | Progress:  50% | Render: 26.61 ms | Heap: 335780 B
+0171: [DEMO] State: ONLINE     | RSSI: -76 dBm  | Progress:  60% | Render: 26.80 ms | Heap: 335780 B
+0172: [DEMO] State: ONLINE     | RSSI: -77 dBm  | Progress:  70% | Render: 26.99 ms | Heap: 335780 B
+0173: 
+0174: [SCENARIO CHANGE] ID: 1
+0175: [DEMO] State: CONNECTING | RSSI: -93 dBm  | Progress:   0% | Render: 25.79 ms | Heap: 335780 B
+0176: [DEMO] State: CONNECTING | RSSI: -91 dBm  | Progress:   0% | Render: 25.78 ms | Heap: 335780 B
+0177: [DEMO] State: CONNECTING | RSSI: -92 dBm  | Progress:   0% | Render: 25.77 ms | Heap: 335780 B
+0178: [DEMO] State: CONNECTING | RSSI: -93 dBm  | Progress:   0% | Render: 25.74 ms | Heap: 335780 B
+0179: [DEMO] State: CONNECTING | RSSI: -91 dBm  | Progress:   0% | Render: 25.75 ms | Heap: 335780 B
+0180: [DEMO] State: CONNECTING | RSSI: -92 dBm  | Progress:   0% | Render: 25.75 ms | Heap: 335780 B
+0181: [DEMO] State: CONNECTING | RSSI: -93 dBm  | Progress:   0% | Render: 25.75 ms | Heap: 335780 B
+0182: [DEMO] State: CONNECTING | RSSI: -91 dBm  | Progress:   0% | Render: 25.75 ms | Heap: 335780 B
+0183: 
+0184: [SCENARIO CHANGE] ID: 2
+0185: [DEMO] State: OFFLINE    | RSSI: N/A      | Progress:   0% | Render: 25.40 ms | Heap: 335780 B
+0186: [DEMO] State: OFFLINE    | RSSI: N/A      | Progress:   0% | Render: 25.26 ms | Heap: 335780 B
+0187: [DEMO] State: OFFLINE    | RSSI: N/A      | Progress:   0% | Render: 25.26 ms | Heap: 335780 B
+0188: [DEMO] State: OFFLINE    | RSSI: N/A      | Progress:   0% | Render: 25.26 ms | Heap: 335780 B
+0189: [DEMO] State: OFFLINE    | RSSI: N/A      | Progress:   0% | Render: 25.26 ms | Heap: 335780 B
+0190: [DEMO] State: OFFLINE    | RSSI: N/A      | Progress:   0% | Render: 25.26 ms | Heap: 335780 B
+0191: [DEMO] State: OFFLINE    | RSSI: N/A      | Progress:   0% | Render: 25.26 ms | Heap: 335780 B
+0192: [DEMO] State: OFFLINE    | RSSI: N/A      | Progress:   0% | Render: 25.26 ms | Heap: 335780 B
+0193: 
+0194: [SCENARIO CHANGE] ID: 0
+0195: [DEMO] State: ONLINE     | RSSI: -79 dBm  | Progress:  40% | Render: 26.45 ms | Heap: 335780 B
+0196: [DEMO] State: ONLINE     | RSSI: -75 dBm  | Progress:  50% | Render: 26.62 ms | Heap: 335780 B
+0197: [DEMO] State: ONLINE     | RSSI: -76 dBm  | Progress:  60% | Render: 26.81 ms | Heap: 335780 B
+0198: [DEMO] State: ONLINE     | RSSI: -77 dBm  | Progress:  70% | Render: 26.97 ms | Heap: 335780 B
+0199: [DEMO] State: ONLINE     | RSSI: -78 dBm  | Progress:  80% | Render: 27.17 ms | Heap: 335780 B
+0200: [DEMO] State: ONLINE     | RSSI: -79 dBm  | Progress:  90% | Render: 27.36 ms | Heap: 335780 B
+0201: [DEMO] State: ONLINE     | RSSI: -75 dBm  | Progress:   0% | Render: 25.58 ms | Heap: 335780 B
+0202: [DEMO] State: ONLINE     | RSSI: -76 dBm  | Progress:  10% | Render: 25.90 ms | Heap: 335780 B
+0203: 
+0204: [SCENARIO CHANGE] ID: 1
+0205: [DEMO] State: CONNECTING | RSSI: -93 dBm  | Progress:   0% | Render: 25.76 ms | Heap: 335780 B
+0206: [DEMO] State: CONNECTING | RSSI: -91 dBm  | Progress:   0% | Render: 25.77 ms | Heap: 335780 B
+0207: [DEMO] State: CONNECTING | RSSI: -92 dBm  | Progress:   0% | Render: 25.75 ms | Heap: 335780 B
+0208: [DEMO] State: CONNECTING | RSSI: -93 dBm  | Progress:   0% | Render: 25.74 ms | Heap: 335780 B
+0209: [DEMO] State: CONNECTING | RSSI: -91 dBm  | Progress:   0% | Render: 25.74 ms | Heap: 335780 B
+0210: [DEMO] State: CONNECTING | RSSI: -92 dBm  | Progress:   0% | Render: 25.75 ms | Heap: 335780 B
+0211: [DEMO] State: CONNECTING | RSSI: -93 dBm  | Progress:   0% | Render: 25.76 ms | Heap: 335780 B
+0212: [DEMO] State: CONNECTING | RSSI: -91 dBm  | Progress:   0% | Render: 25.77 ms | Heap: 335780 B
+0213: 
+0214: [SCENARIO CHANGE] ID: 2
+0215: [DEMO] State: OFFLINE    | RSSI: N/A      | Progress:   0% | Render: 25.23 ms | Heap: 335780 B
+0216: [DEMO] State: OFFLINE    | RSSI: N/A      | Progress:   0% | Render: 25.26 ms | Heap: 335780 B
+0217: [DEMO] State: OFFLINE    | RSSI: N/A      | Progress:   0% | Render: 25.24 ms | Heap: 335780 B
+0218: [DEMO] State: OFFLINE    | RSSI: N/A      | Progress:   0% | Render: 25.26 ms | Heap: 335780 B
+0219: [DEMO] State: OFFLINE    | RSSI: N/A      | Progress:   0% | Render: 25.24 ms | Heap: 335780 B
+0220: [DEMO] State: OFFLINE    | RSSI: N/A      | Progress:   0% | Render: 25.26 ms | Heap: 335780 B
+0221: [DEMO] State: OFFLINE    | RSSI: N/A      | Progress:   0% | Render: 25.24 ms | Heap: 335780 B
+0222: [DEMO] State: OFFLINE    | RSSI: N/A      | Progress:   0% | Render: 25.26 ms | Heap: 335780 B
+0223: 
+0224: [SCENARIO CHANGE] ID: 0
+0225: [DEMO] State: ONLINE     | RSSI: -78 dBm  | Progress:  80% | Render: 27.15 ms | Heap: 335780 B
+0226: [DEMO] State: ONLINE     | RSSI: -79 dBm  | Progress:  90% | Render: 27.36 ms | Heap: 335780 B
+0227: [DEMO] State: ONLINE     | RSSI: -75 dBm  | Progress:   0% | Render: 25.60 ms | Heap: 335780 B
+0228: [DEMO] State: ONLINE     | RSSI: -76 dBm  | Progress:  10% | Render: 25.91 ms | Heap: 335780 B
+0229: [DEMO] State: ONLINE     | RSSI: -77 dBm  | Progress:  20% | Render: 26.08 ms | Heap: 335780 B
+0230: [DEMO] State: ONLINE     | RSSI: -78 dBm  | Progress:  30% | Render: 26.26 ms | Heap: 335780 B
+0231: [DEMO] State: ONLINE     | RSSI: -79 dBm  | Progress:  40% | Render: 26.44 ms | Heap: 335780 B
+0232: [DEMO] State: ONLINE     | RSSI: -75 dBm  | Progress:  50% | Render: 26.62 ms | Heap: 335780 B
+0233: 
+0234: [SCENARIO CHANGE] ID: 1
+0235: [DEMO] State: CONNECTING | RSSI: -93 dBm  | Progress:   0% | Render: 25.76 ms | Heap: 335780 B
+0236: [DEMO] State: CONNECTING | RSSI: -91 dBm  | Progress:   0% | Render: 25.77 ms | Heap: 335780 B
+0237: [DEMO] State: CONNECTING | RSSI: -92 dBm  | Progress:   0% | Render: 25.75 ms | Heap: 335780 B
+0238: [DEMO] State: CONNECTING | RSSI: -93 dBm  | Progress:   0% | Render: 25.74 ms | Heap: 335780 B
+0239: [DEMO] State: CONNECTING | RSSI: -91 dBm  | Progress:   0% | Render: 25.74 ms | Heap: 335780 B
+0240: [DEMO] State: CONNECTING | RSSI: -92 dBm  | Progress:   0% | Render: 25.75 ms | Heap: 335780 B
+0241: [DEMO] State: CONNECTING | RSSI: -93 dBm  | Progress:   0% | Render: 25.76 ms | Heap: 335780 B
+0242: [DEMO] State: CONNECTING | RSSI: -91 dBm  | Progress:   0% | Render: 25.77 ms | Heap: 335780 B
+0243: 
+0244: [SCENARIO CHANGE] ID: 2
+0245: [DEMO] State: OFFLINE    | RSSI: N/A      | Progress:   0% | Render: 25.23 ms | Heap: 335780 B
+0246: [DEMO] State: OFFLINE    | RSSI: N/A      | Progress:   0% | Render: 25.26 ms | Heap: 335780 B
+0247: [DEMO] State: OFFLINE    | RSSI: N/A      | Progress:   0% | Render: 25.24 ms | Heap: 335780 B
+0248: [DEMO] State: OFFLINE    | RSSI: N/A      | Progress:   0% | Render: 25.26 ms | Heap: 335780 B
+0249: [DEMO] State: OFFLINE    | RSSI: N/A      | Progress:   0% | Render: 25.26 ms | Heap: 335780 B
+0250: [DEMO] State: OFFLINE    | RSSI: N/A      | Progress:   0% | Render: 25.26 ms | Heap: 335780 B
+0251: [DEMO] State: OFFLINE    | RSSI: N/A      | Progress:   0% | Render: 25.24 ms | Heap: 335780 B
+0252: [DEMO] State: OFFLINE    | RSSI: N/A      | Progress:   0% | Render: 25.26 ms | Heap: 335780 B
+0253: 
+0254: [SCENARIO CHANGE] ID: 0
+0255: [DEMO] State: ONLINE     | RSSI: -77 dBm  | Progress:  20% | Render: 26.06 ms | Heap: 335780 B
+0256: [DEMO] State: ONLINE     | RSSI: -78 dBm  | Progress:  30% | Render: 26.27 ms | Heap: 335780 B
+0257: [DEMO] State: ONLINE     | RSSI: -79 dBm  | Progress:  40% | Render: 26.43 ms | Heap: 335780 B
+0258: [DEMO] State: ONLINE     | RSSI: -75 dBm  | Progress:  50% | Render: 26.61 ms | Heap: 335780 B
+0259: [DEMO] State: ONLINE     | RSSI: -76 dBm  | Progress:  60% | Render: 26.81 ms | Heap: 335780 B
+0260: [DEMO] State: ONLINE     | RSSI: -77 dBm  | Progress:  70% | Render: 26.99 ms | Heap: 335780 B
+0261: [DEMO] State: ONLINE     | RSSI: -78 dBm  | Progress:  80% | Render: 27.18 ms | Heap: 335780 B
+0262: [DEMO] State: ONLINE     | RSSI: -79 dBm  | Progress:  90% | Render: 27.34 ms | Heap: 335780 B

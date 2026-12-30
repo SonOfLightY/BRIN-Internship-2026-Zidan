@@ -80,6 +80,23 @@ Bukti perangkat fisik dari Experiment 01–03. Klik foto untuk membuka README ex
 
 <!-- TN30-GALLERY-END -->
 
+<!-- TN31-GALLERY-START -->
+## Galeri Rendering Grafis dan HMI
+
+Experiment 04–07: bukti perangkat TFT; telemetri merupakan simulasi. Klik gambar untuk membuka galeri experiment.
+
+| RGB565 Color Fundamentals | Graphics Primitives and HMI |
+|:--:|:--:|
+| [![Color Palette](experiments/04-RGB565-Color-Fundamentals/images/01-color-palette.jpg)](experiments/04-RGB565-Color-Fundamentals/README.md) | [![ONLINE](experiments/05-Graphics-Primitives-and-HMI/images/01-online.jpg)](experiments/05-Graphics-Primitives-and-HMI/README.md) |
+
+| Text Rendering and Typography | Rendering Optimization and Benchmark |
+|:--:|:--:|
+| [![ONLINE 100%](experiments/06-Text-Rendering-and-Typography/images/01-online-100.jpg)](experiments/06-Text-Rendering-and-Typography/README.md) | [![ONLINE — offset 37 s](experiments/07-Rendering-Optimization-and-Benchmark/images/01-dashboard-online.png)](experiments/07-Rendering-Optimization-and-Benchmark/README.md) |
+
+[Data benchmark, ekstrak historis dan audit numerik](docs/evidence/TN31/README.md)
+
+<!-- TN31-GALLERY-END -->
+
 ## Experiment Index
 
 | No. | Experiment | Materi |
