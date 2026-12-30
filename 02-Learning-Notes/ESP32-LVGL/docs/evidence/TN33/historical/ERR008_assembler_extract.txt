@@ -1,0 +1,17 @@
+Selected lines from historical user-provided terminal capture (29 Dec 2026). Original line numbers retained; unrelated/private lines omitted. Not a new test or full raw log.
+Source: Teks yang ditempel (1)(20261229-022648).txt
+SHA256 (original capture): 6f185089cf9731fa4bab3703b126b9de34e41a8e4087179cb0654e94b0dc2d40
+Local user directory redacted; error text retained.
+
+0001: C:/Users/[REDACTED]/.platformio/packages/toolchain-xtensa-esp-elf/xtensa-esp-elf/include/stdlib.h:265: Error: unknown opcode or format name 'long'
+0002: C:/Users/[REDACTED]/.platformio/packages/toolchain-xtensa-esp-elf/xtensa-esp-elf/include/stdlib.h:267: Error: unknown opcode or format name 'long'
+0003: C:/Users/[REDACTED]/.platformio/packages/toolchain-xtensa-esp-elf/xtensa-esp-elf/include/stdlib.h:269: Error: unknown opcode or format name 'long'
+0038: C:/Users/[REDACTED]/.platformio/packages/toolchain-xtensa-esp-elf/xtensa-esp-elf/include/sys/_stdint.h:67: Error: unknown opcode or format name 'typedef'
+0039: C:/Users/[REDACTED]/.platformio/packages/toolchain-xtensa-esp-elf/xtensa-esp-elf/include/sys/_stdint.h:72: Error: unknown opcode or format name 'typedef'
+0040: C:/Users/[REDACTED]/.platformio/packages/toolchain-xtensa-esp-elf/xtensa-esp-elf/include/sys/_stdint.h:77: Error: unknown opcode or format name 'typedef'
+0062: *** [.pio\build\esp32_2432s024c\liba02\lvgl\draw\sw\blend\helium\lv_blend_helium.S.o] Error 1
+0063: C:/Users/[REDACTED]/.platformio/packages/toolchain-xtensa-esp-elf/lib/gcc/xtensa-esp-elf/15.2.0/include/stddef.h: Assembler messages:
+0064: C:/Users/[REDACTED]/.platformio/packages/toolchain-xtensa-esp-elf/lib/gcc/xtensa-esp-elf/15.2.0/include/stddef.h:229: Error: unknown opcode or format name 'typedef'
+0065: C:/Users/[REDACTED]/.platformio/packages/toolchain-xtensa-esp-elf/lib/gcc/xtensa-esp-elf/15.2.0/include/stddef.h:344: Error: unknown opcode or format name 'typedef'
+0521: *** [.pio\build\esp32_2432s024c\liba02\lvgl\draw\sw\blend\neon\lv_blend_neon.S.o] Error 1
+0522: =================================== [FAILED] Took 14.94 seconds ===================================

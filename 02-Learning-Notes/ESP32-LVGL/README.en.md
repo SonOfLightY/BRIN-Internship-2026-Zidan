@@ -108,6 +108,18 @@ Experiment 08–10: I2C discovery, raw coordinates, mapping and simulated button
 
 <!-- TN32-GALLERY-END -->
 
+<!-- TN33-GALLERY-START -->
+
+## LVGL porting validation — Experiment 11
+
+[Experiment 11 gallery](experiments/11-LVGL-Porting-and-Initialization/README.en.md) | [TN33 Engineering Evidence](docs/evidence/TN33/README.md)
+
+[![LVGL click counter](experiments/11-LVGL-Porting-and-Initialization/images/03-clicks-10.jpg)](experiments/11-LVGL-Porting-and-Initialization/README.en.md)
+
+Ten click events and nominal 125 s idle observation; no failed reads or invalid coordinates in the retest.
+
+<!-- TN33-GALLERY-END -->
+
 ## Experiment Index
 
 | No. | Experiment | Topic |

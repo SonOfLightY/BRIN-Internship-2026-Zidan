@@ -1,0 +1,45 @@
+{
+  "historical": {
+    "reports": 37,
+    "click_events": 11,
+    "final_status": {
+      "clicks": 11,
+      "flushes": 281,
+      "pixels": 1253104,
+      "last_flush_us": 486,
+      "touch_ok": 8761,
+      "failed": 0,
+      "invalid": 0,
+      "heap_bytes": 253136,
+      "min_heap_bytes": 223392,
+      "largest_bytes": 110580
+    },
+    "nominal_span_s": 180,
+    "final_idle_plateau_nominal_s": 10,
+    "heap_min_observed": 253136,
+    "heap_max_observed": 253136
+  },
+  "retest": {
+    "reports": 33,
+    "click_events": 10,
+    "final_status": {
+      "clicks": 10,
+      "flushes": 256,
+      "pixels": 1143328,
+      "last_flush_us": 488,
+      "touch_ok": 7812,
+      "failed": 0,
+      "invalid": 0,
+      "heap_bytes": 253136,
+      "min_heap_bytes": 223392,
+      "largest_bytes": 110580
+    },
+    "nominal_span_s": 160,
+    "final_idle_plateau_nominal_s": 125,
+    "heap_min_observed": 253136,
+    "heap_max_observed": 253136
+  },
+  "heap_initialization_delta_bytes": 2444,
+  "draw_buffer_bytes": 12800,
+  "note": "Report intervals nominal; last flush is not full-frame latency. Retest from screenshot transcription."
+}

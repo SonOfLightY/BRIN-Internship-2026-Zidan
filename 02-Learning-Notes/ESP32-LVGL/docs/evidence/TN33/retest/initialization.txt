@@ -1,0 +1,13 @@
+Screenshot transcription (not raw log):
+LVGL version: 9.3.0
+Heap before initialization: 255580 B
+[PASS] TFT initialization
+[PASS] I2C initialization
+Touch Chip ID: 0xB7
+[PASS] LVGL initialized
+[PASS] Display registered: 320 x 240
+Draw buffer: 12800 bytes
+[PASS] Touch input registered
+[PASS] Interface created
+Heap after initialization: 253136 B
+[LVGL SYSTEM READY]

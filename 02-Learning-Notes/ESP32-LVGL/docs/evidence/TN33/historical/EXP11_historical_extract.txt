@@ -1,0 +1,82 @@
+Selected lines from historical user-provided terminal capture (29 Dec 2026). Original line numbers retained; unrelated/private lines omitted. Not a new test or full raw log.
+Source: Teks yang ditempel (1)(20261229-025258).txt
+SHA256 (original capture): 3cc28db62d8d4d01861f51830e938c87f9a7790458338be51d2a1ed4e64425ce
+Build/upload and runtime records; selected lines only.
+
+0056: [LVGL BUILD FIX] Excluding: lv_blend_helium.S
+0057: [LVGL BUILD FIX] Excluding: lv_blend_neon.S
+0062: RAM:   [===       ]  31.7% (used 103924 bytes from 327680 bytes)
+0063: Flash: [=====     ]  46.5% (used 609925 bytes from 1310720 bytes)
+0064: =================================== [SUCCESS] Took 50.80 seconds ===================================
+0119: [LVGL BUILD FIX] Excluding: lv_blend_helium.S
+0120: [LVGL BUILD FIX] Excluding: lv_blend_neon.S
+0125: RAM:   [===       ]  31.7% (used 103924 bytes from 327680 bytes)
+0126: Flash: [=====     ]  46.5% (used 609925 bytes from 1310720 bytes)
+0155: Hash of data verified.
+0163: Hash of data verified.
+0171: Hash of data verified.
+0200: Wrote 615712 bytes (380856 compressed) at 0x00010000 in 34.7 seconds (142.0 kbit/s).
+0202: Hash of data verified.
+0205: ==================================== [SUCCESS] Took 62.52 seconds ====================================
+0222:  LVGL PORTING AND INITIALIZATION
+0223:  Phase 03.1
+0225: LVGL version: 9.3.0
+0226: Heap before initialization: 255580 B
+0227: [PASS] TFT initialization
+0228: [PASS] I2C initialization
+0229: Touch Chip ID: 0xB7
+0230: [PASS] LVGL initialized
+0231: [PASS] Display registered: 320 x 240
+0232: Draw buffer: 12800 bytes
+0233: [PASS] Touch input registered
+0234: [PASS] Interface created
+0235: Heap after initialization: 253136 B
+0237: [LVGL SYSTEM READY]
+0238: [STATUS] Clicks: 0 | Flushes: 12 | Pixels: 76800 | Last flush: 5556 us | Touch OK: 234 | Failed: 0 | Invalid: 0 | Heap: 253136 B | Min heap: 223392 B | Largest: 110580 B
+0239: [STATUS] Clicks: 0 | Flushes: 12 | Pixels: 76800 | Last flush: 5556 us | Touch OK: 472 | Failed: 0 | Invalid: 0 | Heap: 253136 B | Min heap: 223392 B | Largest: 110580 B
+0240: [STATUS] Clicks: 0 | Flushes: 12 | Pixels: 76800 | Last flush: 5556 us | Touch OK: 710 | Failed: 0 | Invalid: 0 | Heap: 253136 B | Min heap: 223392 B | Largest: 110580 B
+0241: [STATUS] Clicks: 0 | Flushes: 12 | Pixels: 76800 | Last flush: 5556 us | Touch OK: 948 | Failed: 0 | Invalid: 0 | Heap: 253136 B | Min heap: 223392 B | Largest: 110580 B
+0242: [STATUS] Clicks: 0 | Flushes: 12 | Pixels: 76800 | Last flush: 5556 us | Touch OK: 1186 | Failed: 0 | Invalid: 0 | Heap: 253136 B | Min heap: 223392 B | Largest: 110580 B
+0243: [STATUS] Clicks: 0 | Flushes: 12 | Pixels: 76800 | Last flush: 5556 us | Touch OK: 1424 | Failed: 0 | Invalid: 0 | Heap: 253136 B | Min heap: 223392 B | Largest: 110580 B
+0244: [STATUS] Clicks: 0 | Flushes: 12 | Pixels: 76800 | Last flush: 5556 us | Touch OK: 1662 | Failed: 0 | Invalid: 0 | Heap: 253136 B | Min heap: 223392 B | Largest: 110580 B
+0245: [STATUS] Clicks: 0 | Flushes: 12 | Pixels: 76800 | Last flush: 5556 us | Touch OK: 1900 | Failed: 0 | Invalid: 0 | Heap: 253136 B | Min heap: 223392 B | Largest: 110580 B
+0246: [STATUS] Clicks: 0 | Flushes: 12 | Pixels: 76800 | Last flush: 5556 us | Touch OK: 2138 | Failed: 0 | Invalid: 0 | Heap: 253136 B | Min heap: 223392 B | Largest: 110580 B
+0247: [STATUS] Clicks: 0 | Flushes: 12 | Pixels: 76800 | Last flush: 5556 us | Touch OK: 2376 | Failed: 0 | Invalid: 0 | Heap: 253136 B | Min heap: 223392 B | Largest: 110580 B
+0248: [STATUS] Clicks: 0 | Flushes: 12 | Pixels: 76800 | Last flush: 5556 us | Touch OK: 2614 | Failed: 0 | Invalid: 0 | Heap: 253136 B | Min heap: 223392 B | Largest: 110580 B
+0249: [STATUS] Clicks: 0 | Flushes: 12 | Pixels: 76800 | Last flush: 5556 us | Touch OK: 2852 | Failed: 0 | Invalid: 0 | Heap: 253136 B | Min heap: 223392 B | Largest: 110580 B
+0250: [STATUS] Clicks: 0 | Flushes: 12 | Pixels: 76800 | Last flush: 5556 us | Touch OK: 3090 | Failed: 0 | Invalid: 0 | Heap: 253136 B | Min heap: 223392 B | Largest: 110580 B
+0251: [STATUS] Clicks: 0 | Flushes: 12 | Pixels: 76800 | Last flush: 5556 us | Touch OK: 3328 | Failed: 0 | Invalid: 0 | Heap: 253136 B | Min heap: 223392 B | Largest: 110580 B
+0252: [STATUS] Clicks: 0 | Flushes: 12 | Pixels: 76800 | Last flush: 5556 us | Touch OK: 3566 | Failed: 0 | Invalid: 0 | Heap: 253136 B | Min heap: 223392 B | Largest: 110580 B
+0253: [STATUS] Clicks: 0 | Flushes: 12 | Pixels: 76800 | Last flush: 5556 us | Touch OK: 3804 | Failed: 0 | Invalid: 0 | Heap: 253136 B | Min heap: 223392 B | Largest: 110580 B
+0254: [STATUS] Clicks: 0 | Flushes: 12 | Pixels: 76800 | Last flush: 5556 us | Touch OK: 4042 | Failed: 0 | Invalid: 0 | Heap: 253136 B | Min heap: 223392 B | Largest: 110580 B
+0255: [STATUS] Clicks: 0 | Flushes: 12 | Pixels: 76800 | Last flush: 5556 us | Touch OK: 4280 | Failed: 0 | Invalid: 0 | Heap: 253136 B | Min heap: 223392 B | Largest: 110580 B
+0256: [STATUS] Clicks: 0 | Flushes: 12 | Pixels: 76800 | Last flush: 5556 us | Touch OK: 4518 | Failed: 0 | Invalid: 0 | Heap: 253136 B | Min heap: 223392 B | Largest: 110580 B
+0257: [STATUS] Clicks: 0 | Flushes: 12 | Pixels: 76800 | Last flush: 5556 us | Touch OK: 4756 | Failed: 0 | Invalid: 0 | Heap: 253136 B | Min heap: 223392 B | Largest: 110580 B
+0258: [STATUS] Clicks: 0 | Flushes: 12 | Pixels: 76800 | Last flush: 5556 us | Touch OK: 4994 | Failed: 0 | Invalid: 0 | Heap: 253136 B | Min heap: 223392 B | Largest: 110580 B
+0259: [STATUS] Clicks: 0 | Flushes: 12 | Pixels: 76800 | Last flush: 5556 us | Touch OK: 5232 | Failed: 0 | Invalid: 0 | Heap: 253136 B | Min heap: 223392 B | Largest: 110580 B
+0260: [STATUS] Clicks: 0 | Flushes: 12 | Pixels: 76800 | Last flush: 5556 us | Touch OK: 5470 | Failed: 0 | Invalid: 0 | Heap: 253136 B | Min heap: 223392 B | Largest: 110580 B
+0261: [STATUS] Clicks: 0 | Flushes: 12 | Pixels: 76800 | Last flush: 5556 us | Touch OK: 5708 | Failed: 0 | Invalid: 0 | Heap: 253136 B | Min heap: 223392 B | Largest: 110580 B
+0262: [STATUS] Clicks: 0 | Flushes: 12 | Pixels: 76800 | Last flush: 5556 us | Touch OK: 5946 | Failed: 0 | Invalid: 0 | Heap: 253136 B | Min heap: 223392 B | Largest: 110580 B
+0263: [STATUS] Clicks: 0 | Flushes: 12 | Pixels: 76800 | Last flush: 5556 us | Touch OK: 6184 | Failed: 0 | Invalid: 0 | Heap: 253136 B | Min heap: 223392 B | Largest: 110580 B
+0264: [LVGL EVENT] Click #1
+0265: [STATUS] Clicks: 1 | Flushes: 28 | Pixels: 146672 | Last flush: 1207 us | Touch OK: 6420 | Failed: 0 | Invalid: 0 | Heap: 253136 B | Min heap: 223392 B | Largest: 110580 B
+0266: [LVGL EVENT] Click #2
+0267: [LVGL EVENT] Click #3
+0268: [LVGL EVENT] Click #4
+0269: [STATUS] Clicks: 4 | Flushes: 106 | Pixels: 487424 | Last flush: 486 us | Touch OK: 6646 | Failed: 0 | Invalid: 0 | Heap: 253136 B | Min heap: 223392 B | Largest: 110580 B
+0270: [LVGL EVENT] Click #5
+0271: [STATUS] Clicks: 5 | Flushes: 131 | Pixels: 596528 | Last flush: 487 us | Touch OK: 6880 | Failed: 0 | Invalid: 0 | Heap: 253136 B | Min heap: 223392 B | Largest: 110580 B
+0272: [STATUS] Clicks: 5 | Flushes: 131 | Pixels: 596528 | Last flush: 487 us | Touch OK: 7118 | Failed: 0 | Invalid: 0 | Heap: 253136 B | Min heap: 223392 B | Largest: 110580 B
+0273: [STATUS] Clicks: 5 | Flushes: 131 | Pixels: 596528 | Last flush: 487 us | Touch OK: 7356 | Failed: 0 | Invalid: 0 | Heap: 253136 B | Min heap: 223392 B | Largest: 110580 B
+0274: [STATUS] Clicks: 5 | Flushes: 131 | Pixels: 596528 | Last flush: 487 us | Touch OK: 7594 | Failed: 0 | Invalid: 0 | Heap: 253136 B | Min heap: 223392 B | Largest: 110580 B
+0275: [LVGL EVENT] Click #6
+0276: [STATUS] Clicks: 6 | Flushes: 156 | Pixels: 705632 | Last flush: 486 us | Touch OK: 7828 | Failed: 0 | Invalid: 0 | Heap: 253136 B | Min heap: 223392 B | Largest: 110580 B
+0277: [LVGL EVENT] Click #7
+0278: [LVGL EVENT] Click #8
+0279: [LVGL EVENT] Click #9
+0280: [LVGL EVENT] Click #10
+0281: [STATUS] Clicks: 10 | Flushes: 253 | Pixels: 1129344 | Last flush: 488 us | Touch OK: 8051 | Failed: 0 | Invalid: 0 | Heap: 253136 B | Min heap: 223392 B | Largest: 110580 B
+0282: [LVGL EVENT] Click #11
+0283: [STATUS] Clicks: 11 | Flushes: 281 | Pixels: 1253104 | Last flush: 486 us | Touch OK: 8285 | Failed: 0 | Invalid: 0 | Heap: 253136 B | Min heap: 223392 B | Largest: 110580 B
+0284: [STATUS] Clicks: 11 | Flushes: 281 | Pixels: 1253104 | Last flush: 486 us | Touch OK: 8523 | Failed: 0 | Invalid: 0 | Heap: 253136 B | Min heap: 223392 B | Largest: 110580 B
+0285: [STATUS] Clicks: 11 | Flushes: 281 | Pixels: 1253104 | Last flush: 486 us | Touch OK: 8761 | Failed: 0 | Invalid: 0 | Heap: 253136 B | Min heap: 223392 B | Largest: 110580 B

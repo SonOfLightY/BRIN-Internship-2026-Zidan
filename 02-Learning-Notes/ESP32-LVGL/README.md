@@ -110,6 +110,18 @@ Experiment 08–10: deteksi I2C, koordinat mentah, mapping dan tombol simulasi.
 
 <!-- TN32-GALLERY-END -->
 
+<!-- TN33-GALLERY-START -->
+
+## Validasi porting LVGL — Experiment 11
+
+[Galeri Experiment 11](experiments/11-LVGL-Porting-and-Initialization/README.md) | [TN33 Engineering Evidence](docs/evidence/TN33/README.md)
+
+[![LVGL click counter](experiments/11-LVGL-Porting-and-Initialization/images/03-clicks-10.jpg)](experiments/11-LVGL-Porting-and-Initialization/README.md)
+
+Sepuluh klik dan pengamatan idle nominal 125 detik; tidak ada failed reads atau invalid coordinates pada retest.
+
+<!-- TN33-GALLERY-END -->
+
 ## Experiment Index
 
 | No. | Experiment | Materi |
