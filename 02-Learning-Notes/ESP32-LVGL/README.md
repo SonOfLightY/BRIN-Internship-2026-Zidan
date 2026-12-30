@@ -61,6 +61,25 @@ atau repository resmi BRIN.
 | 07 | Multi-screen interface | 15 |
 | 08 | Modular HMI and validation | 16-18 |
 
+<!-- TN30-GALLERY-START -->
+## Galeri Pengujian Hardware
+
+Bukti perangkat fisik dari Experiment 01–03. Klik foto untuk membuka README experiment dan galeri lengkap. Foto 02–03 merupakan bukti verifikasi ulang yang disediakan 30 Desember 2026, bukan pengukuran akurasi warna.
+
+| Hardware / Diagnostics | RGB LED |
+|:--:|:--:|
+| [![ESP32 board](experiments/01-System-Diagnostics/images/board-front-back.jpg)](experiments/01-System-Diagnostics/README.md) | [![RGB red](experiments/02-RGB-LED-and-Backlight/images/02-red.jpg)](experiments/02-RGB-LED-and-Backlight/README.md) |
+
+| Backlight PWM | TFT full-screen fill |
+|:--:|:--:|
+| [![PWM 50 percent](experiments/02-RGB-LED-and-Backlight/images/12-pwm-50-up.jpg)](experiments/02-RGB-LED-and-Backlight/README.md) | [![TFT green](experiments/03-TFT-and-SPI-Initialization/images/02-green.jpg)](experiments/03-TFT-and-SPI-Initialization/README.md) |
+
+- [Experiment 01](experiments/01-System-Diagnostics/README.md)
+- [Experiment 02](experiments/02-RGB-LED-and-Backlight/README.md)
+- [Experiment 03](experiments/03-TFT-and-SPI-Initialization/README.md)
+
+<!-- TN30-GALLERY-END -->
+
 ## Experiment Index
 
 | No. | Experiment | Materi |
