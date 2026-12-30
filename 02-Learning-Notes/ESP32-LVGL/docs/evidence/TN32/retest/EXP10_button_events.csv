@@ -1,0 +1,4 @@
+event,raw_x,raw_y,mapped_x,mapped_y,read_map_us,result,button_events_after
+1,99,51,51,140,917,ON,1
+2,68,216,216,171,905,OFF,2
+3,195,70,70,44,901,Outside button area,2

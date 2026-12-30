@@ -1,0 +1,71 @@
+Selected lines from historical user-provided terminal capture (29 Dec 2026). Original line numbers retained; unrelated/private lines omitted. Not a new test or complete raw log.
+Source: Teks yang ditempel (1)(20261229-015801).txt
+SHA256 (original capture): 99de15c506562a452f89574238a8363394cf22f462b1dce2c00ea18237a982fc
+
+0176: RAM:   [=         ]   7.6% (used 24964 bytes from 327680 bytes)
+0177: Flash: [===       ]  25.2% (used 330665 bytes from 1310720 bytes)
+0183: ================================== [SUCCESS] Took 124.23 seconds ==================================
+0215: RAM:   [=         ]   7.6% (used 24964 bytes from 327680 bytes)
+0216: Flash: [===       ]  25.2% (used 330665 bytes from 1310720 bytes)
+0245: Hash of data verified.
+0253: Hash of data verified.
+0261: Hash of data verified.
+0280: Hash of data verified.
+0283: =================================== [SUCCESS] Took 32.41 seconds ===================================
+0300:  TOUCH CONTROLLER IDENTIFICATION
+0301:  Phase 02.2 / 02.3
+0303: [PASS] I2C initialization
+0305: [CONTROLLER IDENTIFICATION]
+0306: Chip ID (0xA7): 0xB7
+0307: Controller candidate: CST820
+0308: Firmware (0xA9): 0x01
+0309: Factory ID (0xAA): 0xFF
+0312: [RAW TOUCH TEST READY]
+0315: [TOUCH] Count: 1 | Raw X: 48 | Raw Y: 8 | Read: 924 us | Bytes: 01 00 30 00 08
+0316: [TOUCH] Count: 1 | Raw X: 58 | Raw Y: 8 | Read: 964 us | Bytes: 01 80 3A 00 08
+0317: [RELEASE]
+0318: [TOUCH] Count: 1 | Raw X: 136 | Raw Y: 123 | Read: 928 us | Bytes: 01 80 88 00 7B
+0319: [RELEASE]
+0320: [STATUS] Read OK: 63 | Read failed: 0 | Touch samples: 3 | Heap: 332028 B
+0321: [TOUCH] Count: 1 | Raw X: 222 | Raw Y: 1 | Read: 928 us | Bytes: 01 00 DE 00 01
+0322: [RELEASE]
+0323: [TOUCH] Count: 1 | Raw X: 230 | Raw Y: 309 | Read: 924 us | Bytes: 01 80 E6 01 35
+0324: [RELEASE]
+0325: [TOUCH] Count: 1 | Raw X: 61 | Raw Y: 280 | Read: 928 us | Bytes: 01 00 3D 01 18
+0326: [RELEASE]
+0327: [STATUS] Read OK: 163 | Read failed: 0 | Touch samples: 6 | Heap: 332028 B
+0328: [STATUS] Read OK: 263 | Read failed: 0 | Touch samples: 6 | Heap: 332028 B
+0329: [TOUCH] Count: 1 | Raw X: 216 | Raw Y: 25 | Read: 928 us | Bytes: 01 80 D8 00 19
+0330: [RELEASE]
+0331: [TOUCH] Count: 1 | Raw X: 35 | Raw Y: 6 | Read: 924 us | Bytes: 01 00 23 00 06
+0332: [RELEASE]
+0333: [TOUCH] Count: 1 | Raw X: 58 | Raw Y: 301 | Read: 924 us | Bytes: 01 80 3A 01 2D
+0334: [RELEASE]
+0335: [STATUS] Read OK: 363 | Read failed: 0 | Touch samples: 9 | Heap: 332028 B
+0336: [TOUCH] Count: 1 | Raw X: 116 | Raw Y: 162 | Read: 928 us | Bytes: 01 00 74 00 A2
+0337: [RELEASE]
+0338: [STATUS] Read OK: 463 | Read failed: 0 | Touch samples: 10 | Heap: 332028 B
+0339: [STATUS] Read OK: 563 | Read failed: 0 | Touch samples: 10 | Heap: 332028 B
+0340: [STATUS] Read OK: 663 | Read failed: 0 | Touch samples: 10 | Heap: 332028 B
+0346: [STATUS] Read OK: 863 | Read failed: 0 | Touch samples: 10 | Heap: 332028 B
+0347: [TOUCH] Count: 1 | Raw X: 210 | Raw Y: 33 | Read: 928 us | Bytes: 01 00 D2 00 21
+0348: [TOUCH] Count: 1 | Raw X: 210 | Raw Y: 33 | Read: 959 us | Bytes: 01 80 D2 00 21
+0349: [RELEASE]
+0350: [STATUS] Read OK: 963 | Read failed: 0 | Touch samples: 12 | Heap: 332028 B
+0351: [STATUS] Read OK: 1063 | Read failed: 0 | Touch samples: 12 | Heap: 332028 B
+0352: [STATUS] Read OK: 1163 | Read failed: 0 | Touch samples: 12 | Heap: 332028 B
+0353: [TOUCH] Count: 1 | Raw X: 232 | Raw Y: 301 | Read: 924 us | Bytes: 01 80 E8 01 2D
+0354: [TOUCH] Count: 1 | Raw X: 232 | Raw Y: 301 | Read: 961 us | Bytes: 01 80 E8 01 2D
+0355: [RELEASE]
+0356: [STATUS] Read OK: 1263 | Read failed: 0 | Touch samples: 14 | Heap: 332028 B
+0357: [STATUS] Read OK: 1363 | Read failed: 0 | Touch samples: 14 | Heap: 332028 B
+0358: [TOUCH] Count: 1 | Raw X: 132 | Raw Y: 173 | Read: 924 us | Bytes: 01 00 84 00 AD
+0359: [RELEASE]
+0360: [STATUS] Read OK: 1463 | Read failed: 0 | Touch samples: 15 | Heap: 332028 B
+0361: [TOUCH] Count: 1 | Raw X: 53 | Raw Y: 48 | Read: 924 us | Bytes: 01 00 35 00 30
+0362: [RELEASE]
+0363: [TOUCH] Count: 1 | Raw X: 60 | Raw Y: 316 | Read: 928 us | Bytes: 01 00 3C 01 3C
+0364: [TOUCH] Count: 1 | Raw X: 60 | Raw Y: 315 | Read: 959 us | Bytes: 01 80 3C 01 3B
+0365: [RELEASE]
+0366: [STATUS] Read OK: 1563 | Read failed: 0 | Touch samples: 18 | Heap: 332028 B
+0367: [STATUS] Read OK: 1663 | Read failed: 0 | Touch samples: 18 | Heap: 332028 B

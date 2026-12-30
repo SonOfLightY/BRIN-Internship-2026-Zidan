@@ -1,0 +1,132 @@
+Selected lines from historical user-provided terminal capture (29 Dec 2026). Original line numbers retained; unrelated/private lines omitted. Not a new test or complete raw log.
+Source: Teks yang ditempel (1)(20261229-014531).txt
+SHA256 (original capture): 4fd9b31bdf6851f76640fe17259ba847f2ac2027855ed992f5168d12aaed66c8
+
+0125: RAM:   [=         ]   7.5% (used 24608 bytes from 327680 bytes)
+0126: Flash: [==        ]  23.7% (used 310821 bytes from 1310720 bytes)
+0132: =================================== [SUCCESS] Took 89.50 seconds ===================================
+0164: RAM:   [=         ]   7.5% (used 24608 bytes from 327680 bytes)
+0165: Flash: [==        ]  23.7% (used 310821 bytes from 1310720 bytes)
+0194: Hash of data verified.
+0202: Hash of data verified.
+0210: Hash of data verified.
+0229: Hash of data verified.
+0232: =================================== [SUCCESS] Took 31.12 seconds ===================================
+0249:  CAPACITIVE TOUCHSCREEN
+0250:  Phase 02.1 - I2C Discovery
+0252: SDA GPIO  : 33
+0253: SCL GPIO  : 32
+0254: I2C Clock : 100000 Hz
+0255: [PASS] I2C initialization
+0257: [SCAN 1]
+0258: [FOUND] Address: 0x15
+0259:   Candidate: CST8xx touch controller
+0261: Devices found : 1
+0262: Bus errors    : 0
+0263: Scan duration : 19.19 ms
+0264: Expected 0x15 : ACK RECEIVED
+0265: Free heap     : 332660 bytes
+0268: [SCAN 2]
+0269: [FOUND] Address: 0x15
+0270:   Candidate: CST8xx touch controller
+0272: Devices found : 1
+0273: Bus errors    : 0
+0274: Scan duration : 18.77 ms
+0275: Expected 0x15 : ACK RECEIVED
+0276: Free heap     : 332660 bytes
+0279: [SCAN 3]
+0280: [FOUND] Address: 0x15
+0281:   Candidate: CST8xx touch controller
+0283: Devices found : 1
+0284: Bus errors    : 0
+0285: Scan duration : 18.77 ms
+0286: Expected 0x15 : ACK RECEIVED
+0287: Free heap     : 332660 bytes
+0290: [SCAN 4]
+0291: [FOUND] Address: 0x15
+0292:   Candidate: CST8xx touch controller
+0294: Devices found : 1
+0295: Bus errors    : 0
+0296: Scan duration : 18.77 ms
+0297: Expected 0x15 : ACK RECEIVED
+0298: Free heap     : 332660 bytes
+0301: [SCAN 5]
+0302: [FOUND] Address: 0x15
+0303:   Candidate: CST8xx touch controller
+0305: Devices found : 1
+0306: Bus errors    : 0
+0307: Scan duration : 18.76 ms
+0308: Expected 0x15 : ACK RECEIVED
+0309: Free heap     : 332660 bytes
+0312: [SCAN 6]
+0313: [FOUND] Address: 0x15
+0314:   Candidate: CST8xx touch controller
+0316: Devices found : 1
+0317: Bus errors    : 0
+0318: Scan duration : 18.76 ms
+0319: Expected 0x15 : ACK RECEIVED
+0320: Free heap     : 332660 bytes
+0323: [SCAN 7]
+0324: [FOUND] Address: 0x15
+0325:   Candidate: CST8xx touch controller
+0327: Devices found : 1
+0328: Bus errors    : 0
+0329: Scan duration : 18.77 ms
+0330: Expected 0x15 : ACK RECEIVED
+0331: Free heap     : 332660 bytes
+0334: [SCAN 8]
+0335: [FOUND] Address: 0x15
+0336:   Candidate: CST8xx touch controller
+0338: Devices found : 1
+0339: Bus errors    : 0
+0340: Scan duration : 18.77 ms
+0341: Expected 0x15 : ACK RECEIVED
+0342: Free heap     : 332660 bytes
+0345: [SCAN 9]
+0346: [FOUND] Address: 0x15
+0347:   Candidate: CST8xx touch controller
+0349: Devices found : 1
+0350: Bus errors    : 0
+0351: Scan duration : 18.77 ms
+0352: Expected 0x15 : ACK RECEIVED
+0353: Free heap     : 332660 bytes
+0356: [SCAN 10]
+0357: [FOUND] Address: 0x15
+0358:   Candidate: CST8xx touch controller
+0360: Devices found : 1
+0361: Bus errors    : 0
+0362: Scan duration : 18.79 ms
+0363: Expected 0x15 : ACK RECEIVED
+0364: Free heap     : 332660 bytes
+0367: [SCAN 11]
+0368: [FOUND] Address: 0x15
+0369:   Candidate: CST8xx touch controller
+0371: Devices found : 1
+0372: Bus errors    : 0
+0373: Scan duration : 18.79 ms
+0374: Expected 0x15 : ACK RECEIVED
+0375: Free heap     : 332660 bytes
+0378: [SCAN 12]
+0379: [FOUND] Address: 0x15
+0380:   Candidate: CST8xx touch controller
+0382: Devices found : 1
+0383: Bus errors    : 0
+0384: Scan duration : 18.79 ms
+0385: Expected 0x15 : ACK RECEIVED
+0386: Free heap     : 332660 bytes
+0389: [SCAN 13]
+0390: [FOUND] Address: 0x15
+0391:   Candidate: CST8xx touch controller
+0393: Devices found : 1
+0394: Bus errors    : 0
+0395: Scan duration : 18.79 ms
+0396: Expected 0x15 : ACK RECEIVED
+0397: Free heap     : 332660 bytes
+0400: [SCAN 14]
+0401: [FOUND] Address: 0x15
+0402:   Candidate: CST8xx touch controller
+0404: Devices found : 1
+0405: Bus errors    : 0
+0406: Scan duration : 18.79 ms
+0407: Expected 0x15 : ACK RECEIVED
+0408: Free heap     : 332660 bytes

@@ -1,0 +1,8 @@
+scan,address,devices_found,bus_errors,duration_ms,free_heap_bytes,evidence
+1,0x15,1,0,19.19,332660,02-i2c-initialization.png
+2,0x15,1,0,18.77,332660,02-i2c-initialization.png
+3,0x15,1,0,18.77,332660,02-i2c-initialization.png
+4,0x15,1,0,18.77,332660,03-i2c-scans-4-7.png
+5,0x15,1,0,18.77,332660,03-i2c-scans-4-7.png
+6,0x15,1,0,18.76,332660,03-i2c-scans-4-7.png
+7,0x15,1,0,18.77,332660,03-i2c-scans-4-7.png

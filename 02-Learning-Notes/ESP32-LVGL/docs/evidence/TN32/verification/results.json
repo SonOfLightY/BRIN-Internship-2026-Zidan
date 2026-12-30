@@ -1,0 +1,57 @@
+{
+  "historical": {
+    "EXP08_scan_ms": {
+      "n": 14,
+      "mean": 18.805714285714284,
+      "min": 18.76,
+      "max": 19.19,
+      "population_sd": 0.10715238052913849
+    },
+    "EXP09_read_us_all": {
+      "n": 18,
+      "mean": 933.7222222222222,
+      "min": 924,
+      "max": 964,
+      "population_sd": 14.586163746492982
+    },
+    "EXP09_last_eight_us": {
+      "n": 8,
+      "mean": 938.375,
+      "min": 924,
+      "max": 961,
+      "population_sd": 16.575113121785925
+    },
+    "EXP10_read_map_us": {
+      "n": 7,
+      "mean": 903.8571428571429,
+      "min": 901,
+      "max": 913,
+      "population_sd": 4.120630029101702
+    },
+    "EXP10_correct_mapping": 7
+  },
+  "retest_screenshot_transcription": {
+    "EXP08_scan_ms": {
+      "n": 7,
+      "mean": 18.82857142857143,
+      "min": 18.76,
+      "max": 19.19,
+      "population_sd": 0.14759293163762244
+    },
+    "EXP09_read_us": {
+      "n": 28,
+      "mean": 947.8571428571429,
+      "min": 924,
+      "max": 961,
+      "population_sd": 16.649140444810367
+    },
+    "EXP10_read_map_us": {
+      "n": 3,
+      "mean": 907.6666666666666,
+      "min": 901,
+      "max": 917,
+      "population_sd": 6.79869268479038
+    },
+    "EXP10_correct_mapping": 3
+  }
+}

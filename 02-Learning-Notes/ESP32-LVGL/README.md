@@ -97,6 +97,19 @@ Experiment 04–07: bukti perangkat TFT; telemetri merupakan simulasi. Klik gamb
 
 <!-- TN31-GALLERY-END -->
 
+<!-- TN32-GALLERY-START -->
+## Galeri Pengujian Capacitive Touchscreen
+
+Experiment 08–10: deteksi I2C, koordinat mentah, mapping dan tombol simulasi.
+
+| I2C Discovery | Raw Touch | Interactive HMI |
+|:--:|:--:|:--:|
+| [![I2C scan](experiments/08-Capacitive-Touchscreen/images/01-hardware-i2c-scan.jpg)](experiments/08-Capacitive-Touchscreen/README.md) | [![Raw touch](experiments/09-Touch-Controller-and-Raw-Coordinates/images/03-center.jpg)](experiments/09-Touch-Controller-and-Raw-Coordinates/README.md) | [![Button ON](experiments/10-Touch-Mapping-and-Interactive-HMI/images/02-button-on.jpg)](experiments/10-Touch-Mapping-and-Interactive-HMI/README.md) |
+
+[TN32 Engineering Evidence](docs/evidence/TN32/README.md)
+
+<!-- TN32-GALLERY-END -->
+
 ## Experiment Index
 
 | No. | Experiment | Materi |

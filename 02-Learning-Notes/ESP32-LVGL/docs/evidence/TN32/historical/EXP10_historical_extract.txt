@@ -1,0 +1,53 @@
+Selected lines from historical user-provided terminal capture (29 Dec 2026). Original line numbers retained; unrelated/private lines omitted. Not a new test or complete raw log.
+Source: Teks yang ditempel (1)(20261229-020949).txt
+SHA256 (original capture): ebe4d3c8d7473d3800f36e935f53b988bb03c299626123a564f5a5002d848f52
+
+0129: RAM:   [=         ]   7.6% (used 24972 bytes from 327680 bytes)
+0130: Flash: [===       ]  25.3% (used 332197 bytes from 1310720 bytes)
+0136: =================================== [SUCCESS] Took 91.62 seconds ===================================
+0168: RAM:   [=         ]   7.6% (used 24972 bytes from 327680 bytes)
+0169: Flash: [===       ]  25.3% (used 332197 bytes from 1310720 bytes)
+0198: Hash of data verified.
+0206: Hash of data verified.
+0214: Hash of data verified.
+0234: Hash of data verified.
+0237: =================================== [SUCCESS] Took 37.74 seconds ===================================
+0254:  TOUCH MAPPING AND INTERACTIVE HMI
+0255:  Phase 02.4 / 02.5
+0257: [PASS] I2C initialization
+0258: Chip ID: 0xB7
+0259: Mapping: X = Raw Y
+0260:          Y = 239 - Raw X
+0267: [MODE] MAPPING
+0270: [STATUS] Read OK: 250 | Failed: 0 | Invalid: 0 | Button events: 0 | Heap: 332020 B | Largest: 110580 B
+0271: [STATUS] Read OK: 500 | Failed: 0 | Invalid: 0 | Button events: 0 | Heap: 332020 B | Largest: 110580 B
+0273: [MODE] BUTTON
+0274: [STATUS] Read OK: 744 | Failed: 0 | Invalid: 0 | Button events: 0 | Heap: 332020 B | Largest: 110580 B
+0275: [PRESS] Raw: (79,61) | Mapped: (61,160) | Read+map: 913 us
+0276: [BUTTON] ON
+0277: [RELEASE]
+0278: [STATUS] Read OK: 994 | Failed: 0 | Invalid: 0 | Button events: 1 | Heap: 332020 B | Largest: 110580 B
+0279: [PRESS] Raw: (58,255) | Mapped: (255,181) | Read+map: 901 us
+0280: [BUTTON] OFF
+0281: [RELEASE]
+0282: [PRESS] Raw: (79,78) | Mapped: (78,160) | Read+map: 905 us
+0283: [BUTTON] ON
+0284: [RELEASE]
+0285: [STATUS] Read OK: 1244 | Failed: 0 | Invalid: 0 | Button events: 3 | Heap: 332020 B | Largest: 110580 B
+0286: [STATUS] Read OK: 1494 | Failed: 0 | Invalid: 0 | Button events: 3 | Heap: 332020 B | Largest: 110580 B
+0287: [PRESS] Raw: (208,298) | Mapped: (298,31) | Read+map: 901 us
+0288: [BUTTON] Outside button area
+0289: [RELEASE]
+0290: [PRESS] Raw: (232,311) | Mapped: (311,7) | Read+map: 905 us
+0291: [BUTTON] Outside button area
+0292: [RELEASE]
+0293: [STATUS] Read OK: 1744 | Failed: 0 | Invalid: 0 | Button events: 3 | Heap: 332020 B | Largest: 110580 B
+0294: [PRESS] Raw: (75,251) | Mapped: (251,164) | Read+map: 901 us
+0295: [BUTTON] OFF
+0296: [RELEASE]
+0297: [STATUS] Read OK: 1994 | Failed: 0 | Invalid: 0 | Button events: 4 | Heap: 332020 B | Largest: 110580 B
+0298: [PRESS] Raw: (81,256) | Mapped: (256,158) | Read+map: 901 us
+0299: [BUTTON] OFF
+0300: [RELEASE]
+0301: [STATUS] Read OK: 2244 | Failed: 0 | Invalid: 0 | Button events: 5 | Heap: 332020 B | Largest: 110580 B
+0302: [STATUS] Read OK: 2494 | Failed: 0 | Invalid: 0 | Button events: 5 | Heap: 332020 B | Largest: 110580 B

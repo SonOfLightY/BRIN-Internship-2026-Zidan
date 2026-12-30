@@ -1,0 +1,3 @@
+# Retest evidence — 30 December 2026
+
+CSV tables are manual transcriptions of readable photo/screenshot content, not original serial logs. EXP08 scans 1–7 are counted once; upload success screen shows combined 128.71 s, not separated build/upload times. EXP09 28 touch samples include five preliminary samples; mapped columns are derived using EXP10 transform, not EXP09 serial output. Target labels describe the photographed manual touch, not calibrated ground truth. EXP10 three presses (ON, OFF, outside) produce two valid button events. No real SIM800L power switching. The earlier L-trail image supports qualitative mapping, not the timing of the retest. Historical captures remain separate.
