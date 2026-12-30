@@ -1,0 +1,358 @@
+Historical capture: Teks yang ditempel (1)(20261229-035647).txt
+Session: 29 Dec 2026; selected numbered lines, trailing whitespace normalized. No private raw log or local paths published.
+
+0006: RAM:   [===       ]  31.7% (used 103980 bytes from 327680 bytes)
+0007: Flash: [=====     ]  46.9% (used 615089 bytes from 1310720 bytes)
+0013: ============================= [SUCCESS] Took 268.83 seconds =============================
+0039: |-- TFT_eSPI @ 2.5.43
+0040: |-- lvgl @ 9.3.0
+0041: |-- Wire @ 4.0.0
+0042: [LVGL BUILD FIX] Excluding: lv_blend_helium.S
+0043: [LVGL BUILD FIX] Excluding: lv_blend_neon.S
+0048: RAM:   [===       ]  31.7% (used 103980 bytes from 327680 bytes)
+0049: Flash: [=====     ]  46.9% (used 615089 bytes from 1310720 bytes)
+0076: Wrote 23584 bytes (15191 compressed) at 0x00001000 in 1.6 seconds (118.1 kbit/s).
+0078: Hash of data verified.
+0084: Wrote 3072 bytes (146 compressed) at 0x00008000 in 0.1 seconds (396.4 kbit/s).
+0086: Hash of data verified.
+0092: Wrote 8192 bytes (47 compressed) at 0x0000e000 in 0.1 seconds (819.2 kbit/s).
+0094: Hash of data verified.
+0123: Wrote 621040 bytes (384235 compressed) at 0x00010000 in 34.9 seconds (142.5 kbit/s).
+0125: Hash of data verified.
+0128: ============================= [SUCCESS] Took 63.60 seconds =============================
+0145:  LVGL DATA VISUALIZATION
+0149: LVGL version: 9.3.0
+0150: Heap before initialization: 255524 B
+0151: [PASS] TFT initialization
+0152: [PASS] I2C initialization
+0153: Touch Chip ID: 0xB7
+0154: [PASS] LVGL initialized
+0155: [PASS] Display registered: 320 x 240
+0156: Draw buffer: 12800 bytes
+0157: [PASS] Touch input registered
+0158: [PASS] Signal arc created
+0159: [PASS] Signal chart created
+0160: [PASS] Chart history: 60 points
+0161: [PASS] Pause/resume registered
+0162: [PASS] Reset registered
+0163: [PASS] Telemetry interface created
+0164: [PASS] Telemetry timer: 1000 ms
+0165: Heap after initialization: 253080 B
+0167: [LVGL SYSTEM READY]
+0168: [SAMPLE] Time: 2904 ms | ID: 1 | Signal: 72% | History: 1/60 | State: GOOD SIGNAL | Update: 2676 us
+0169: [SAMPLE] Time: 3907 ms | ID: 2 | Signal: 80% | History: 2/60 | State: GOOD SIGNAL | Update: 2722 us
+0170: [SAMPLE] Time: 4907 ms | ID: 3 | Signal: 90% | History: 3/60 | State: GOOD SIGNAL | Update: 2727 us
+0171: [SAMPLE] Time: 5910 ms | ID: 4 | Signal: 100% | History: 4/60 | State: GOOD SIGNAL | Update: 2631 us
+0172: [SAMPLE] Time: 6910 ms | ID: 5 | Signal: 85% | History: 5/60 | State: GOOD SIGNAL | Update: 2661 us
+0173: [STATUS] Flushes: 42 | Pixels: 225040 | Last flush: 2482 us | Touch OK: 226 | Failed: 0 | Invalid: 0 | Heap: 253080 B | Min heap: 223336 B | Largest: 110580 B
+0174: [APP] Running: YES | Samples: 5 | History: 5/60 | Has sample: YES | Signal: 85% | Pause: 0 | Resume: 0 | Reset: 0
+0175: [LVGL MEM] Total: 63360 B | Free: 53140 B | Largest: 53140 B | Used: 17% | Fragmentation: 0% | Peak used: 11432 B
+0176: [SAMPLE] Time: 7912 ms | ID: 6 | Signal: 60% | History: 6/60 | State: GOOD SIGNAL | Update: 2846 us
+0177: [SAMPLE] Time: 8913 ms | ID: 7 | Signal: 59% | History: 7/60 | State: FAIR SIGNAL | Update: 2679 us
+0178: [SAMPLE] Time: 9914 ms | ID: 8 | Signal: 45% | History: 8/60 | State: FAIR SIGNAL | Update: 2688 us
+0179: [SAMPLE] Time: 10914 ms | ID: 9 | Signal: 30% | History: 9/60 | State: FAIR SIGNAL | Update: 2679 us
+0180: [SAMPLE] Time: 11914 ms | ID: 10 | Signal: 29% | History: 10/60 | State: WEAK SIGNAL | Update: 2699 us
+0181: [STATUS] Flushes: 71 | Pixels: 372868 | Last flush: 4478 us | Touch OK: 455 | Failed: 0 | Invalid: 0 | Heap: 253080 B | Min heap: 223336 B | Largest: 110580 B
+0182: [APP] Running: YES | Samples: 10 | History: 10/60 | Has sample: YES | Signal: 29% | Pause: 0 | Resume: 0 | Reset: 0
+0183: [LVGL MEM] Total: 63360 B | Free: 53140 B | Largest: 53140 B | Used: 17% | Fragmentation: 0% | Peak used: 11432 B
+0184: [SAMPLE] Time: 12916 ms | ID: 11 | Signal: 15% | History: 11/60 | State: WEAK SIGNAL | Update: 2807 us
+0185: [SAMPLE] Time: 13917 ms | ID: 12 | Signal: 0% | History: 12/60 | State: NO SIGNAL | Update: 2652 us
+0186: [SAMPLE] Time: 14918 ms | ID: 13 | Signal: 25% | History: 13/60 | State: WEAK SIGNAL | Update: 2712 us
+0187: [SAMPLE] Time: 15918 ms | ID: 14 | Signal: 45% | History: 14/60 | State: FAIR SIGNAL | Update: 2646 us
+0188: [SAMPLE] Time: 16920 ms | ID: 15 | Signal: 70% | History: 15/60 | State: GOOD SIGNAL | Update: 2720 us
+0189: [STATUS] Flushes: 99 | Pixels: 522008 | Last flush: 5658 us | Touch OK: 684 | Failed: 0 | Invalid: 0 | Heap: 253080 B | Min heap: 223336 B | Largest: 110580 B
+0190: [APP] Running: YES | Samples: 15 | History: 15/60 | Has sample: YES | Signal: 70% | Pause: 0 | Resume: 0 | Reset: 0
+0191: [LVGL MEM] Total: 63360 B | Free: 53140 B | Largest: 53140 B | Used: 17% | Fragmentation: 0% | Peak used: 11432 B
+0192: [SAMPLE] Time: 17924 ms | ID: 16 | Signal: 85% | History: 16/60 | State: GOOD SIGNAL | Update: 2824 us
+0193: [SAMPLE] Time: 18926 ms | ID: 17 | Signal: 72% | History: 17/60 | State: GOOD SIGNAL | Update: 2736 us
+0194: [SAMPLE] Time: 19929 ms | ID: 18 | Signal: 80% | History: 18/60 | State: GOOD SIGNAL | Update: 2700 us
+0195: [SAMPLE] Time: 20932 ms | ID: 19 | Signal: 90% | History: 19/60 | State: GOOD SIGNAL | Update: 2716 us
+0196: [SAMPLE] Time: 21934 ms | ID: 20 | Signal: 100% | History: 20/60 | State: GOOD SIGNAL | Update: 2635 us
+0197: [STATUS] Flushes: 129 | Pixels: 670920 | Last flush: 2487 us | Touch OK: 913 | Failed: 0 | Invalid: 0 | Heap: 253080 B | Min heap: 223336 B | Largest: 110580 B
+0198: [APP] Running: YES | Samples: 20 | History: 20/60 | Has sample: YES | Signal: 100% | Pause: 0 | Resume: 0 | Reset: 0
+0199: [LVGL MEM] Total: 63360 B | Free: 53140 B | Largest: 53140 B | Used: 17% | Fragmentation: 0% | Peak used: 11432 B
+0200: [SAMPLE] Time: 22935 ms | ID: 21 | Signal: 85% | History: 21/60 | State: GOOD SIGNAL | Update: 2781 us
+0201: [SAMPLE] Time: 23937 ms | ID: 22 | Signal: 60% | History: 22/60 | State: GOOD SIGNAL | Update: 2732 us
+0202: [SAMPLE] Time: 24941 ms | ID: 23 | Signal: 59% | History: 23/60 | State: FAIR SIGNAL | Update: 2708 us
+0203: [SAMPLE] Time: 25944 ms | ID: 24 | Signal: 45% | History: 24/60 | State: FAIR SIGNAL | Update: 2679 us
+0204: [SAMPLE] Time: 26945 ms | ID: 25 | Signal: 30% | History: 25/60 | State: FAIR SIGNAL | Update: 2680 us
+0205: [STATUS] Flushes: 157 | Pixels: 819108 | Last flush: 5657 us | Touch OK: 1141 | Failed: 0 | Invalid: 0 | Heap: 253080 B | Min heap: 223336 B | Largest: 110580 B
+0206: [APP] Running: YES | Samples: 25 | History: 25/60 | Has sample: YES | Signal: 30% | Pause: 0 | Resume: 0 | Reset: 0
+0207: [LVGL MEM] Total: 63360 B | Free: 53140 B | Largest: 53140 B | Used: 17% | Fragmentation: 0% | Peak used: 11432 B
+0208: [SAMPLE] Time: 27949 ms | ID: 26 | Signal: 29% | History: 26/60 | State: WEAK SIGNAL | Update: 2769 us
+0209: [SAMPLE] Time: 28951 ms | ID: 27 | Signal: 15% | History: 27/60 | State: WEAK SIGNAL | Update: 2703 us
+0210: [SAMPLE] Time: 29955 ms | ID: 28 | Signal: 0% | History: 28/60 | State: NO SIGNAL | Update: 2660 us
+0211: [SAMPLE] Time: 30958 ms | ID: 29 | Signal: 25% | History: 29/60 | State: WEAK SIGNAL | Update: 2709 us
+0212: [SAMPLE] Time: 31960 ms | ID: 30 | Signal: 45% | History: 30/60 | State: FAIR SIGNAL | Update: 2663 us
+0213: [STATUS] Flushes: 185 | Pixels: 968396 | Last flush: 2446 us | Touch OK: 1370 | Failed: 0 | Invalid: 0 | Heap: 253080 B | Min heap: 223336 B | Largest: 110580 B
+0214: [APP] Running: YES | Samples: 30 | History: 30/60 | Has sample: YES | Signal: 45% | Pause: 0 | Resume: 0 | Reset: 0
+0215: [LVGL MEM] Total: 63360 B | Free: 53140 B | Largest: 53140 B | Used: 17% | Fragmentation: 0% | Peak used: 11432 B
+0216: [SAMPLE] Time: 32962 ms | ID: 31 | Signal: 70% | History: 31/60 | State: GOOD SIGNAL | Update: 2845 us
+0217: [SAMPLE] Time: 33964 ms | ID: 32 | Signal: 85% | History: 32/60 | State: GOOD SIGNAL | Update: 2704 us
+0218: [SAMPLE] Time: 34968 ms | ID: 33 | Signal: 72% | History: 33/60 | State: GOOD SIGNAL | Update: 2752 us
+0219: [SAMPLE] Time: 35972 ms | ID: 34 | Signal: 80% | History: 34/60 | State: GOOD SIGNAL | Update: 2678 us
+0220: [SAMPLE] Time: 36972 ms | ID: 35 | Signal: 90% | History: 35/60 | State: GOOD SIGNAL | Update: 2744 us
+0221: [STATUS] Flushes: 214 | Pixels: 1117756 | Last flush: 2483 us | Touch OK: 1597 | Failed: 0 | Invalid: 0 | Heap: 253080 B | Min heap: 223336 B | Largest: 110580 B
+0222: [APP] Running: YES | Samples: 35 | History: 35/60 | Has sample: YES | Signal: 90% | Pause: 0 | Resume: 0 | Reset: 0
+0223: [LVGL MEM] Total: 63360 B | Free: 53140 B | Largest: 53140 B | Used: 17% | Fragmentation: 0% | Peak used: 11432 B
+0224: [SAMPLE] Time: 37973 ms | ID: 36 | Signal: 100% | History: 36/60 | State: GOOD SIGNAL | Update: 2762 us
+0225: [SAMPLE] Time: 38973 ms | ID: 37 | Signal: 85% | History: 37/60 | State: GOOD SIGNAL | Update: 2669 us
+0226: [SAMPLE] Time: 39977 ms | ID: 38 | Signal: 60% | History: 38/60 | State: GOOD SIGNAL | Update: 2727 us
+0227: [SAMPLE] Time: 40978 ms | ID: 39 | Signal: 59% | History: 39/60 | State: FAIR SIGNAL | Update: 2696 us
+0228: [SAMPLE] Time: 41982 ms | ID: 40 | Signal: 45% | History: 40/60 | State: FAIR SIGNAL | Update: 2696 us
+0229: [STATUS] Flushes: 243 | Pixels: 1266474 | Last flush: 5655 us | Touch OK: 1823 | Failed: 0 | Invalid: 0 | Heap: 253080 B | Min heap: 223336 B | Largest: 110580 B
+0230: [APP] Running: YES | Samples: 40 | History: 40/60 | Has sample: YES | Signal: 45% | Pause: 0 | Resume: 0 | Reset: 0
+0231: [LVGL MEM] Total: 63360 B | Free: 53140 B | Largest: 53140 B | Used: 17% | Fragmentation: 0% | Peak used: 11432 B
+0232: [SAMPLE] Time: 42983 ms | ID: 41 | Signal: 30% | History: 41/60 | State: FAIR SIGNAL | Update: 2793 us
+0233: [SAMPLE] Time: 43986 ms | ID: 42 | Signal: 29% | History: 42/60 | State: WEAK SIGNAL | Update: 2658 us
+0234: [SAMPLE] Time: 44990 ms | ID: 43 | Signal: 15% | History: 43/60 | State: WEAK SIGNAL | Update: 2712 us
+0235: [SAMPLE] Time: 45990 ms | ID: 44 | Signal: 0% | History: 44/60 | State: NO SIGNAL | Update: 2680 us
+0236: [SAMPLE] Time: 46994 ms | ID: 45 | Signal: 25% | History: 45/60 | State: WEAK SIGNAL | Update: 2720 us
+0237: [STATUS] Flushes: 270 | Pixels: 1415352 | Last flush: 5647 us | Touch OK: 2050 | Failed: 0 | Invalid: 0 | Heap: 253080 B | Min heap: 223336 B | Largest: 110580 B
+0238: [APP] Running: YES | Samples: 45 | History: 45/60 | Has sample: YES | Signal: 25% | Pause: 0 | Resume: 0 | Reset: 0
+0239: [LVGL MEM] Total: 63360 B | Free: 53140 B | Largest: 53140 B | Used: 17% | Fragmentation: 0% | Peak used: 11432 B
+0240: [SAMPLE] Time: 47997 ms | ID: 46 | Signal: 45% | History: 46/60 | State: FAIR SIGNAL | Update: 2749 us
+0241: [SAMPLE] Time: 48999 ms | ID: 47 | Signal: 70% | History: 47/60 | State: GOOD SIGNAL | Update: 2716 us
+0242: [SAMPLE] Time: 50003 ms | ID: 48 | Signal: 85% | History: 48/60 | State: GOOD SIGNAL | Update: 2692 us
+0243: [SAMPLE] Time: 51004 ms | ID: 49 | Signal: 72% | History: 49/60 | State: GOOD SIGNAL | Update: 2744 us
+0244: [SAMPLE] Time: 52005 ms | ID: 50 | Signal: 80% | History: 50/60 | State: GOOD SIGNAL | Update: 2700 us
+0245: [STATUS] Flushes: 299 | Pixels: 1564856 | Last flush: 2487 us | Touch OK: 2275 | Failed: 0 | Invalid: 0 | Heap: 253080 B | Min heap: 223336 B | Largest: 110580 B
+0246: [APP] Running: YES | Samples: 50 | History: 50/60 | Has sample: YES | Signal: 80% | Pause: 0 | Resume: 0 | Reset: 0
+0247: [LVGL MEM] Total: 63360 B | Free: 53140 B | Largest: 53140 B | Used: 17% | Fragmentation: 0% | Peak used: 11432 B
+0248: [SAMPLE] Time: 53008 ms | ID: 51 | Signal: 90% | History: 51/60 | State: GOOD SIGNAL | Update: 2874 us
+0249: [SAMPLE] Time: 54010 ms | ID: 52 | Signal: 100% | History: 52/60 | State: GOOD SIGNAL | Update: 2649 us
+0250: [SAMPLE] Time: 55011 ms | ID: 53 | Signal: 85% | History: 53/60 | State: GOOD SIGNAL | Update: 2665 us
+0251: [SAMPLE] Time: 56011 ms | ID: 54 | Signal: 60% | History: 54/60 | State: GOOD SIGNAL | Update: 2771 us
+0252: [SAMPLE] Time: 57012 ms | ID: 55 | Signal: 59% | History: 55/60 | State: FAIR SIGNAL | Update: 2695 us
+0253: [STATUS] Flushes: 329 | Pixels: 1714008 | Last flush: 2480 us | Touch OK: 2499 | Failed: 0 | Invalid: 0 | Heap: 253080 B | Min heap: 223336 B | Largest: 110580 B
+0254: [APP] Running: YES | Samples: 55 | History: 55/60 | Has sample: YES | Signal: 59% | Pause: 0 | Resume: 0 | Reset: 0
+0255: [LVGL MEM] Total: 63360 B | Free: 53140 B | Largest: 53140 B | Used: 17% | Fragmentation: 0% | Peak used: 11432 B
+0256: [SAMPLE] Time: 58016 ms | ID: 56 | Signal: 45% | History: 56/60 | State: FAIR SIGNAL | Update: 2802 us
+0257: [SAMPLE] Time: 59016 ms | ID: 57 | Signal: 30% | History: 57/60 | State: FAIR SIGNAL | Update: 2664 us
+0258: [SAMPLE] Time: 60020 ms | ID: 58 | Signal: 29% | History: 58/60 | State: WEAK SIGNAL | Update: 2641 us
+0259: [SAMPLE] Time: 61022 ms | ID: 59 | Signal: 15% | History: 59/60 | State: WEAK SIGNAL | Update: 2707 us
+0260: [SAMPLE] Time: 62023 ms | ID: 60 | Signal: 0% | History: 60/60 | State: NO SIGNAL | Update: 2684 us
+0261: [STATUS] Flushes: 356 | Pixels: 1862288 | Last flush: 2450 us | Touch OK: 2724 | Failed: 0 | Invalid: 0 | Heap: 253080 B | Min heap: 223336 B | Largest: 110580 B
+0262: [APP] Running: YES | Samples: 60 | History: 60/60 | Has sample: YES | Signal: 0% | Pause: 0 | Resume: 0 | Reset: 0
+0263: [LVGL MEM] Total: 63360 B | Free: 53140 B | Largest: 53140 B | Used: 17% | Fragmentation: 0% | Peak used: 11432 B
+0264: [SAMPLE] Time: 63026 ms | ID: 61 | Signal: 25% | History: 60/60 | State: WEAK SIGNAL | Update: 2849 us
+0265: [SAMPLE] Time: 64027 ms | ID: 62 | Signal: 45% | History: 60/60 | State: FAIR SIGNAL | Update: 2650 us
+0266: [CONTROL] PAUSE | Event: 1 | Samples: 62
+0267: [STATUS] Flushes: 371 | Pixels: 1941598 | Last flush: 5659 us | Touch OK: 2955 | Failed: 0 | Invalid: 0 | Heap: 253080 B | Min heap: 223336 B | Largest: 110580 B
+0268: [APP] Running: NO | Samples: 62 | History: 60/60 | Has sample: YES | Signal: 45% | Pause: 1 | Resume: 0 | Reset: 0
+0269: [LVGL MEM] Total: 63360 B | Free: 53140 B | Largest: 53140 B | Used: 17% | Fragmentation: 0% | Peak used: 11432 B
+0270: [STATUS] Flushes: 371 | Pixels: 1941598 | Last flush: 5659 us | Touch OK: 3192 | Failed: 0 | Invalid: 0 | Heap: 253080 B | Min heap: 223336 B | Largest: 110580 B
+0271: [APP] Running: NO | Samples: 62 | History: 60/60 | Has sample: YES | Signal: 45% | Pause: 1 | Resume: 0 | Reset: 0
+0272: [LVGL MEM] Total: 63360 B | Free: 53140 B | Largest: 53140 B | Used: 17% | Fragmentation: 0% | Peak used: 11432 B
+0273: [STATUS] Flushes: 371 | Pixels: 1941598 | Last flush: 5659 us | Touch OK: 3429 | Failed: 0 | Invalid: 0 | Heap: 253080 B | Min heap: 223336 B | Largest: 110580 B
+0274: [APP] Running: NO | Samples: 62 | History: 60/60 | Has sample: YES | Signal: 45% | Pause: 1 | Resume: 0 | Reset: 0
+0275: [LVGL MEM] Total: 63360 B | Free: 53140 B | Largest: 53140 B | Used: 17% | Fragmentation: 0% | Peak used: 11432 B
+0276: [STATUS] Flushes: 371 | Pixels: 1941598 | Last flush: 5659 us | Touch OK: 3666 | Failed: 0 | Invalid: 0 | Heap: 253080 B | Min heap: 223336 B | Largest: 110580 B
+0277: [APP] Running: NO | Samples: 62 | History: 60/60 | Has sample: YES | Signal: 45% | Pause: 1 | Resume: 0 | Reset: 0
+0278: [LVGL MEM] Total: 63360 B | Free: 53140 B | Largest: 53140 B | Used: 17% | Fragmentation: 0% | Peak used: 11432 B
+0279: [STATUS] Flushes: 371 | Pixels: 1941598 | Last flush: 5659 us | Touch OK: 3903 | Failed: 0 | Invalid: 0 | Heap: 253080 B | Min heap: 223336 B | Largest: 110580 B
+0280: [APP] Running: NO | Samples: 62 | History: 60/60 | Has sample: YES | Signal: 45% | Pause: 1 | Resume: 0 | Reset: 0
+0281: [LVGL MEM] Total: 63360 B | Free: 53140 B | Largest: 53140 B | Used: 17% | Fragmentation: 0% | Peak used: 11432 B
+0282: [CONTROL] RESUME | Event: 1 | Samples: 62
+0283: [STATUS] Flushes: 375 | Pixels: 1961160 | Last flush: 3975 us | Touch OK: 4139 | Failed: 0 | Invalid: 0 | Heap: 253080 B | Min heap: 223336 B | Largest: 110580 B
+0284: [APP] Running: YES | Samples: 62 | History: 60/60 | Has sample: YES | Signal: 45% | Pause: 1 | Resume: 1 | Reset: 0
+0285: [LVGL MEM] Total: 63360 B | Free: 53140 B | Largest: 53140 B | Used: 17% | Fragmentation: 0% | Peak used: 11432 B
+0286: [SAMPLE] Time: 92145 ms | ID: 63 | Signal: 70% | History: 60/60 | State: GOOD SIGNAL | Update: 2876 us
+0287: [SAMPLE] Time: 93145 ms | ID: 64 | Signal: 85% | History: 60/60 | State: GOOD SIGNAL | Update: 2731 us
+0288: [SAMPLE] Time: 94147 ms | ID: 65 | Signal: 72% | History: 60/60 | State: GOOD SIGNAL | Update: 2739 us
+0289: [SAMPLE] Time: 95149 ms | ID: 66 | Signal: 80% | History: 60/60 | State: GOOD SIGNAL | Update: 2704 us
+0290: [SAMPLE] Time: 96152 ms | ID: 67 | Signal: 90% | History: 60/60 | State: GOOD SIGNAL | Update: 2808 us
+0291: [STATUS] Flushes: 404 | Pixels: 2110664 | Last flush: 2482 us | Touch OK: 4362 | Failed: 0 | Invalid: 0 | Heap: 253080 B | Min heap: 223336 B | Largest: 110580 B
+0292: [APP] Running: YES | Samples: 67 | History: 60/60 | Has sample: YES | Signal: 90% | Pause: 1 | Resume: 1 | Reset: 0
+0293: [LVGL MEM] Total: 63360 B | Free: 53140 B | Largest: 53140 B | Used: 17% | Fragmentation: 0% | Peak used: 11432 B
+0294: [SAMPLE] Time: 97152 ms | ID: 68 | Signal: 100% | History: 60/60 | State: GOOD SIGNAL | Update: 2783 us
+0295: [CONTROL] PAUSE | Event: 2 | Samples: 68
+0296: [STATUS] Flushes: 415 | Pixels: 2160596 | Last flush: 2478 us | Touch OK: 4596 | Failed: 0 | Invalid: 0 | Heap: 253080 B | Min heap: 223336 B | Largest: 110580 B
+0297: [APP] Running: NO | Samples: 68 | History: 60/60 | Has sample: YES | Signal: 100% | Pause: 2 | Resume: 1 | Reset: 0
+0298: [LVGL MEM] Total: 63360 B | Free: 53140 B | Largest: 53140 B | Used: 17% | Fragmentation: 0% | Peak used: 11432 B
+0299: [CONTROL] RESET | Event: 1 | Samples: 0 | Running: NO
+0300: [STATUS] Flushes: 423 | Pixels: 2198128 | Last flush: 1622 us | Touch OK: 4831 | Failed: 0 | Invalid: 0 | Heap: 253080 B | Min heap: 223336 B | Largest: 110580 B
+0301: [APP] Running: NO | Samples: 0 | History: 0/60 | Has sample: NO | Signal: 0% | Pause: 2 | Resume: 1 | Reset: 1
+0302: [LVGL MEM] Total: 63360 B | Free: 53140 B | Largest: 53140 B | Used: 17% | Fragmentation: 0% | Peak used: 11432 B
+0303: [STATUS] Flushes: 423 | Pixels: 2198128 | Last flush: 1622 us | Touch OK: 5068 | Failed: 0 | Invalid: 0 | Heap: 253080 B | Min heap: 223336 B | Largest: 110580 B
+0304: [APP] Running: NO | Samples: 0 | History: 0/60 | Has sample: NO | Signal: 0% | Pause: 2 | Resume: 1 | Reset: 1
+0305: [LVGL MEM] Total: 63360 B | Free: 53140 B | Largest: 53140 B | Used: 17% | Fragmentation: 0% | Peak used: 11432 B
+0306: [STATUS] Flushes: 423 | Pixels: 2198128 | Last flush: 1622 us | Touch OK: 5305 | Failed: 0 | Invalid: 0 | Heap: 253080 B | Min heap: 223336 B | Largest: 110580 B
+0307: [APP] Running: NO | Samples: 0 | History: 0/60 | Has sample: NO | Signal: 0% | Pause: 2 | Resume: 1 | Reset: 1
+0308: [LVGL MEM] Total: 63360 B | Free: 53140 B | Largest: 53140 B | Used: 17% | Fragmentation: 0% | Peak used: 11432 B
+0309: [CONTROL] RESUME | Event: 2 | Samples: 0
+0310: [SAMPLE] Time: 119423 ms | ID: 1 | Signal: 72% | History: 1/60 | State: GOOD SIGNAL | Update: 2625 us
+0311: [SAMPLE] Time: 120426 ms | ID: 2 | Signal: 80% | History: 2/60 | State: GOOD SIGNAL | Update: 2743 us
+0312: [SAMPLE] Time: 121426 ms | ID: 3 | Signal: 90% | History: 3/60 | State: GOOD SIGNAL | Update: 2716 us
+0313: [STATUS] Flushes: 446 | Pixels: 2301004 | Last flush: 2487 us | Touch OK: 5536 | Failed: 0 | Invalid: 0 | Heap: 253080 B | Min heap: 223336 B | Largest: 110580 B
+0314: [APP] Running: YES | Samples: 3 | History: 3/60 | Has sample: YES | Signal: 90% | Pause: 2 | Resume: 2 | Reset: 1
+0315: [LVGL MEM] Total: 63360 B | Free: 53140 B | Largest: 53140 B | Used: 17% | Fragmentation: 0% | Peak used: 11476 B
+0316: [SAMPLE] Time: 122427 ms | ID: 4 | Signal: 100% | History: 4/60 | State: GOOD SIGNAL | Update: 2775 us
+0317: [SAMPLE] Time: 123427 ms | ID: 5 | Signal: 85% | History: 5/60 | State: GOOD SIGNAL | Update: 2633 us
+0318: [SAMPLE] Time: 124427 ms | ID: 6 | Signal: 60% | History: 6/60 | State: GOOD SIGNAL | Update: 2732 us
+0319: [SAMPLE] Time: 125428 ms | ID: 7 | Signal: 59% | History: 7/60 | State: FAIR SIGNAL | Update: 2663 us
+0320: [SAMPLE] Time: 126429 ms | ID: 8 | Signal: 45% | History: 8/60 | State: FAIR SIGNAL | Update: 2688 us
+0321: [STATUS] Flushes: 476 | Pixels: 2448884 | Last flush: 2191 us | Touch OK: 5765 | Failed: 0 | Invalid: 0 | Heap: 253080 B | Min heap: 223336 B | Largest: 110580 B
+0322: [APP] Running: YES | Samples: 8 | History: 8/60 | Has sample: YES | Signal: 45% | Pause: 2 | Resume: 2 | Reset: 1
+0323: [LVGL MEM] Total: 63360 B | Free: 53140 B | Largest: 53140 B | Used: 17% | Fragmentation: 0% | Peak used: 11476 B
+0324: [SAMPLE] Time: 127433 ms | ID: 9 | Signal: 30% | History: 9/60 | State: FAIR SIGNAL | Update: 2789 us
+0325: [SAMPLE] Time: 128436 ms | ID: 10 | Signal: 29% | History: 10/60 | State: WEAK SIGNAL | Update: 2712 us
+0326: [SAMPLE] Time: 129436 ms | ID: 11 | Signal: 15% | History: 11/60 | State: WEAK SIGNAL | Update: 2712 us
+0327: [SAMPLE] Time: 130437 ms | ID: 12 | Signal: 0% | History: 12/60 | State: NO SIGNAL | Update: 2648 us
+0328: [SAMPLE] Time: 131438 ms | ID: 13 | Signal: 25% | History: 13/60 | State: WEAK SIGNAL | Update: 2704 us
+0329: [STATUS] Flushes: 504 | Pixels: 2597500 | Last flush: 5654 us | Touch OK: 5994 | Failed: 0 | Invalid: 0 | Heap: 253080 B | Min heap: 223336 B | Largest: 110580 B
+0330: [APP] Running: YES | Samples: 13 | History: 13/60 | Has sample: YES | Signal: 25% | Pause: 2 | Resume: 2 | Reset: 1
+0331: [LVGL MEM] Total: 63360 B | Free: 53140 B | Largest: 53140 B | Used: 17% | Fragmentation: 0% | Peak used: 11476 B
+0332: [SAMPLE] Time: 132442 ms | ID: 14 | Signal: 45% | History: 14/60 | State: FAIR SIGNAL | Update: 2789 us
+0333: [SAMPLE] Time: 133444 ms | ID: 15 | Signal: 70% | History: 15/60 | State: GOOD SIGNAL | Update: 2704 us
+0334: [SAMPLE] Time: 134445 ms | ID: 16 | Signal: 85% | History: 16/60 | State: GOOD SIGNAL | Update: 2723 us
+0335: [SAMPLE] Time: 135447 ms | ID: 17 | Signal: 72% | History: 17/60 | State: GOOD SIGNAL | Update: 2723 us
+0336: [SAMPLE] Time: 136450 ms | ID: 18 | Signal: 80% | History: 18/60 | State: GOOD SIGNAL | Update: 2696 us
+0337: [STATUS] Flushes: 533 | Pixels: 2746572 | Last flush: 2487 us | Touch OK: 6222 | Failed: 0 | Invalid: 0 | Heap: 253080 B | Min heap: 223336 B | Largest: 110580 B
+0338: [APP] Running: YES | Samples: 18 | History: 18/60 | Has sample: YES | Signal: 80% | Pause: 2 | Resume: 2 | Reset: 1
+0339: [LVGL MEM] Total: 63360 B | Free: 53140 B | Largest: 53140 B | Used: 17% | Fragmentation: 0% | Peak used: 11476 B
+0340: [SAMPLE] Time: 137452 ms | ID: 19 | Signal: 90% | History: 19/60 | State: GOOD SIGNAL | Update: 2855 us
+0341: [SAMPLE] Time: 138452 ms | ID: 20 | Signal: 100% | History: 20/60 | State: GOOD SIGNAL | Update: 2651 us
+0342: [SAMPLE] Time: 139455 ms | ID: 21 | Signal: 85% | History: 21/60 | State: GOOD SIGNAL | Update: 2658 us
+0343: [SAMPLE] Time: 140458 ms | ID: 22 | Signal: 60% | History: 22/60 | State: GOOD SIGNAL | Update: 2732 us
+0344: [SAMPLE] Time: 141462 ms | ID: 23 | Signal: 59% | History: 23/60 | State: FAIR SIGNAL | Update: 2683 us
+0345: [STATUS] Flushes: 563 | Pixels: 2895652 | Last flush: 2476 us | Touch OK: 6450 | Failed: 0 | Invalid: 0 | Heap: 253080 B | Min heap: 223336 B | Largest: 110580 B
+0346: [APP] Running: YES | Samples: 23 | History: 23/60 | Has sample: YES | Signal: 59% | Pause: 2 | Resume: 2 | Reset: 1
+0347: [LVGL MEM] Total: 63360 B | Free: 53140 B | Largest: 53140 B | Used: 17% | Fragmentation: 0% | Peak used: 11476 B
+0348: [SAMPLE] Time: 142464 ms | ID: 24 | Signal: 45% | History: 24/60 | State: FAIR SIGNAL | Update: 2813 us
+0349: [SAMPLE] Time: 143465 ms | ID: 25 | Signal: 30% | History: 25/60 | State: FAIR SIGNAL | Update: 2654 us
+0350: [SAMPLE] Time: 144466 ms | ID: 26 | Signal: 29% | History: 26/60 | State: WEAK SIGNAL | Update: 2668 us
+0351: [SAMPLE] Time: 145468 ms | ID: 27 | Signal: 15% | History: 27/60 | State: WEAK SIGNAL | Update: 2695 us
+0352: [SAMPLE] Time: 146472 ms | ID: 28 | Signal: 0% | History: 28/60 | State: NO SIGNAL | Update: 2668 us
+0353: [STATUS] Flushes: 590 | Pixels: 3043908 | Last flush: 2447 us | Touch OK: 6678 | Failed: 0 | Invalid: 0 | Heap: 253080 B | Min heap: 223336 B | Largest: 110580 B
+0354: [APP] Running: YES | Samples: 28 | History: 28/60 | Has sample: YES | Signal: 0% | Pause: 2 | Resume: 2 | Reset: 1
+0355: [LVGL MEM] Total: 63360 B | Free: 53140 B | Largest: 53140 B | Used: 17% | Fragmentation: 0% | Peak used: 11476 B
+0356: [SAMPLE] Time: 147473 ms | ID: 29 | Signal: 25% | History: 29/60 | State: WEAK SIGNAL | Update: 2809 us
+0357: [SAMPLE] Time: 148475 ms | ID: 30 | Signal: 45% | History: 30/60 | State: FAIR SIGNAL | Update: 2671 us
+0358: [SAMPLE] Time: 149479 ms | ID: 31 | Signal: 70% | History: 31/60 | State: GOOD SIGNAL | Update: 2692 us
+0359: [SAMPLE] Time: 150482 ms | ID: 32 | Signal: 85% | History: 32/60 | State: GOOD SIGNAL | Update: 2715 us
+0360: [SAMPLE] Time: 151486 ms | ID: 33 | Signal: 72% | History: 33/60 | State: GOOD SIGNAL | Update: 2720 us
+0361: [STATUS] Flushes: 618 | Pixels: 3193336 | Last flush: 2482 us | Touch OK: 6906 | Failed: 0 | Invalid: 0 | Heap: 253080 B | Min heap: 223336 B | Largest: 110580 B
+0362: [APP] Running: YES | Samples: 33 | History: 33/60 | Has sample: YES | Signal: 72% | Pause: 2 | Resume: 2 | Reset: 1
+0363: [LVGL MEM] Total: 63360 B | Free: 53140 B | Largest: 53140 B | Used: 17% | Fragmentation: 0% | Peak used: 11476 B
+0364: [SAMPLE] Time: 152489 ms | ID: 34 | Signal: 80% | History: 34/60 | State: GOOD SIGNAL | Update: 2829 us
+0365: [SAMPLE] Time: 153489 ms | ID: 35 | Signal: 90% | History: 35/60 | State: GOOD SIGNAL | Update: 2720 us
+0366: [SAMPLE] Time: 154492 ms | ID: 36 | Signal: 100% | History: 36/60 | State: GOOD SIGNAL | Update: 2669 us
+0367: [SAMPLE] Time: 155492 ms | ID: 37 | Signal: 85% | History: 37/60 | State: GOOD SIGNAL | Update: 2653 us
+0368: [SAMPLE] Time: 156496 ms | ID: 38 | Signal: 60% | History: 38/60 | State: GOOD SIGNAL | Update: 2736 us
+0369: [STATUS] Flushes: 648 | Pixels: 3342536 | Last flush: 2489 us | Touch OK: 7132 | Failed: 0 | Invalid: 0 | Heap: 253080 B | Min heap: 223336 B | Largest: 110580 B
+0370: [APP] Running: YES | Samples: 38 | History: 38/60 | Has sample: YES | Signal: 60% | Pause: 2 | Resume: 2 | Reset: 1
+0371: [LVGL MEM] Total: 63360 B | Free: 53140 B | Largest: 53140 B | Used: 17% | Fragmentation: 0% | Peak used: 11476 B
+0372: [SAMPLE] Time: 157501 ms | ID: 39 | Signal: 59% | History: 39/60 | State: FAIR SIGNAL | Update: 2794 us
+0373: [SAMPLE] Time: 158505 ms | ID: 40 | Signal: 45% | History: 40/60 | State: FAIR SIGNAL | Update: 2712 us
+0374: [SAMPLE] Time: 159508 ms | ID: 41 | Signal: 30% | History: 41/60 | State: FAIR SIGNAL | Update: 2642 us
+0375: [SAMPLE] Time: 160511 ms | ID: 42 | Signal: 29% | History: 42/60 | State: WEAK SIGNAL | Update: 2658 us
+0376: [SAMPLE] Time: 161515 ms | ID: 43 | Signal: 15% | History: 43/60 | State: WEAK SIGNAL | Update: 2690 us
+0377: [STATUS] Flushes: 675 | Pixels: 3490840 | Last flush: 2452 us | Touch OK: 7359 | Failed: 0 | Invalid: 0 | Heap: 253080 B | Min heap: 223336 B | Largest: 110580 B
+0378: [APP] Running: YES | Samples: 43 | History: 43/60 | Has sample: YES | Signal: 15% | Pause: 2 | Resume: 2 | Reset: 1
+0379: [LVGL MEM] Total: 63360 B | Free: 53140 B | Largest: 53140 B | Used: 17% | Fragmentation: 0% | Peak used: 11476 B
+0380: [SAMPLE] Time: 162518 ms | ID: 44 | Signal: 0% | History: 44/60 | State: NO SIGNAL | Update: 2817 us
+0381: [SAMPLE] Time: 163518 ms | ID: 45 | Signal: 25% | History: 45/60 | State: WEAK SIGNAL | Update: 2701 us
+0382: [SAMPLE] Time: 164522 ms | ID: 46 | Signal: 45% | History: 46/60 | State: FAIR SIGNAL | Update: 2670 us
+0383: [SAMPLE] Time: 165524 ms | ID: 47 | Signal: 70% | History: 47/60 | State: GOOD SIGNAL | Update: 2696 us
+0384: [SAMPLE] Time: 166528 ms | ID: 48 | Signal: 85% | History: 48/60 | State: GOOD SIGNAL | Update: 2731 us
+0385: [STATUS] Flushes: 703 | Pixels: 3640364 | Last flush: 2488 us | Touch OK: 7585 | Failed: 0 | Invalid: 0 | Heap: 253080 B | Min heap: 223336 B | Largest: 110580 B
+0386: [APP] Running: YES | Samples: 48 | History: 48/60 | Has sample: YES | Signal: 85% | Pause: 2 | Resume: 2 | Reset: 1
+0387: [LVGL MEM] Total: 63360 B | Free: 53140 B | Largest: 53140 B | Used: 17% | Fragmentation: 0% | Peak used: 11476 B
+0388: [SAMPLE] Time: 167528 ms | ID: 49 | Signal: 72% | History: 49/60 | State: GOOD SIGNAL | Update: 2842 us
+0389: [SAMPLE] Time: 168529 ms | ID: 50 | Signal: 80% | History: 50/60 | State: GOOD SIGNAL | Update: 2712 us
+0390: [SAMPLE] Time: 169530 ms | ID: 51 | Signal: 90% | History: 51/60 | State: GOOD SIGNAL | Update: 2716 us
+0391: [SAMPLE] Time: 170530 ms | ID: 52 | Signal: 100% | History: 52/60 | State: GOOD SIGNAL | Update: 2651 us
+0392: [SAMPLE] Time: 171531 ms | ID: 53 | Signal: 85% | History: 53/60 | State: GOOD SIGNAL | Update: 2650 us
+0393: [STATUS] Flushes: 733 | Pixels: 3789588 | Last flush: 2482 us | Touch OK: 7809 | Failed: 0 | Invalid: 0 | Heap: 253080 B | Min heap: 223336 B | Largest: 110580 B
+0394: [APP] Running: YES | Samples: 53 | History: 53/60 | Has sample: YES | Signal: 85% | Pause: 2 | Resume: 2 | Reset: 1
+0395: [LVGL MEM] Total: 63360 B | Free: 53140 B | Largest: 53140 B | Used: 17% | Fragmentation: 0% | Peak used: 11476 B
+0396: [SAMPLE] Time: 172535 ms | ID: 54 | Signal: 60% | History: 54/60 | State: GOOD SIGNAL | Update: 2898 us
+0397: [SAMPLE] Time: 173536 ms | ID: 55 | Signal: 59% | History: 55/60 | State: FAIR SIGNAL | Update: 2700 us
+0398: [SAMPLE] Time: 174538 ms | ID: 56 | Signal: 45% | History: 56/60 | State: FAIR SIGNAL | Update: 2696 us
+0399: [SAMPLE] Time: 175542 ms | ID: 57 | Signal: 30% | History: 57/60 | State: FAIR SIGNAL | Update: 2670 us
+0400: [SAMPLE] Time: 176542 ms | ID: 58 | Signal: 29% | History: 58/60 | State: WEAK SIGNAL | Update: 2680 us
+0401: [STATUS] Flushes: 760 | Pixels: 3937940 | Last flush: 5666 us | Touch OK: 8033 | Failed: 0 | Invalid: 0 | Heap: 253080 B | Min heap: 223336 B | Largest: 110580 B
+0402: [APP] Running: YES | Samples: 58 | History: 58/60 | Has sample: YES | Signal: 29% | Pause: 2 | Resume: 2 | Reset: 1
+0403: [LVGL MEM] Total: 63360 B | Free: 53140 B | Largest: 53140 B | Used: 17% | Fragmentation: 0% | Peak used: 11476 B
+0404: [SAMPLE] Time: 177545 ms | ID: 59 | Signal: 15% | History: 59/60 | State: WEAK SIGNAL | Update: 2805 us
+0405: [SAMPLE] Time: 178547 ms | ID: 60 | Signal: 0% | History: 60/60 | State: NO SIGNAL | Update: 2688 us
+0406: [SAMPLE] Time: 179548 ms | ID: 61 | Signal: 25% | History: 60/60 | State: WEAK SIGNAL | Update: 2720 us
+0407: [SAMPLE] Time: 180549 ms | ID: 62 | Signal: 45% | History: 60/60 | State: FAIR SIGNAL | Update: 2660 us
+0408: [SAMPLE] Time: 181551 ms | ID: 63 | Signal: 70% | History: 60/60 | State: GOOD SIGNAL | Update: 2712 us
+0409: [STATUS] Flushes: 788 | Pixels: 4087344 | Last flush: 5657 us | Touch OK: 8257 | Failed: 0 | Invalid: 0 | Heap: 253080 B | Min heap: 223336 B | Largest: 110580 B
+0410: [APP] Running: YES | Samples: 63 | History: 60/60 | Has sample: YES | Signal: 70% | Pause: 2 | Resume: 2 | Reset: 1
+0411: [LVGL MEM] Total: 63360 B | Free: 53140 B | Largest: 53140 B | Used: 17% | Fragmentation: 0% | Peak used: 11476 B
+0412: [SAMPLE] Time: 182555 ms | ID: 64 | Signal: 85% | History: 60/60 | State: GOOD SIGNAL | Update: 2846 us
+0413: [SAMPLE] Time: 183556 ms | ID: 65 | Signal: 72% | History: 60/60 | State: GOOD SIGNAL | Update: 2744 us
+0414: [SAMPLE] Time: 184558 ms | ID: 66 | Signal: 80% | History: 60/60 | State: GOOD SIGNAL | Update: 2712 us
+0415: [SAMPLE] Time: 185560 ms | ID: 67 | Signal: 90% | History: 60/60 | State: GOOD SIGNAL | Update: 2724 us
+0416: [SAMPLE] Time: 186562 ms | ID: 68 | Signal: 100% | History: 60/60 | State: GOOD SIGNAL | Update: 2657 us
+0417: [STATUS] Flushes: 818 | Pixels: 4236664 | Last flush: 2486 us | Touch OK: 8481 | Failed: 0 | Invalid: 0 | Heap: 253080 B | Min heap: 223336 B | Largest: 110580 B
+0418: [APP] Running: YES | Samples: 68 | History: 60/60 | Has sample: YES | Signal: 100% | Pause: 2 | Resume: 2 | Reset: 1
+0419: [LVGL MEM] Total: 63360 B | Free: 53140 B | Largest: 53140 B | Used: 17% | Fragmentation: 0% | Peak used: 11476 B
+0420: [SAMPLE] Time: 187563 ms | ID: 69 | Signal: 85% | History: 60/60 | State: GOOD SIGNAL | Update: 2776 us
+0421: [SAMPLE] Time: 188564 ms | ID: 70 | Signal: 60% | History: 60/60 | State: GOOD SIGNAL | Update: 2787 us
+0422: [SAMPLE] Time: 189566 ms | ID: 71 | Signal: 59% | History: 60/60 | State: FAIR SIGNAL | Update: 2683 us
+0423: [SAMPLE] Time: 190569 ms | ID: 72 | Signal: 45% | History: 60/60 | State: FAIR SIGNAL | Update: 2704 us
+0424: [SAMPLE] Time: 191569 ms | ID: 73 | Signal: 30% | History: 60/60 | State: FAIR SIGNAL | Update: 2642 us
+0425: [STATUS] Flushes: 846 | Pixels: 4384948 | Last flush: 5661 us | Touch OK: 8705 | Failed: 0 | Invalid: 0 | Heap: 253080 B | Min heap: 223336 B | Largest: 110580 B
+0426: [APP] Running: YES | Samples: 73 | History: 60/60 | Has sample: YES | Signal: 30% | Pause: 2 | Resume: 2 | Reset: 1
+0427: [LVGL MEM] Total: 63360 B | Free: 53140 B | Largest: 53140 B | Used: 17% | Fragmentation: 0% | Peak used: 11476 B
+0428: [SAMPLE] Time: 192572 ms | ID: 74 | Signal: 29% | History: 60/60 | State: WEAK SIGNAL | Update: 2789 us
+0429: [SAMPLE] Time: 193573 ms | ID: 75 | Signal: 15% | History: 60/60 | State: WEAK SIGNAL | Update: 2691 us
+0430: [SAMPLE] Time: 194574 ms | ID: 76 | Signal: 0% | History: 60/60 | State: NO SIGNAL | Update: 2699 us
+0431: [SAMPLE] Time: 195575 ms | ID: 77 | Signal: 25% | History: 60/60 | State: WEAK SIGNAL | Update: 2721 us
+0432: [SAMPLE] Time: 196576 ms | ID: 78 | Signal: 45% | History: 60/60 | State: FAIR SIGNAL | Update: 2672 us
+0433: [STATUS] Flushes: 874 | Pixels: 4534212 | Last flush: 2451 us | Touch OK: 8929 | Failed: 0 | Invalid: 0 | Heap: 253080 B | Min heap: 223336 B | Largest: 110580 B
+0434: [APP] Running: YES | Samples: 78 | History: 60/60 | Has sample: YES | Signal: 45% | Pause: 2 | Resume: 2 | Reset: 1
+0435: [LVGL MEM] Total: 63360 B | Free: 53140 B | Largest: 53140 B | Used: 17% | Fragmentation: 0% | Peak used: 11476 B
+0436: [SAMPLE] Time: 197576 ms | ID: 79 | Signal: 70% | History: 60/60 | State: GOOD SIGNAL | Update: 2830 us
+0437: [SAMPLE] Time: 198577 ms | ID: 80 | Signal: 85% | History: 60/60 | State: GOOD SIGNAL | Update: 2712 us
+0438: [SAMPLE] Time: 199579 ms | ID: 81 | Signal: 72% | History: 60/60 | State: GOOD SIGNAL | Update: 2727 us
+0439: [SAMPLE] Time: 200581 ms | ID: 82 | Signal: 80% | History: 60/60 | State: GOOD SIGNAL | Update: 2696 us
+0440: [SAMPLE] Time: 201583 ms | ID: 83 | Signal: 90% | History: 60/60 | State: GOOD SIGNAL | Update: 2728 us
+0441: [STATUS] Flushes: 903 | Pixels: 4683668 | Last flush: 2487 us | Touch OK: 9153 | Failed: 0 | Invalid: 0 | Heap: 253080 B | Min heap: 223336 B | Largest: 110580 B
+0442: [APP] Running: YES | Samples: 83 | History: 60/60 | Has sample: YES | Signal: 90% | Pause: 2 | Resume: 2 | Reset: 1
+0443: [LVGL MEM] Total: 63360 B | Free: 53140 B | Largest: 53140 B | Used: 17% | Fragmentation: 0% | Peak used: 11476 B
+0444: [SAMPLE] Time: 202588 ms | ID: 84 | Signal: 100% | History: 60/60 | State: GOOD SIGNAL | Update: 2782 us
+0445: [SAMPLE] Time: 203590 ms | ID: 85 | Signal: 85% | History: 60/60 | State: GOOD SIGNAL | Update: 2665 us
+0446: [SAMPLE] Time: 204592 ms | ID: 86 | Signal: 60% | History: 60/60 | State: GOOD SIGNAL | Update: 2740 us
+0447: [SAMPLE] Time: 205594 ms | ID: 87 | Signal: 59% | History: 60/60 | State: FAIR SIGNAL | Update: 2687 us
+0448: [SAMPLE] Time: 206597 ms | ID: 88 | Signal: 45% | History: 60/60 | State: FAIR SIGNAL | Update: 2708 us
+0449: [STATUS] Flushes: 932 | Pixels: 4832482 | Last flush: 5657 us | Touch OK: 9377 | Failed: 0 | Invalid: 0 | Heap: 253080 B | Min heap: 223336 B | Largest: 110580 B
+0450: [APP] Running: YES | Samples: 88 | History: 60/60 | Has sample: YES | Signal: 45% | Pause: 2 | Resume: 2 | Reset: 1
+0451: [LVGL MEM] Total: 63360 B | Free: 53140 B | Largest: 53140 B | Used: 17% | Fragmentation: 0% | Peak used: 11476 B
+0452: [SAMPLE] Time: 207601 ms | ID: 89 | Signal: 30% | History: 60/60 | State: FAIR SIGNAL | Update: 2785 us
+0453: [SAMPLE] Time: 208601 ms | ID: 90 | Signal: 29% | History: 60/60 | State: WEAK SIGNAL | Update: 2672 us
+0454: [SAMPLE] Time: 209601 ms | ID: 91 | Signal: 15% | History: 60/60 | State: WEAK SIGNAL | Update: 2694 us
+0455: [SAMPLE] Time: 210603 ms | ID: 92 | Signal: 0% | History: 60/60 | State: NO SIGNAL | Update: 2668 us
+0456: [SAMPLE] Time: 211604 ms | ID: 93 | Signal: 25% | History: 60/60 | State: WEAK SIGNAL | Update: 2700 us
+0457: [STATUS] Flushes: 959 | Pixels: 4981360 | Last flush: 5650 us | Touch OK: 9601 | Failed: 0 | Invalid: 0 | Heap: 253080 B | Min heap: 223336 B | Largest: 110580 B
+0458: [APP] Running: YES | Samples: 93 | History: 60/60 | Has sample: YES | Signal: 25% | Pause: 2 | Resume: 2 | Reset: 1
+0459: [LVGL MEM] Total: 63360 B | Free: 53140 B | Largest: 53140 B | Used: 17% | Fragmentation: 0% | Peak used: 11476 B
+0460: [SAMPLE] Time: 212607 ms | ID: 94 | Signal: 45% | History: 60/60 | State: FAIR SIGNAL | Update: 2793 us
+0461: [SAMPLE] Time: 213611 ms | ID: 95 | Signal: 70% | History: 60/60 | State: GOOD SIGNAL | Update: 2700 us
+0462: [SAMPLE] Time: 214612 ms | ID: 96 | Signal: 85% | History: 60/60 | State: GOOD SIGNAL | Update: 2723 us
+0463: [SAMPLE] Time: 215614 ms | ID: 97 | Signal: 72% | History: 60/60 | State: GOOD SIGNAL | Update: 2740 us
+0464: [SAMPLE] Time: 216616 ms | ID: 98 | Signal: 80% | History: 60/60 | State: GOOD SIGNAL | Update: 2716 us
+0465: [STATUS] Flushes: 988 | Pixels: 5130816 | Last flush: 2485 us | Touch OK: 9825 | Failed: 0 | Invalid: 0 | Heap: 253080 B | Min heap: 223336 B | Largest: 110580 B
+0466: [APP] Running: YES | Samples: 98 | History: 60/60 | Has sample: YES | Signal: 80% | Pause: 2 | Resume: 2 | Reset: 1
+0467: [LVGL MEM] Total: 63360 B | Free: 53140 B | Largest: 53140 B | Used: 17% | Fragmentation: 0% | Peak used: 11476 B
+0468: [SAMPLE] Time: 217617 ms | ID: 99 | Signal: 90% | History: 60/60 | State: GOOD SIGNAL | Update: 2862 us
+0469: [SAMPLE] Time: 218618 ms | ID: 100 | Signal: 100% | History: 60/60 | State: GOOD SIGNAL | Update: 2639 us
+0470: [SAMPLE] Time: 219620 ms | ID: 101 | Signal: 85% | History: 60/60 | State: GOOD SIGNAL | Update: 2667 us
+0471: [SAMPLE] Time: 220622 ms | ID: 102 | Signal: 60% | History: 60/60 | State: GOOD SIGNAL | Update: 2728 us
+0472: [SAMPLE] Time: 221625 ms | ID: 103 | Signal: 59% | History: 60/60 | State: FAIR SIGNAL | Update: 2692 us
+0473: [STATUS] Flushes: 1018 | Pixels: 5280568 | Last flush: 2476 us | Touch OK: 10049 | Failed: 0 | Invalid: 0 | Heap: 253080 B | Min heap: 223336 B | Largest: 110580 B
+0474: [APP] Running: YES | Samples: 103 | History: 60/60 | Has sample: YES | Signal: 59% | Pause: 2 | Resume: 2 | Reset: 1
+0475: [LVGL MEM] Total: 63360 B | Free: 53140 B | Largest: 53140 B | Used: 17% | Fragmentation: 0% | Peak used: 11476 B
+0476: [SAMPLE] Time: 222626 ms | ID: 104 | Signal: 45% | History: 60/60 | State: FAIR SIGNAL | Update: 2815 us
+0477: [SAMPLE] Time: 223626 ms | ID: 105 | Signal: 30% | History: 60/60 | State: FAIR SIGNAL | Update: 2669 us
+0478: [SAMPLE] Time: 224626 ms | ID: 106 | Signal: 29% | History: 60/60 | State: WEAK SIGNAL | Update: 2676 us
+0479: [SAMPLE] Time: 225626 ms | ID: 107 | Signal: 15% | History: 60/60 | State: WEAK SIGNAL | Update: 2702 us
+0480: [SAMPLE] Time: 226628 ms | ID: 108 | Signal: 0% | History: 60/60 | State: NO SIGNAL | Update: 2647 us
+0481: [STATUS] Flushes: 1045 | Pixels: 5429388 | Last flush: 2451 us | Touch OK: 10273 | Failed: 0 | Invalid: 0 | Heap: 253080 B | Min heap: 223336 B | Largest: 110580 B
+0482: [APP] Running: YES | Samples: 108 | History: 60/60 | Has sample: YES | Signal: 0% | Pause: 2 | Resume: 2 | Reset: 1
+0483: [LVGL MEM] Total: 63360 B | Free: 53140 B | Largest: 53140 B | Used: 17% | Fragmentation: 0% | Peak used: 11476 B
+0484: [SAMPLE] Time: 227628 ms | ID: 109 | Signal: 25% | History: 60/60 | State: WEAK SIGNAL | Update: 2834 us

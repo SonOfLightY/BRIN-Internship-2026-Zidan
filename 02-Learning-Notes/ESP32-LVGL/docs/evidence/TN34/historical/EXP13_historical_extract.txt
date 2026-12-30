@@ -1,0 +1,227 @@
+Historical capture: Teks yang ditempel (1)(20261229-034039).txt
+Session: 29 Dec 2026; selected numbered lines, trailing whitespace normalized. No private raw log or local paths published.
+
+0577: RAM:   [===       ]  31.7% (used 104004 bytes from 327680 bytes)
+0578: Flash: [=====     ]  46.7% (used 612125 bytes from 1310720 bytes)
+0584: ============================= [SUCCESS] Took 290.44 seconds =============================
+0610: |-- TFT_eSPI @ 2.5.43
+0611: |-- lvgl @ 9.3.0
+0612: |-- Wire @ 4.0.0
+0613: [LVGL BUILD FIX] Excluding: lv_blend_helium.S
+0614: [LVGL BUILD FIX] Excluding: lv_blend_neon.S
+0619: RAM:   [===       ]  31.7% (used 104004 bytes from 327680 bytes)
+0620: Flash: [=====     ]  46.7% (used 612125 bytes from 1310720 bytes)
+0647: Wrote 23584 bytes (15191 compressed) at 0x00001000 in 1.6 seconds (115.0 kbit/s).
+0649: Hash of data verified.
+0655: Wrote 3072 bytes (146 compressed) at 0x00008000 in 0.1 seconds (402.8 kbit/s).
+0657: Hash of data verified.
+0663: Wrote 8192 bytes (47 compressed) at 0x0000e000 in 0.1 seconds (819.3 kbit/s).
+0665: Hash of data verified.
+0694: Wrote 618032 bytes (382273 compressed) at 0x00010000 in 34.7 seconds (142.6 kbit/s).
+0696: Hash of data verified.
+0699: ============================= [SUCCESS] Took 60.43 seconds =============================
+0716:  LVGL EVENTS AND USER INTERACTION
+0720: LVGL version: 9.3.0
+0721: Heap before initialization: 255500 B
+0722: [PASS] TFT initialization
+0723: [PASS] I2C initialization
+0724: Touch Chip ID: 0xB7
+0725: [PASS] LVGL initialized
+0726: [PASS] Display registered: 320 x 240
+0727: Draw buffer: 12800 bytes
+0728: [PASS] Touch input registered
+0729: [PASS] Reusable styles initialized
+0730: [PASS] Signal bar created
+0731: [PASS] Slider created
+0732: [PASS] Switch created
+0733: [PASS] Styled button created
+0734: [PASS] Application data model initialized
+0735: [PASS] Slider event registered
+0736: [PASS] Switch event registered
+0737: [STATE] Power: OFF | Signal preset: 50%
+0738: [PASS] Interface created
+0739: Heap after initialization: 253056 B
+0741: [LVGL SYSTEM READY]
+0742: [STATUS] Clicks: 0 | Flushes: 12 | Pixels: 76800 | Last flush: 5466 us | Touch OK: 233 | Failed: 0 | Invalid: 0 | Heap: 253056 B | Min heap: 223312 B | Largest: 110580 B
+0743: [APP] Power: OFF | Signal preset: 50% | Slider events: 0 | Switch events: 0
+0744: [SWITCH] Event: 1 | Power: ON | Signal preset: 50%
+0745: [STATUS] Clicks: 0 | Flushes: 22 | Pixels: 96568 | Last flush: 1390 us | Touch OK: 470 | Failed: 0 | Invalid: 0 | Heap: 253056 B | Min heap: 223312 B | Largest: 110580 B
+0746: [APP] Power: ON | Signal preset: 50% | Slider events: 0 | Switch events: 1
+0747: [SLIDER] Event: 1 | Signal: 55% | Power: ON
+0748: [SLIDER] Event: 2 | Signal: 62% | Power: ON
+0749: [SLIDER] Event: 3 | Signal: 72% | Power: ON
+0750: [SLIDER] Event: 4 | Signal: 85% | Power: ON
+0751: [SLIDER] Event: 5 | Signal: 95% | Power: ON
+0752: [SLIDER] Event: 6 | Signal: 100% | Power: ON
+0753: [STATUS] Clicks: 0 | Flushes: 72 | Pixels: 272616 | Last flush: 1144 us | Touch OK: 698 | Failed: 0 | Invalid: 0 | Heap: 253056 B | Min heap: 223312 B | Largest: 110580 B
+0754: [APP] Power: ON | Signal preset: 100% | Slider events: 6 | Switch events: 1
+0755: [SLIDER] Event: 7 | Signal: 81% | Power: ON
+0756: [SLIDER] Event: 8 | Signal: 80% | Power: ON
+0757: [SLIDER] Event: 9 | Signal: 79% | Power: ON
+0758: [SLIDER] Event: 10 | Signal: 78% | Power: ON
+0759: [SLIDER] Event: 11 | Signal: 77% | Power: ON
+0760: [SLIDER] Event: 12 | Signal: 76% | Power: ON
+0761: [STATUS] Clicks: 0 | Flushes: 116 | Pixels: 424208 | Last flush: 4239 us | Touch OK: 925 | Failed: 0 | Invalid: 0 | Heap: 253056 B | Min heap: 223312 B | Largest: 110580 B
+0762: [APP] Power: ON | Signal preset: 76% | Slider events: 12 | Switch events: 1
+0763: [SLIDER] Event: 13 | Signal: 77% | Power: ON
+0764: [SLIDER] Event: 14 | Signal: 78% | Power: ON
+0765: [SLIDER] Event: 15 | Signal: 79% | Power: ON
+0766: [SLIDER] Event: 16 | Signal: 80% | Power: ON
+0767: [SLIDER] Event: 17 | Signal: 81% | Power: ON
+0768: [SLIDER] Event: 18 | Signal: 82% | Power: ON
+0769: [SLIDER] Event: 19 | Signal: 83% | Power: ON
+0770: [SLIDER] Event: 20 | Signal: 84% | Power: ON
+0771: [STATUS] Clicks: 0 | Flushes: 170 | Pixels: 609064 | Last flush: 1144 us | Touch OK: 1150 | Failed: 0 | Invalid: 0 | Heap: 253056 B | Min heap: 223312 B | Largest: 110580 B
+0772: [APP] Power: ON | Signal preset: 84% | Slider events: 20 | Switch events: 1
+0773: [SLIDER] Event: 21 | Signal: 71% | Power: ON
+0774: [SLIDER] Event: 22 | Signal: 68% | Power: ON
+0775: [SLIDER] Event: 23 | Signal: 66% | Power: ON
+0776: [SLIDER] Event: 24 | Signal: 64% | Power: ON
+0777: [SLIDER] Event: 25 | Signal: 62% | Power: ON
+0778: [SLIDER] Event: 26 | Signal: 59% | Power: ON
+0779: [SLIDER] Event: 27 | Signal: 58% | Power: ON
+0780: [SLIDER] Event: 28 | Signal: 57% | Power: ON
+0781: [SLIDER] Event: 29 | Signal: 55% | Power: ON
+0782: [SLIDER] Event: 30 | Signal: 54% | Power: ON
+0783: [SLIDER] Event: 31 | Signal: 53% | Power: ON
+0784: [SLIDER] Event: 32 | Signal: 52% | Power: ON
+0785: [SLIDER] Event: 33 | Signal: 51% | Power: ON
+0786: [SLIDER] Event: 34 | Signal: 50% | Power: ON
+0787: [SLIDER] Event: 35 | Signal: 49% | Power: ON
+0788: [SLIDER] Event: 36 | Signal: 48% | Power: ON
+0789: [SLIDER] Event: 37 | Signal: 47% | Power: ON
+0790: [SLIDER] Event: 38 | Signal: 46% | Power: ON
+0791: [SLIDER] Event: 39 | Signal: 45% | Power: ON
+0792: [STATUS] Clicks: 0 | Flushes: 298 | Pixels: 1045594 | Last flush: 1143 us | Touch OK: 1358 | Failed: 0 | Invalid: 0 | Heap: 253056 B | Min heap: 223312 B | Largest: 110580 B
+0793: [APP] Power: ON | Signal preset: 45% | Slider events: 39 | Switch events: 1
+0794: [SLIDER] Event: 40 | Signal: 41% | Power: ON
+0795: [SLIDER] Event: 41 | Signal: 40% | Power: ON
+0796: [SLIDER] Event: 42 | Signal: 39% | Power: ON
+0797: [SLIDER] Event: 43 | Signal: 38% | Power: ON
+0798: [SLIDER] Event: 44 | Signal: 37% | Power: ON
+0799: [SLIDER] Event: 45 | Signal: 36% | Power: ON
+0800: [SLIDER] Event: 46 | Signal: 35% | Power: ON
+0801: [SLIDER] Event: 47 | Signal: 34% | Power: ON
+0802: [SLIDER] Event: 48 | Signal: 33% | Power: ON
+0803: [SLIDER] Event: 49 | Signal: 32% | Power: ON
+0804: [SLIDER] Event: 50 | Signal: 31% | Power: ON
+0805: [SLIDER] Event: 51 | Signal: 30% | Power: ON
+0806: [SLIDER] Event: 52 | Signal: 29% | Power: ON
+0807: [SLIDER] Event: 53 | Signal: 28% | Power: ON
+0808: [SLIDER] Event: 54 | Signal: 27% | Power: ON
+0809: [SLIDER] Event: 55 | Signal: 26% | Power: ON
+0810: [SLIDER] Event: 56 | Signal: 25% | Power: ON
+0811: [SLIDER] Event: 57 | Signal: 24% | Power: ON
+0812: [SLIDER] Event: 58 | Signal: 23% | Power: ON
+0813: [SLIDER] Event: 59 | Signal: 22% | Power: ON
+0814: [STATUS] Clicks: 0 | Flushes: 426 | Pixels: 1477118 | Last flush: 4238 us | Touch OK: 1565 | Failed: 0 | Invalid: 0 | Heap: 253056 B | Min heap: 223312 B | Largest: 110580 B
+0815: [APP] Power: ON | Signal preset: 22% | Slider events: 59 | Switch events: 1
+0816: [SLIDER] Event: 60 | Signal: 21% | Power: ON
+0817: [SLIDER] Event: 61 | Signal: 20% | Power: ON
+0818: [SLIDER] Event: 62 | Signal: 19% | Power: ON
+0819: [SLIDER] Event: 63 | Signal: 18% | Power: ON
+0820: [SLIDER] Event: 64 | Signal: 17% | Power: ON
+0821: [SLIDER] Event: 65 | Signal: 16% | Power: ON
+0822: [SLIDER] Event: 66 | Signal: 15% | Power: ON
+0823: [SLIDER] Event: 67 | Signal: 14% | Power: ON
+0824: [SLIDER] Event: 68 | Signal: 13% | Power: ON
+0825: [SLIDER] Event: 69 | Signal: 12% | Power: ON
+0826: [STATUS] Clicks: 0 | Flushes: 492 | Pixels: 1700706 | Last flush: 1143 us | Touch OK: 1787 | Failed: 0 | Invalid: 0 | Heap: 253056 B | Min heap: 223312 B | Largest: 110580 B
+0827: [APP] Power: ON | Signal preset: 12% | Slider events: 69 | Switch events: 1
+0828: [SLIDER] Event: 70 | Signal: 11% | Power: ON
+0829: [SLIDER] Event: 71 | Signal: 8% | Power: ON
+0830: [SLIDER] Event: 72 | Signal: 4% | Power: ON
+0831: [SLIDER] Event: 73 | Signal: 0% | Power: ON
+0832: [STATUS] Clicks: 0 | Flushes: 538 | Pixels: 1865930 | Last flush: 4227 us | Touch OK: 2019 | Failed: 0 | Invalid: 0 | Heap: 253056 B | Min heap: 223312 B | Largest: 110580 B
+0833: [APP] Power: ON | Signal preset: 0% | Slider events: 73 | Switch events: 1
+0834: [SLIDER] Event: 74 | Signal: 7% | Power: ON
+0835: [STATUS] Clicks: 0 | Flushes: 556 | Pixels: 1932542 | Last flush: 4232 us | Touch OK: 2254 | Failed: 0 | Invalid: 0 | Heap: 253056 B | Min heap: 223312 B | Largest: 110580 B
+0836: [APP] Power: ON | Signal preset: 7% | Slider events: 74 | Switch events: 1
+0837: [SLIDER] Event: 75 | Signal: 11% | Power: ON
+0838: [SLIDER] Event: 76 | Signal: 15% | Power: ON
+0839: [SLIDER] Event: 77 | Signal: 18% | Power: ON
+0840: [SLIDER] Event: 78 | Signal: 22% | Power: ON
+0841: [SLIDER] Event: 79 | Signal: 26% | Power: ON
+0842: [SLIDER] Event: 80 | Signal: 31% | Power: ON
+0843: [SLIDER] Event: 81 | Signal: 36% | Power: ON
+0844: [SLIDER] Event: 82 | Signal: 41% | Power: ON
+0845: [SLIDER] Event: 83 | Signal: 45% | Power: ON
+0846: [SLIDER] Event: 84 | Signal: 49% | Power: ON
+0847: [SLIDER] Event: 85 | Signal: 52% | Power: ON
+0848: [SLIDER] Event: 86 | Signal: 55% | Power: ON
+0849: [SLIDER] Event: 87 | Signal: 58% | Power: ON
+0850: [SLIDER] Event: 88 | Signal: 60% | Power: ON
+0851: [SLIDER] Event: 89 | Signal: 61% | Power: ON
+0852: [SLIDER] Event: 90 | Signal: 63% | Power: ON
+0853: [SLIDER] Event: 91 | Signal: 64% | Power: ON
+0854: [SLIDER] Event: 92 | Signal: 66% | Power: ON
+0855: [SLIDER] Event: 93 | Signal: 67% | Power: ON
+0856: [SLIDER] Event: 94 | Signal: 68% | Power: ON
+0857: [SLIDER] Event: 95 | Signal: 69% | Power: ON
+0858: [SLIDER] Event: 96 | Signal: 71% | Power: ON
+0859: [SLIDER] Event: 97 | Signal: 72% | Power: ON
+0860: [SLIDER] Event: 98 | Signal: 73% | Power: ON
+0861: [SLIDER] Event: 99 | Signal: 74% | Power: ON
+0862: [SLIDER] Event: 100 | Signal: 75% | Power: ON
+0863: [STATUS] Clicks: 0 | Flushes: 718 | Pixels: 2477482 | Last flush: 1144 us | Touch OK: 2453 | Failed: 0 | Invalid: 0 | Heap: 253056 B | Min heap: 223312 B | Largest: 110580 B
+0864: [APP] Power: ON | Signal preset: 75% | Slider events: 100 | Switch events: 1
+0865: [SWITCH] Event: 2 | Power: OFF | Signal preset: 75%
+0866: [STATUS] Clicks: 0 | Flushes: 728 | Pixels: 2497130 | Last flush: 1396 us | Touch OK: 2690 | Failed: 0 | Invalid: 0 | Heap: 253056 B | Min heap: 223312 B | Largest: 110580 B
+0867: [APP] Power: OFF | Signal preset: 75% | Slider events: 100 | Switch events: 2
+0868: [SLIDER] Event: 101 | Signal: 66% | Power: OFF
+0869: [SLIDER] Event: 102 | Signal: 64% | Power: OFF
+0870: [SLIDER] Event: 103 | Signal: 61% | Power: OFF
+0871: [SLIDER] Event: 104 | Signal: 59% | Power: OFF
+0872: [SLIDER] Event: 105 | Signal: 56% | Power: OFF
+0873: [SLIDER] Event: 106 | Signal: 54% | Power: OFF
+0874: [SLIDER] Event: 107 | Signal: 51% | Power: OFF
+0875: [SLIDER] Event: 108 | Signal: 49% | Power: OFF
+0876: [SLIDER] Event: 109 | Signal: 48% | Power: OFF
+0877: [SLIDER] Event: 110 | Signal: 45% | Power: OFF
+0878: [SLIDER] Event: 111 | Signal: 44% | Power: OFF
+0879: [SLIDER] Event: 112 | Signal: 42% | Power: OFF
+0880: [SLIDER] Event: 113 | Signal: 39% | Power: OFF
+0881: [SLIDER] Event: 114 | Signal: 36% | Power: OFF
+0882: [SLIDER] Event: 115 | Signal: 34% | Power: OFF
+0883: [SLIDER] Event: 116 | Signal: 32% | Power: OFF
+0884: [SLIDER] Event: 117 | Signal: 31% | Power: OFF
+0885: [SLIDER] Event: 118 | Signal: 30% | Power: OFF
+0886: [SLIDER] Event: 119 | Signal: 29% | Power: OFF
+0887: [SLIDER] Event: 120 | Signal: 28% | Power: OFF
+0888: [SLIDER] Event: 121 | Signal: 27% | Power: OFF
+0889: [SLIDER] Event: 122 | Signal: 26% | Power: OFF
+0890: [SLIDER] Event: 123 | Signal: 25% | Power: OFF
+0891: [STATUS] Clicks: 0 | Flushes: 853 | Pixels: 2907526 | Last flush: 1989 us | Touch OK: 2900 | Failed: 0 | Invalid: 0 | Heap: 253056 B | Min heap: 223312 B | Largest: 110580 B
+0892: [APP] Power: OFF | Signal preset: 25% | Slider events: 123 | Switch events: 2
+0893: [SWITCH] Event: 3 | Power: ON | Signal preset: 25%
+0894: [STATUS] Clicks: 0 | Flushes: 867 | Pixels: 2943188 | Last flush: 1388 us | Touch OK: 3136 | Failed: 0 | Invalid: 0 | Heap: 253056 B | Min heap: 223312 B | Largest: 110580 B
+0895: [APP] Power: ON | Signal preset: 25% | Slider events: 123 | Switch events: 3
+0896: [LVGL EVENT] Click #1
+0897: [LVGL EVENT] Click #2
+0898: [LVGL EVENT] Click #3
+0899: [LVGL EVENT] Click #4
+0900: [LVGL EVENT] Click #5
+0901: [STATUS] Clicks: 5 | Flushes: 882 | Pixels: 3007940 | Last flush: 1467 us | Touch OK: 3372 | Failed: 0 | Invalid: 0 | Heap: 253056 B | Min heap: 223312 B | Largest: 110580 B
+0902: [APP] Power: ON | Signal preset: 25% | Slider events: 123 | Switch events: 3
+0903: [STATUS] Clicks: 5 | Flushes: 882 | Pixels: 3007940 | Last flush: 1467 us | Touch OK: 3610 | Failed: 0 | Invalid: 0 | Heap: 253056 B | Min heap: 223312 B | Largest: 110580 B
+0904: [APP] Power: ON | Signal preset: 25% | Slider events: 123 | Switch events: 3
+0905: [STATUS] Clicks: 5 | Flushes: 882 | Pixels: 3007940 | Last flush: 1467 us | Touch OK: 3848 | Failed: 0 | Invalid: 0 | Heap: 253056 B | Min heap: 223312 B | Largest: 110580 B
+0906: [APP] Power: ON | Signal preset: 25% | Slider events: 123 | Switch events: 3
+0907: [STATUS] Clicks: 5 | Flushes: 882 | Pixels: 3007940 | Last flush: 1467 us | Touch OK: 4086 | Failed: 0 | Invalid: 0 | Heap: 253056 B | Min heap: 223312 B | Largest: 110580 B
+0908: [APP] Power: ON | Signal preset: 25% | Slider events: 123 | Switch events: 3
+0909: [STATUS] Clicks: 5 | Flushes: 882 | Pixels: 3007940 | Last flush: 1467 us | Touch OK: 4324 | Failed: 0 | Invalid: 0 | Heap: 253056 B | Min heap: 223312 B | Largest: 110580 B
+0910: [APP] Power: ON | Signal preset: 25% | Slider events: 123 | Switch events: 3
+0911: [STATUS] Clicks: 5 | Flushes: 882 | Pixels: 3007940 | Last flush: 1467 us | Touch OK: 4562 | Failed: 0 | Invalid: 0 | Heap: 253056 B | Min heap: 223312 B | Largest: 110580 B
+0912: [APP] Power: ON | Signal preset: 25% | Slider events: 123 | Switch events: 3
+0913: [STATUS] Clicks: 5 | Flushes: 882 | Pixels: 3007940 | Last flush: 1467 us | Touch OK: 4800 | Failed: 0 | Invalid: 0 | Heap: 253056 B | Min heap: 223312 B | Largest: 110580 B
+0914: [APP] Power: ON | Signal preset: 25% | Slider events: 123 | Switch events: 3
+0915: [STATUS] Clicks: 5 | Flushes: 882 | Pixels: 3007940 | Last flush: 1467 us | Touch OK: 5038 | Failed: 0 | Invalid: 0 | Heap: 253056 B | Min heap: 223312 B | Largest: 110580 B
+0916: [APP] Power: ON | Signal preset: 25% | Slider events: 123 | Switch events: 3
+0917: [STATUS] Clicks: 5 | Flushes: 882 | Pixels: 3007940 | Last flush: 1467 us | Touch OK: 5276 | Failed: 0 | Invalid: 0 | Heap: 253056 B | Min heap: 223312 B | Largest: 110580 B
+0918: [APP] Power: ON | Signal preset: 25% | Slider events: 123 | Switch events: 3
+0919: [STATUS] Clicks: 5 | Flushes: 882 | Pixels: 3007940 | Last flush: 1467 us | Touch OK: 5514 | Failed: 0 | Invalid: 0 | Heap: 253056 B | Min heap: 223312 B | Largest: 110580 B
+0920: [APP] Power: ON | Signal preset: 25% | Slider events: 123 | Switch events: 3
+0921: [STATUS] Clicks: 5 | Flushes: 882 | Pixels: 3007940 | Last flush: 1467 us | Touch OK: 5752 | Failed: 0 | Invalid: 0 | Heap: 253056 B | Min heap: 223312 B | Largest: 110580 B
+0922: [APP] Power: ON | Signal preset: 25% | Slider events: 123 | Switch events: 3
+0923: [STATUS] Clicks: 5 | Flushes: 882 | Pixels: 3007940 | Last flush: 1467 us | Touch OK: 5990 | Failed: 0 | Invalid: 0 | Heap: 253056 B | Min heap: 223312 B | Largest: 110580 B
+0924: [APP] Power: ON | Signal preset: 25% | Slider events: 123 | Switch events: 3

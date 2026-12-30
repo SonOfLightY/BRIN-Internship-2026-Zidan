@@ -122,6 +122,26 @@ Sepuluh klik dan pengamatan idle nominal 125 detik; tidak ada failed reads atau 
 
 <!-- TN33-GALLERY-END -->
 
+<!-- TN34-GALLERY-START -->
+
+## Validasi widget, event dan visualisasi data LVGL — Experiment 12–14
+
+[Engineering evidence TN34](docs/evidence/TN34/README.md) | [Image provenance](docs/TN34_IMAGE_PROVENANCE.tsv)
+
+[Experiment 12](experiments/12-LVGL-Widgets-and-Styling/README.md)
+
+[![Physical click counter 11](experiments/12-LVGL-Widgets-and-Styling/images/08-clicks-11.jpg)](experiments/12-LVGL-Widgets-and-Styling/README.md)
+
+[Experiment 13](experiments/13-LVGL-Events-and-User-Interaction/README.md)
+
+[![ON, 100%, SIGNAL AVAILABLE](experiments/13-LVGL-Events-and-User-Interaction/images/05-power-on-full.jpg)](experiments/13-LVGL-Events-and-User-Interaction/README.md)
+
+[Experiment 14](experiments/14-LVGL-Data-Visualization/README.md)
+
+[![Running, 65 samples, history 60/60](experiments/14-LVGL-Data-Visualization/images/03-running-history-60.jpg)](experiments/14-LVGL-Data-Visualization/README.md)
+
+<!-- TN34-GALLERY-END -->
+
 ## Experiment Index
 
 | No. | Experiment | Materi |

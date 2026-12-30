@@ -1,0 +1,8 @@
+event_type,event_id,power,signal_preset_percent,source_capture
+switch,1,ON,50,image(20261230-071916).png
+switch,2,OFF,100,image(20261230-072002).png
+button,1,ON,,image(20261230-071948).png
+button,2,OFF,,image(20261230-072002).png
+button,3,OFF,,image(20261230-072002).png
+button,4,OFF,,image(20261230-072002).png
+button,5,OFF,,image(20261230-072002).png

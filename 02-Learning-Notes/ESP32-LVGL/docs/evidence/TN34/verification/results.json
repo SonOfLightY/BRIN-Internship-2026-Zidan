@@ -1,0 +1,149 @@
+{
+  "historical": {
+    "12": {
+      "status_reports": 42,
+      "last_status": {
+        "flushes": 561,
+        "pixels": 1724166,
+        "last_flush_us": 1558,
+        "touch_ok": 10205,
+        "failed": 0,
+        "invalid": 0,
+        "heap": 253096,
+        "min_heap": 223352,
+        "largest": 110580
+      },
+      "click_events": 10
+    },
+    "13": {
+      "status_reports": 26,
+      "last_status": {
+        "flushes": 882,
+        "pixels": 3007940,
+        "last_flush_us": 1467,
+        "touch_ok": 5990,
+        "failed": 0,
+        "invalid": 0,
+        "heap": 253056,
+        "min_heap": 223312,
+        "largest": 110580
+      },
+      "click_events": 5,
+      "slider_events": 123,
+      "slider_on": 100,
+      "slider_off": 23,
+      "switch_events": 3
+    },
+    "14": {
+      "status_reports": 45,
+      "last_status": {
+        "flushes": 1045,
+        "pixels": 5429388,
+        "last_flush_us": 2451,
+        "touch_ok": 10273,
+        "failed": 0,
+        "invalid": 0,
+        "heap": 253080,
+        "min_heap": 223336,
+        "largest": 110580
+      },
+      "click_events": 0,
+      "samples": 177,
+      "sampling_interval_ms": {
+        "count": 174,
+        "mean": 1001.9252873563219,
+        "min": 1000,
+        "max": 1005,
+        "sample_sd": 1.3769966808767449
+      },
+      "ui_update_us": {
+        "count": 177,
+        "mean": 2718.587570621469,
+        "min": 2625,
+        "max": 2898,
+        "sample_sd": 58.4744938887192
+      },
+      "last_sample_id": 109,
+      "pause_events": 2,
+      "resume_events": 2,
+      "reset_events": 1
+    }
+  },
+  "retest": {
+    "12": {
+      "visible_status_reports": 68,
+      "last_status": {
+        "monitor_segment": "C",
+        "clicks": 11,
+        "flushes": 123,
+        "pixels": 491830,
+        "last_flush_us": 1556,
+        "touch_ok": 31166,
+        "failed": 0,
+        "invalid": 0,
+        "heap": 253096,
+        "min_heap": 223352,
+        "largest": 110580
+      },
+      "click_events": 11,
+      "nominal_contiguous_idle_s": 120
+    },
+    "13": {
+      "visible_status_reports": 35,
+      "last_status": {
+        "clicks": 5,
+        "flushes": 494,
+        "pixels": 1664982,
+        "last_flush_us": 1466,
+        "touch_ok": 8702,
+        "failed": 0,
+        "invalid": 0,
+        "heap": 253056,
+        "min_heap": 223312,
+        "largest": 110580,
+        "power": "OFF",
+        "preset": 75,
+        "slider_events": 67,
+        "switch_events": 2
+      },
+      "slider_events": 67,
+      "slider_on": 38,
+      "slider_off": 29,
+      "slider_min": 0,
+      "slider_max": 100,
+      "switch_events": 2,
+      "click_events": 5,
+      "nominal_contiguous_idle_s": 35
+    },
+    "14": {
+      "checkpoints": 5,
+      "last_photographed_state": {
+        "source_capture": "image(20261230-075056).webp",
+        "state": "RUNNING",
+        "samples": 15,
+        "history_count": 15,
+        "signal_percent": 70,
+        "pause_events": 3,
+        "resume_events": 3,
+        "reset_events": 5,
+        "notes": "Display ID 15; serial prior status ID 13 confirms control counters"
+      },
+      "last_visible_memory_status": {
+        "source_capture": "image(20261230-075056).webp",
+        "heap": 253080,
+        "min_heap": 223336,
+        "largest": 110580,
+        "lvgl_total": 63360,
+        "lvgl_free": 53140,
+        "lvgl_largest": 53140,
+        "fragmentation_percent": 0,
+        "peak_used": 11476,
+        "touch_ok": 14019,
+        "failed": 0,
+        "invalid": 0,
+        "status_sample_id": 13
+      },
+      "complete_sampling_timing_not_available": true
+    }
+  }
+}

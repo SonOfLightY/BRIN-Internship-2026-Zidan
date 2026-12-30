@@ -1,0 +1,4 @@
+experiment	source_filename	bytes	sha256	source_line_count	selected_line_count	processing
+12	Teks yang ditempel (1)(20261229-031740).txt	64864	9c98014d0a7d1114c5a7b444ad6a6d668e15d069f0094bb09d67d87822edc584	839	94	Selected numbered lines; incomplete status excluded; trailing whitespace normalized
+13	Teks yang ditempel (1)(20261229-034039).txt	66814	5a812327683be0ec6ef5ecae299c8e721597079c62e179bf7b3df0a94e0404e6	925	224	Selected numbered lines; incomplete status excluded; trailing whitespace normalized
+14	Teks yang ditempel (1)(20261229-035647).txt	45009	68986cba6f228f08d80bf8be0c06144e3535a98cb03da2e0ce83fe3d598669e7	485	355	Selected numbered lines; incomplete status excluded; trailing whitespace normalized

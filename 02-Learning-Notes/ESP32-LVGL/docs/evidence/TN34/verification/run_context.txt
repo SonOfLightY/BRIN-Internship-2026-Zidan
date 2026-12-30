@@ -1,0 +1,1 @@
+Offline analysis of selected historical excerpts and manual retest transcriptions. No firmware execution, no full log invented; source baseline 74b4c723e694598447a52621484ca7a1e219c86e.

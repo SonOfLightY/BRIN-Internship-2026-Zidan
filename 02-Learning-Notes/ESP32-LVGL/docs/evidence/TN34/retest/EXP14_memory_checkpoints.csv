@@ -1,0 +1,4 @@
+source_capture,heap,min_heap,largest,lvgl_total,lvgl_free,lvgl_largest,fragmentation_percent,peak_used,touch_ok,failed,invalid,status_sample_id
+image(20261230-075047).webp,253080,223336,110580,63360,53140,53140,0,11432,4109,0,0,74
+image(20261230-075053).webp,253080,223336,110580,63360,53140,53140,0,11476,9893,0,0,0
+image(20261230-075056).webp,253080,223336,110580,63360,53140,53140,0,11476,14019,0,0,13

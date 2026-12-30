@@ -1,0 +1,5 @@
+# Retest — 30 December 2026
+
+CSV files are manual transcriptions of supplied photographs/screenshots, not raw serial recordings. Capture timestamps are not independently verified. Monitor reconnects and missing records are not interpolated. Experiment 12 includes 11 actual click events; 25 consecutive final status reports imply 120 s nominal idle, using the 5 s firmware reporting interval. Experiment 13 includes 67 slider events, 2 switch events and 5 clicks; the last eight complete reports imply 35 s nominal idle, below the 120 s target. Experiment 14 records five photographed checkpoints; the last photograph shows sample 15, whereas the last complete status visible in the same photograph is sample 13. Intervening reset/resume operations are not reconstructed. Historical timing statistics are separate. All signals and modem states are simulated; no actual modem telemetry.
+
+Build 14 reused existing artifacts; do not benchmark its elapsed time against full compilation. `build_upload.csv` records application partition capacity, not physical flash capacity.

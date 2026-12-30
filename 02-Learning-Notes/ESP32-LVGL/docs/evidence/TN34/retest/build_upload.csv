@@ -1,0 +1,4 @@
+experiment,build_seconds,build_scope,upload_seconds,ram_used_bytes,ram_capacity_bytes,flash_used_bytes,app_partition_bytes,firmware_bin_bytes,hash_verified_count
+12,366.7,build with compilation,60.13,103964,327680,611013,1310720,616848,4
+13,278.0,build with compilation,59.98,104004,327680,612125,1310720,618032,4
+14,16.78,incremental size check; no full compile visible,60.31,103980,327680,615089,1310720,621040,4

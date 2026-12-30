@@ -1,0 +1,6 @@
+source_capture,state,samples,history_count,signal_percent,pause_events,resume_events,reset_events,notes
+image(20261230-075046).webp,RUNNING,65,60,72,0,0,0,Display and serial; rolling chart full
+image(20261230-075047).webp,PAUSED,74,60,29,1,0,0,Four visible reports at unchanged sample count
+image(20261230-075051).webp,PAUSED,65,60,72,2,1,1,After earlier reset; multiple unchanged reports
+image(20261230-075053).webp,PAUSED,0,0,,2,1,2,"Reset 2, Has sample NO; chart empty"
+image(20261230-075056).webp,RUNNING,15,15,70,3,3,5,Display ID 15; serial prior status ID 13 confirms control counters

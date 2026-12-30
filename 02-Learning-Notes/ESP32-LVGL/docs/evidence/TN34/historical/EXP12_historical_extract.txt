@@ -1,0 +1,97 @@
+Historical capture: Teks yang ditempel (1)(20261229-031740).txt
+Session: 29 Dec 2026; selected numbered lines, trailing whitespace normalized. No private raw log or local paths published.
+
+0031: |-- TFT_eSPI @ 2.5.43
+0032: |-- lvgl @ 9.3.0
+0033: |-- Wire @ 4.0.0
+0034: [LVGL BUILD FIX] Excluding: lv_blend_helium.S
+0035: [LVGL BUILD FIX] Excluding: lv_blend_neon.S
+0622: RAM:   [===       ]  31.7% (used 103964 bytes from 327680 bytes)
+0623: Flash: [=====     ]  46.6% (used 611013 bytes from 1310720 bytes)
+0629: ============================= [SUCCESS] Took 293.74 seconds =============================
+0655: |-- TFT_eSPI @ 2.5.43
+0656: |-- lvgl @ 9.3.0
+0657: |-- Wire @ 4.0.0
+0658: [LVGL BUILD FIX] Excluding: lv_blend_helium.S
+0659: [LVGL BUILD FIX] Excluding: lv_blend_neon.S
+0664: RAM:   [===       ]  31.7% (used 103964 bytes from 327680 bytes)
+0665: Flash: [=====     ]  46.6% (used 611013 bytes from 1310720 bytes)
+0692: Wrote 23584 bytes (15191 compressed) at 0x00001000 in 1.6 seconds (116.6 kbit/s).
+0694: Hash of data verified.
+0700: Wrote 3072 bytes (146 compressed) at 0x00008000 in 0.1 seconds (396.4 kbit/s).
+0702: Hash of data verified.
+0708: Wrote 8192 bytes (47 compressed) at 0x0000e000 in 0.1 seconds (819.3 kbit/s).
+0710: Hash of data verified.
+0739: Wrote 616848 bytes (381535 compressed) at 0x00010000 in 34.6 seconds (142.5 kbit/s).
+0741: Hash of data verified.
+0744: ============================= [SUCCESS] Took 61.81 seconds =============================
+0761:  LVGL WIDGETS AND STYLING
+0764: LVGL version: 9.3.0
+0765: Heap before initialization: 255540 B
+0766: [PASS] TFT initialization
+0767: [PASS] I2C initialization
+0768: Touch Chip ID: 0xB7
+0769: [PASS] LVGL initialized
+0770: [PASS] Display registered: 320 x 240
+0771: Draw buffer: 12800 bytes
+0772: [PASS] Touch input registered
+0773: [PASS] Reusable styles initialized
+0774: [PASS] Signal bar created
+0775: [PASS] Slider created
+0776: [PASS] Switch created
+0777: [PASS] Styled button created
+0778: [PASS] Interface created
+0779: Heap after initialization: 253096 B
+0781: [LVGL SYSTEM READY]
+0782: [STATUS] Clicks: 0 | Flushes: 12 | Pixels: 76800 | Last flush: 5451 us | Touch OK: 233 | Failed: 0 | Invalid: 0 | Heap: 253096 B | Min heap: 223352 B | Largest: 110580 B
+0783: [STATUS] Clicks: 0 | Flushes: 12 | Pixels: 76800 | Last flush: 5451 us | Touch OK: 471 | Failed: 0 | Invalid: 0 | Heap: 253096 B | Min heap: 223352 B | Largest: 110580 B
+0784: [STATUS] Clicks: 0 | Flushes: 12 | Pixels: 76800 | Last flush: 5451 us | Touch OK: 709 | Failed: 0 | Invalid: 0 | Heap: 253096 B | Min heap: 223352 B | Largest: 110580 B
+0785: [STATUS] Clicks: 0 | Flushes: 12 | Pixels: 76800 | Last flush: 5451 us | Touch OK: 947 | Failed: 0 | Invalid: 0 | Heap: 253096 B | Min heap: 223352 B | Largest: 110580 B
+0786: [STATUS] Clicks: 0 | Flushes: 12 | Pixels: 76800 | Last flush: 5451 us | Touch OK: 1185 | Failed: 0 | Invalid: 0 | Heap: 253096 B | Min heap: 223352 B | Largest: 110580 B
+0787: [STATUS] Clicks: 0 | Flushes: 52 | Pixels: 238276 | Last flush: 1124 us | Touch OK: 1421 | Failed: 0 | Invalid: 0 | Heap: 253096 B | Min heap: 223352 B | Largest: 110580 B
+0788: [STATUS] Clicks: 0 | Flushes: 88 | Pixels: 386550 | Last flush: 1123 us | Touch OK: 1658 | Failed: 0 | Invalid: 0 | Heap: 253096 B | Min heap: 223352 B | Largest: 110580 B
+0789: [STATUS] Clicks: 0 | Flushes: 154 | Pixels: 661454 | Last flush: 1119 us | Touch OK: 1895 | Failed: 0 | Invalid: 0 | Heap: 253096 B | Min heap: 223352 B | Largest: 110580 B
+0790: [LVGL EVENT] Click #1
+0791: [STATUS] Clicks: 1 | Flushes: 157 | Pixels: 674414 | Last flush: 1455 us | Touch OK: 2133 | Failed: 0 | Invalid: 0 | Heap: 253096 B | Min heap: 223352 B | Largest: 110580 B
+0792: [STATUS] Clicks: 1 | Flushes: 157 | Pixels: 674414 | Last flush: 1455 us | Touch OK: 2371 | Failed: 0 | Invalid: 0 | Heap: 253096 B | Min heap: 223352 B | Largest: 110580 B
+0793: [STATUS] Clicks: 1 | Flushes: 165 | Pixels: 685230 | Last flush: 1368 us | Touch OK: 2608 | Failed: 0 | Invalid: 0 | Heap: 253096 B | Min heap: 223352 B | Largest: 110580 B
+0794: [STATUS] Clicks: 1 | Flushes: 173 | Pixels: 696046 | Last flush: 1379 us | Touch OK: 2846 | Failed: 0 | Invalid: 0 | Heap: 253096 B | Min heap: 223352 B | Largest: 110580 B
+0795: [STATUS] Clicks: 1 | Flushes: 181 | Pixels: 706862 | Last flush: 1368 us | Touch OK: 3083 | Failed: 0 | Invalid: 0 | Heap: 253096 B | Min heap: 223352 B | Largest: 110580 B
+0796: [STATUS] Clicks: 1 | Flushes: 189 | Pixels: 717678 | Last flush: 1373 us | Touch OK: 3321 | Failed: 0 | Invalid: 0 | Heap: 253096 B | Min heap: 223352 B | Largest: 110580 B
+0797: [STATUS] Clicks: 1 | Flushes: 192 | Pixels: 723978 | Last flush: 2032 us | Touch OK: 3558 | Failed: 0 | Invalid: 0 | Heap: 253096 B | Min heap: 223352 B | Largest: 110580 B
+0798: [STATUS] Clicks: 1 | Flushes: 192 | Pixels: 723978 | Last flush: 2032 us | Touch OK: 3796 | Failed: 0 | Invalid: 0 | Heap: 253096 B | Min heap: 223352 B | Largest: 110580 B
+0799: [STATUS] Clicks: 1 | Flushes: 224 | Pixels: 767242 | Last flush: 1368 us | Touch OK: 4033 | Failed: 0 | Invalid: 0 | Heap: 253096 B | Min heap: 223352 B | Largest: 110580 B
+0800: [STATUS] Clicks: 1 | Flushes: 265 | Pixels: 822674 | Last flush: 1455 us | Touch OK: 4269 | Failed: 0 | Invalid: 0 | Heap: 253096 B | Min heap: 223352 B | Largest: 110580 B
+0801: [LVGL EVENT] Click #2
+0802: [STATUS] Clicks: 2 | Flushes: 277 | Pixels: 850022 | Last flush: 1434 us | Touch OK: 4506 | Failed: 0 | Invalid: 0 | Heap: 253096 B | Min heap: 223352 B | Largest: 110580 B
+0803: [LVGL EVENT] Click #3
+0804: [LVGL EVENT] Click #4
+0805: [LVGL EVENT] Click #5
+0806: [STATUS] Clicks: 5 | Flushes: 286 | Pixels: 888878 | Last flush: 1458 us | Touch OK: 4743 | Failed: 0 | Invalid: 0 | Heap: 253096 B | Min heap: 223352 B | Largest: 110580 B
+0812: [STATUS] Clicks: 5 | Flushes: 286 | Pixels: 888878 | Last flush: 1458 us | Touch OK: 5219 | Failed: 0 | Invalid: 0 | Heap: 253096 B | Min heap: 223352 B | Largest: 110580 B
+0813: [STATUS] Clicks: 5 | Flushes: 286 | Pixels: 888878 | Last flush: 1458 us | Touch OK: 5457 | Failed: 0 | Invalid: 0 | Heap: 253096 B | Min heap: 223352 B | Largest: 110580 B
+0814: [STATUS] Clicks: 5 | Flushes: 286 | Pixels: 888878 | Last flush: 1458 us | Touch OK: 5695 | Failed: 0 | Invalid: 0 | Heap: 253096 B | Min heap: 223352 B | Largest: 110580 B
+0815: [STATUS] Clicks: 5 | Flushes: 316 | Pixels: 1011826 | Last flush: 1128 us | Touch OK: 5932 | Failed: 0 | Invalid: 0 | Heap: 253096 B | Min heap: 223352 B | Largest: 110580 B
+0816: [STATUS] Clicks: 5 | Flushes: 364 | Pixels: 1170130 | Last flush: 452 us | Touch OK: 6167 | Failed: 0 | Invalid: 0 | Heap: 253096 B | Min heap: 223352 B | Largest: 110580 B
+0817: [STATUS] Clicks: 5 | Flushes: 430 | Pixels: 1445952 | Last flush: 1967 us | Touch OK: 6404 | Failed: 0 | Invalid: 0 | Heap: 253096 B | Min heap: 223352 B | Largest: 110580 B
+0818: [STATUS] Clicks: 5 | Flushes: 450 | Pixels: 1529454 | Last flush: 1123 us | Touch OK: 6641 | Failed: 0 | Invalid: 0 | Heap: 253096 B | Min heap: 223352 B | Largest: 110580 B
+0819: [STATUS] Clicks: 5 | Flushes: 450 | Pixels: 1529454 | Last flush: 1123 us | Touch OK: 6879 | Failed: 0 | Invalid: 0 | Heap: 253096 B | Min heap: 223352 B | Largest: 110580 B
+0820: [STATUS] Clicks: 5 | Flushes: 458 | Pixels: 1540270 | Last flush: 1368 us | Touch OK: 7117 | Failed: 0 | Invalid: 0 | Heap: 253096 B | Min heap: 223352 B | Largest: 110580 B
+0821: [STATUS] Clicks: 5 | Flushes: 466 | Pixels: 1551086 | Last flush: 1372 us | Touch OK: 7354 | Failed: 0 | Invalid: 0 | Heap: 253096 B | Min heap: 223352 B | Largest: 110580 B
+0822: [STATUS] Clicks: 5 | Flushes: 498 | Pixels: 1594350 | Last flush: 1371 us | Touch OK: 7591 | Failed: 0 | Invalid: 0 | Heap: 253096 B | Min heap: 223352 B | Largest: 110580 B
+0823: [STATUS] Clicks: 5 | Flushes: 546 | Pixels: 1659246 | Last flush: 1364 us | Touch OK: 7827 | Failed: 0 | Invalid: 0 | Heap: 253096 B | Min heap: 223352 B | Largest: 110580 B
+0824: [LVGL EVENT] Click #6
+0825: [STATUS] Clicks: 6 | Flushes: 549 | Pixels: 1672206 | Last flush: 1455 us | Touch OK: 8065 | Failed: 0 | Invalid: 0 | Heap: 253096 B | Min heap: 223352 B | Largest: 110580 B
+0826: [LVGL EVENT] Click #7
+0827: [LVGL EVENT] Click #8
+0828: [LVGL EVENT] Click #9
+0829: [LVGL EVENT] Click #10
+0830: [STATUS] Clicks: 10 | Flushes: 561 | Pixels: 1724166 | Last flush: 1558 us | Touch OK: 8301 | Failed: 0 | Invalid: 0 | Heap: 253096 B | Min heap: 223352 B | Largest: 110580 B
+0831: [STATUS] Clicks: 10 | Flushes: 561 | Pixels: 1724166 | Last flush: 1558 us | Touch OK: 8539 | Failed: 0 | Invalid: 0 | Heap: 253096 B | Min heap: 223352 B | Largest: 110580 B
+0832: [STATUS] Clicks: 10 | Flushes: 561 | Pixels: 1724166 | Last flush: 1558 us | Touch OK: 8777 | Failed: 0 | Invalid: 0 | Heap: 253096 B | Min heap: 223352 B | Largest: 110580 B
+0833: [STATUS] Clicks: 10 | Flushes: 561 | Pixels: 1724166 | Last flush: 1558 us | Touch OK: 9015 | Failed: 0 | Invalid: 0 | Heap: 253096 B | Min heap: 223352 B | Largest: 110580 B
+0834: [STATUS] Clicks: 10 | Flushes: 561 | Pixels: 1724166 | Last flush: 1558 us | Touch OK: 9253 | Failed: 0 | Invalid: 0 | Heap: 253096 B | Min heap: 223352 B | Largest: 110580 B
+0835: [STATUS] Clicks: 10 | Flushes: 561 | Pixels: 1724166 | Last flush: 1558 us | Touch OK: 9491 | Failed: 0 | Invalid: 0 | Heap: 253096 B | Min heap: 223352 B | Largest: 110580 B
+0836: [STATUS] Clicks: 10 | Flushes: 561 | Pixels: 1724166 | Last flush: 1558 us | Touch OK: 9729 | Failed: 0 | Invalid: 0 | Heap: 253096 B | Min heap: 223352 B | Largest: 110580 B
+0837: [STATUS] Clicks: 10 | Flushes: 561 | Pixels: 1724166 | Last flush: 1558 us | Touch OK: 9967 | Failed: 0 | Invalid: 0 | Heap: 253096 B | Min heap: 223352 B | Largest: 110580 B
+0838: [STATUS] Clicks: 10 | Flushes: 561 | Pixels: 1724166 | Last flush: 1558 us | Touch OK: 10205 | Failed: 0 | Invalid: 0 | Heap: 253096 B | Min heap: 223352 B | Largest: 110580 B

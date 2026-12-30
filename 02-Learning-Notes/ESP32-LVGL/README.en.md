@@ -120,6 +120,26 @@ Ten click events and nominal 125 s idle observation; no failed reads or invalid 
 
 <!-- TN33-GALLERY-END -->
 
+<!-- TN34-GALLERY-START -->
+
+## LVGL widgets, events and data visualization — Experiments 12–14
+
+[Engineering evidence TN34](docs/evidence/TN34/README.md) | [Image provenance](docs/TN34_IMAGE_PROVENANCE.tsv)
+
+[Experiment 12](experiments/12-LVGL-Widgets-and-Styling/README.en.md)
+
+[![Physical click counter 11](experiments/12-LVGL-Widgets-and-Styling/images/08-clicks-11.jpg)](experiments/12-LVGL-Widgets-and-Styling/README.en.md)
+
+[Experiment 13](experiments/13-LVGL-Events-and-User-Interaction/README.en.md)
+
+[![ON, 100%, SIGNAL AVAILABLE](experiments/13-LVGL-Events-and-User-Interaction/images/05-power-on-full.jpg)](experiments/13-LVGL-Events-and-User-Interaction/README.en.md)
+
+[Experiment 14](experiments/14-LVGL-Data-Visualization/README.en.md)
+
+[![Running, 65 samples, history 60/60](experiments/14-LVGL-Data-Visualization/images/03-running-history-60.jpg)](experiments/14-LVGL-Data-Visualization/README.en.md)
+
+<!-- TN34-GALLERY-END -->
+
 ## Experiment Index
 
 | No. | Experiment | Topic |
