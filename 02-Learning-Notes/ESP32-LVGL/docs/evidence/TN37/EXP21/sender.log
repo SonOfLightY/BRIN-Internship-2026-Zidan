@@ -1,0 +1,151 @@
+ESP-ROM:esp32s3-20210327
+
+Build:Mar 27 2021
+
+rst:0x1 (POWERON),boot:0x8 (SPI_FAST_FLASH_BOOT)
+
+SPIWP:0xee
+
+mode:DIO, clock div:1
+
+load:0x3fce2820,len:0xf34
+
+load:0x403c8700,len:0xbc0
+
+load:0x403cb700,len:0x2e50
+
+entry 0x403c887c
+
+
+Experiment 21 - ESP-NOW Payload Validation | SIMULATION
+
+[PASS] CRC32 self-test: CBF43926
+
+[PASS] Local MAC verified | Channel: 6 | Wire: 28 bytes
+[READY] Sender | Type s then Enter (one test per boot)
+
+[TEST] Session A: 5D895BD9 | Session B: 7704F9E5
+[TX] Case: 1 | BASELINE | Session: 5D895BD9 | Seq: 1 | Len: 28 | Expect: OK | Submit: ESP_OK | Uptime: 48660 ms
+[TX] Case: 2 | BASELINE | Session: 5D895BD9 | Seq: 2 | Len: 28 | Expect: OK | Submit: ESP_OK | Uptime: 49661 ms
+[TX] Case: 3 | BASELINE | Session: 5D895BD9 | Seq: 3 | Len: 28 | Expect: OK | Submit: ESP_OK | Uptime: 50662 ms
+[TX] Case: 4 | BASELINE | Session: 5D895BD9 | Seq: 4 | Len: 28 | Expect: OK | Submit: ESP_OK | Uptime: 51663 ms
+[TX] Case: 5 | BASELINE | Session: 5D895BD9 | Seq: 5 | Len: 28 | Expect: OK | Submit: ESP_OK | Uptime: 52664 ms
+[TX] Case: 6 | BASELINE | Session: 5D895BD9 | Seq: 6 | Len: 28 | Expect: OK | Submit: ESP_OK | Uptime: 53665 ms
+[TX] Case: 7 | BASELINE | Session: 5D895BD9 | Seq: 7 | Len: 28 | Expect: OK | Submit: ESP_OK | Uptime: 54666 ms
+[TX] Case: 8 | BASELINE | Session: 5D895BD9 | Seq: 8 | Len: 28 | Expect: OK | Submit: ESP_OK | Uptime: 55667 ms
+[TX] Case: 9 | BASELINE | Session: 5D895BD9 | Seq: 9 | Len: 28 | Expect: OK | Submit: ESP_OK | Uptime: 56668 ms
+[TX] Case: 10 | BASELINE | Session: 5D895BD9 | Seq: 10 | Len: 28 | Expect: OK | Submit: ESP_OK | Uptime: 57669 ms
+[TX] Case: 11 | BASELINE | Session: 5D895BD9 | Seq: 11 | Len: 28 | Expect: OK | Submit: ESP_OK | Uptime: 58670 ms
+[TX] Case: 12 | BASELINE | Session: 5D895BD9 | Seq: 12 | Len: 28 | Expect: OK | Submit: ESP_OK | Uptime: 59671 ms
+[TX] Case: 13 | BASELINE | Session: 5D895BD9 | Seq: 13 | Len: 28 | Expect: OK | Submit: ESP_OK | Uptime: 60672 ms
+[TX] Case: 14 | BASELINE | Session: 5D895BD9 | Seq: 14 | Len: 28 | Expect: OK | Submit: ESP_OK | Uptime: 61673 ms
+[TX] Case: 15 | BASELINE | Session: 5D895BD9 | Seq: 15 | Len: 28 | Expect: OK | Submit: ESP_OK | Uptime: 62674 ms
+[TX] Case: 16 | BASELINE | Session: 5D895BD9 | Seq: 16 | Len: 28 | Expect: OK | Submit: ESP_OK | Uptime: 63675 ms
+[TX] Case: 17 | BASELINE | Session: 5D895BD9 | Seq: 17 | Len: 28 | Expect: OK | Submit: ESP_OK | Uptime: 64676 ms
+[TX] Case: 18 | BASELINE | Session: 5D895BD9 | Seq: 18 | Len: 28 | Expect: OK | Submit: ESP_OK | Uptime: 65677 ms
+[TX] Case: 19 | BASELINE | Session: 5D895BD9 | Seq: 19 | Len: 28 | Expect: OK | Submit: ESP_OK | Uptime: 66678 ms
+[TX] Case: 20 | BASELINE | Session: 5D895BD9 | Seq: 20 | Len: 28 | Expect: OK | Submit: ESP_OK | Uptime: 67679 ms
+[TX] Case: 21 | BASELINE | Session: 5D895BD9 | Seq: 21 | Len: 28 | Expect: OK | Submit: ESP_OK | Uptime: 68680 ms
+[TX] Case: 22 | BASELINE | Session: 5D895BD9 | Seq: 22 | Len: 28 | Expect: OK | Submit: ESP_OK | Uptime: 69681 ms
+[TX] Case: 23 | BASELINE | Session: 5D895BD9 | Seq: 23 | Len: 28 | Expect: OK | Submit: ESP_OK | Uptime: 70682 ms
+[TX] Case: 24 | BASELINE | Session: 5D895BD9 | Seq: 24 | Len: 28 | Expect: OK | Submit: ESP_OK | Uptime: 71683 ms
+[TX] Case: 25 | BASELINE | Session: 5D895BD9 | Seq: 25 | Len: 28 | Expect: OK | Submit: ESP_OK | Uptime: 72684 ms
+[TX] Case: 26 | BASELINE | Session: 5D895BD9 | Seq: 26 | Len: 28 | Expect: OK | Submit: ESP_OK | Uptime: 73685 ms
+[TX] Case: 27 | BASELINE | Session: 5D895BD9 | Seq: 27 | Len: 28 | Expect: OK | Submit: ESP_OK | Uptime: 74686 ms
+[TX] Case: 28 | BASELINE | Session: 5D895BD9 | Seq: 28 | Len: 28 | Expect: OK | Submit: ESP_OK | Uptime: 75687 ms
+[TX] Case: 29 | BASELINE | Session: 5D895BD9 | Seq: 29 | Len: 28 | Expect: OK | Submit: ESP_OK | Uptime: 76688 ms
+[TX] Case: 30 | BASELINE | Session: 5D895BD9 | Seq: 30 | Len: 28 | Expect: OK | Submit: ESP_OK | Uptime: 77689 ms
+[TX] Case: 31 | BASELINE | Session: 5D895BD9 | Seq: 31 | Len: 28 | Expect: OK | Submit: ESP_OK | Uptime: 78690 ms
+[TX] Case: 32 | BASELINE | Session: 5D895BD9 | Seq: 32 | Len: 28 | Expect: OK | Submit: ESP_OK | Uptime: 79691 ms
+[TX] Case: 33 | BASELINE | Session: 5D895BD9 | Seq: 33 | Len: 28 | Expect: OK | Submit: ESP_OK | Uptime: 80692 ms
+[TX] Case: 34 | BASELINE | Session: 5D895BD9 | Seq: 34 | Len: 28 | Expect: OK | Submit: ESP_OK | Uptime: 81693 ms
+[TX] Case: 35 | BASELINE | Session: 5D895BD9 | Seq: 35 | Len: 28 | Expect: OK | Submit: ESP_OK | Uptime: 82694 ms
+[TX] Case: 36 | BASELINE | Session: 5D895BD9 | Seq: 36 | Len: 28 | Expect: OK | Submit: ESP_OK | Uptime: 83695 ms
+[TX] Case: 37 | BASELINE | Session: 5D895BD9 | Seq: 37 | Len: 28 | Expect: OK | Submit: ESP_OK | Uptime: 84696 ms
+[TX] Case: 38 | BASELINE | Session: 5D895BD9 | Seq: 38 | Len: 28 | Expect: OK | Submit: ESP_OK | Uptime: 85697 ms
+[TX] Case: 39 | BASELINE | Session: 5D895BD9 | Seq: 39 | Len: 28 | Expect: OK | Submit: ESP_OK | Uptime: 86698 ms
+[TX] Case: 40 | BASELINE | Session: 5D895BD9 | Seq: 40 | Len: 28 | Expect: OK | Submit: ESP_OK | Uptime: 87699 ms
+[TX] Case: 41 | BASELINE | Session: 5D895BD9 | Seq: 41 | Len: 28 | Expect: OK | Submit: ESP_OK | Uptime: 88700 ms
+[TX] Case: 42 | BASELINE | Session: 5D895BD9 | Seq: 42 | Len: 28 | Expect: OK | Submit: ESP_OK | Uptime: 89701 ms
+[TX] Case: 43 | BASELINE | Session: 5D895BD9 | Seq: 43 | Len: 28 | Expect: OK | Submit: ESP_OK | Uptime: 90702 ms
+[TX] Case: 44 | BASELINE | Session: 5D895BD9 | Seq: 44 | Len: 28 | Expect: OK | Submit: ESP_OK | Uptime: 91703 ms
+[TX] Case: 45 | BASELINE | Session: 5D895BD9 | Seq: 45 | Len: 28 | Expect: OK | Submit: ESP_OK | Uptime: 92704 ms
+[TX] Case: 46 | BASELINE | Session: 5D895BD9 | Seq: 46 | Len: 28 | Expect: OK | Submit: ESP_OK | Uptime: 93705 ms
+[TX] Case: 47 | BASELINE | Session: 5D895BD9 | Seq: 47 | Len: 28 | Expect: OK | Submit: ESP_OK | Uptime: 94706 ms
+[TX] Case: 48 | BASELINE | Session: 5D895BD9 | Seq: 48 | Len: 28 | Expect: OK | Submit: ESP_OK | Uptime: 95707 ms
+[TX] Case: 49 | BASELINE | Session: 5D895BD9 | Seq: 49 | Len: 28 | Expect: OK | Submit: ESP_OK | Uptime: 96708 ms
+[TX] Case: 50 | BASELINE | Session: 5D895BD9 | Seq: 50 | Len: 28 | Expect: OK | Submit: ESP_OK | Uptime: 97709 ms
+[TX] Case: 51 | BASELINE | Session: 5D895BD9 | Seq: 51 | Len: 28 | Expect: OK | Submit: ESP_OK | Uptime: 98710 ms
+[TX] Case: 52 | BASELINE | Session: 5D895BD9 | Seq: 52 | Len: 28 | Expect: OK | Submit: ESP_OK | Uptime: 99711 ms
+[TX] Case: 53 | BASELINE | Session: 5D895BD9 | Seq: 53 | Len: 28 | Expect: OK | Submit: ESP_OK | Uptime: 100712 ms
+[TX] Case: 54 | BASELINE | Session: 5D895BD9 | Seq: 54 | Len: 28 | Expect: OK | Submit: ESP_OK | Uptime: 101713 ms
+[TX] Case: 55 | BASELINE | Session: 5D895BD9 | Seq: 55 | Len: 28 | Expect: OK | Submit: ESP_OK | Uptime: 102714 ms
+[TX] Case: 56 | BASELINE | Session: 5D895BD9 | Seq: 56 | Len: 28 | Expect: OK | Submit: ESP_OK | Uptime: 103715 ms
+[TX] Case: 57 | BASELINE | Session: 5D895BD9 | Seq: 57 | Len: 28 | Expect: OK | Submit: ESP_OK | Uptime: 104716 ms
+[TX] Case: 58 | BASELINE | Session: 5D895BD9 | Seq: 58 | Len: 28 | Expect: OK | Submit: ESP_OK | Uptime: 105717 ms
+[TX] Case: 59 | BASELINE | Session: 5D895BD9 | Seq: 59 | Len: 28 | Expect: OK | Submit: ESP_OK | Uptime: 106718 ms
+[TX] Case: 60 | BASELINE | Session: 5D895BD9 | Seq: 60 | Len: 28 | Expect: OK | Submit: ESP_OK | Uptime: 107719 ms
+[TX] Case: 61 | BASELINE | Session: 5D895BD9 | Seq: 61 | Len: 28 | Expect: OK | Submit: ESP_OK | Uptime: 108720 ms
+[TX] Case: 62 | BASELINE | Session: 5D895BD9 | Seq: 62 | Len: 28 | Expect: OK | Submit: ESP_OK | Uptime: 109721 ms
+[TX] Case: 63 | BASELINE | Session: 5D895BD9 | Seq: 63 | Len: 28 | Expect: OK | Submit: ESP_OK | Uptime: 110722 ms
+[TX] Case: 64 | BASELINE | Session: 5D895BD9 | Seq: 64 | Len: 28 | Expect: OK | Submit: ESP_OK | Uptime: 111723 ms
+[TX] Case: 65 | BASELINE | Session: 5D895BD9 | Seq: 65 | Len: 28 | Expect: OK | Submit: ESP_OK | Uptime: 112724 ms
+[TX] Case: 66 | BASELINE | Session: 5D895BD9 | Seq: 66 | Len: 28 | Expect: OK | Submit: ESP_OK | Uptime: 113725 ms
+[TX] Case: 67 | BASELINE | Session: 5D895BD9 | Seq: 67 | Len: 28 | Expect: OK | Submit: ESP_OK | Uptime: 114726 ms
+[TX] Case: 68 | BASELINE | Session: 5D895BD9 | Seq: 68 | Len: 28 | Expect: OK | Submit: ESP_OK | Uptime: 115727 ms
+[TX] Case: 69 | BASELINE | Session: 5D895BD9 | Seq: 69 | Len: 28 | Expect: OK | Submit: ESP_OK | Uptime: 116728 ms
+[TX] Case: 70 | BASELINE | Session: 5D895BD9 | Seq: 70 | Len: 28 | Expect: OK | Submit: ESP_OK | Uptime: 117729 ms
+[TX] Case: 71 | BASELINE | Session: 5D895BD9 | Seq: 71 | Len: 28 | Expect: OK | Submit: ESP_OK | Uptime: 118730 ms
+[TX] Case: 72 | BASELINE | Session: 5D895BD9 | Seq: 72 | Len: 28 | Expect: OK | Submit: ESP_OK | Uptime: 119731 ms
+[TX] Case: 73 | BASELINE | Session: 5D895BD9 | Seq: 73 | Len: 28 | Expect: OK | Submit: ESP_OK | Uptime: 120732 ms
+[TX] Case: 74 | BASELINE | Session: 5D895BD9 | Seq: 74 | Len: 28 | Expect: OK | Submit: ESP_OK | Uptime: 121733 ms
+[TX] Case: 75 | BASELINE | Session: 5D895BD9 | Seq: 75 | Len: 28 | Expect: OK | Submit: ESP_OK | Uptime: 122734 ms
+[TX] Case: 76 | BASELINE | Session: 5D895BD9 | Seq: 76 | Len: 28 | Expect: OK | Submit: ESP_OK | Uptime: 123735 ms
+[TX] Case: 77 | BASELINE | Session: 5D895BD9 | Seq: 77 | Len: 28 | Expect: OK | Submit: ESP_OK | Uptime: 124736 ms
+[TX] Case: 78 | BASELINE | Session: 5D895BD9 | Seq: 78 | Len: 28 | Expect: OK | Submit: ESP_OK | Uptime: 125737 ms
+[TX] Case: 79 | BASELINE | Session: 5D895BD9 | Seq: 79 | Len: 28 | Expect: OK | Submit: ESP_OK | Uptime: 126738 ms
+[TX] Case: 80 | BASELINE | Session: 5D895BD9 | Seq: 80 | Len: 28 | Expect: OK | Submit: ESP_OK | Uptime: 127739 ms
+[TX] Case: 81 | BASELINE | Session: 5D895BD9 | Seq: 81 | Len: 28 | Expect: OK | Submit: ESP_OK | Uptime: 128740 ms
+[TX] Case: 82 | BASELINE | Session: 5D895BD9 | Seq: 82 | Len: 28 | Expect: OK | Submit: ESP_OK | Uptime: 129741 ms
+[TX] Case: 83 | BASELINE | Session: 5D895BD9 | Seq: 83 | Len: 28 | Expect: OK | Submit: ESP_OK | Uptime: 130742 ms
+[TX] Case: 84 | BASELINE | Session: 5D895BD9 | Seq: 84 | Len: 28 | Expect: OK | Submit: ESP_OK | Uptime: 131743 ms
+[TX] Case: 85 | BASELINE | Session: 5D895BD9 | Seq: 85 | Len: 28 | Expect: OK | Submit: ESP_OK | Uptime: 132744 ms
+[TX] Case: 86 | BASELINE | Session: 5D895BD9 | Seq: 86 | Len: 28 | Expect: OK | Submit: ESP_OK | Uptime: 133745 ms
+[TX] Case: 87 | BASELINE | Session: 5D895BD9 | Seq: 87 | Len: 28 | Expect: OK | Submit: ESP_OK | Uptime: 134746 ms
+[TX] Case: 88 | BASELINE | Session: 5D895BD9 | Seq: 88 | Len: 28 | Expect: OK | Submit: ESP_OK | Uptime: 135747 ms
+[TX] Case: 89 | BASELINE | Session: 5D895BD9 | Seq: 89 | Len: 28 | Expect: OK | Submit: ESP_OK | Uptime: 136748 ms
+[TX] Case: 90 | BASELINE | Session: 5D895BD9 | Seq: 90 | Len: 28 | Expect: OK | Submit: ESP_OK | Uptime: 137749 ms
+[TX] Case: 91 | BASELINE | Session: 5D895BD9 | Seq: 91 | Len: 28 | Expect: OK | Submit: ESP_OK | Uptime: 138750 ms
+[TX] Case: 92 | BASELINE | Session: 5D895BD9 | Seq: 92 | Len: 28 | Expect: OK | Submit: ESP_OK | Uptime: 139751 ms
+[TX] Case: 93 | BASELINE | Session: 5D895BD9 | Seq: 93 | Len: 28 | Expect: OK | Submit: ESP_OK | Uptime: 140752 ms
+[TX] Case: 94 | BASELINE | Session: 5D895BD9 | Seq: 94 | Len: 28 | Expect: OK | Submit: ESP_OK | Uptime: 141753 ms
+[TX] Case: 95 | BASELINE | Session: 5D895BD9 | Seq: 95 | Len: 28 | Expect: OK | Submit: ESP_OK | Uptime: 142754 ms
+[TX] Case: 96 | BASELINE | Session: 5D895BD9 | Seq: 96 | Len: 28 | Expect: OK | Submit: ESP_OK | Uptime: 143755 ms
+[TX] Case: 97 | BASELINE | Session: 5D895BD9 | Seq: 97 | Len: 28 | Expect: OK | Submit: ESP_OK | Uptime: 144756 ms
+[TX] Case: 98 | BASELINE | Session: 5D895BD9 | Seq: 98 | Len: 28 | Expect: OK | Submit: ESP_OK | Uptime: 145757 ms
+[TX] Case: 99 | BASELINE | Session: 5D895BD9 | Seq: 99 | Len: 28 | Expect: OK | Submit: ESP_OK | Uptime: 146758 ms
+[TX] Case: 100 | BASELINE | Session: 5D895BD9 | Seq: 100 | Len: 28 | Expect: OK | Submit: ESP_OK | Uptime: 147759 ms
+[TX] Case: 101 | BAD_LENGTH | Session: 5D895BD9 | Seq: 101 | Len: 27 | Expect: LENGTH | Submit: ESP_OK | Uptime: 148760 ms
+[TX] Case: 102 | BAD_CRC | Session: 5D895BD9 | Seq: 101 | Len: 28 | Expect: CRC | Submit: ESP_OK | Uptime: 149761 ms
+[TX] Case: 103 | BAD_MAGIC | Session: 5D895BD9 | Seq: 101 | Len: 28 | Expect: MAGIC | Submit: ESP_OK | Uptime: 150762 ms
+[TX] Case: 104 | BAD_VERSION | Session: 5D895BD9 | Seq: 101 | Len: 28 | Expect: VERSION | Submit: ESP_OK | Uptime: 151763 ms
+[TX] Case: 105 | BAD_STAGE | Session: 5D895BD9 | Seq: 101 | Len: 28 | Expect: STAGE | Submit: ESP_OK | Uptime: 152764 ms
+[TX] Case: 106 | BAD_CSQ | Session: 5D895BD9 | Seq: 101 | Len: 28 | Expect: CSQ | Submit: ESP_OK | Uptime: 153765 ms
+[TX] Case: 107 | BAD_SIGNAL | Session: 5D895BD9 | Seq: 101 | Len: 28 | Expect: SIGNAL | Submit: ESP_OK | Uptime: 154766 ms
+[TX] Case: 108 | BAD_RSSI | Session: 5D895BD9 | Seq: 101 | Len: 28 | Expect: RSSI | Submit: ESP_OK | Uptime: 155767 ms
+[TX] Case: 109 | RESERVED_FLAGS | Session: 5D895BD9 | Seq: 101 | Len: 28 | Expect: RESERVED_FLAGS | Submit: ESP_OK | Uptime: 156768 ms
+[TX] Case: 110 | INCONSISTENT_FLAGS | Session: 5D895BD9 | Seq: 101 | Len: 28 | Expect: FLAGS | Submit: ESP_OK | Uptime: 157770 ms
+[TX] Case: 111 | ZERO_SEQ | Session: 5D895BD9 | Seq: 0 | Len: 28 | Expect: ZERO_SEQ | Submit: ESP_OK | Uptime: 158772 ms
+[TX] Case: 112 | ZERO_SESSION | Session: 00000000 | Seq: 101 | Len: 28 | Expect: ZERO_SESSION | Submit: ESP_OK | Uptime: 159773 ms
+[TX] Case: 113 | RECOVERY | Session: 5D895BD9 | Seq: 101 | Len: 28 | Expect: OK | Submit: ESP_OK | Uptime: 160775 ms
+[TX] Case: 114 | DUPLICATE_SEQ | Session: 5D895BD9 | Seq: 101 | Len: 28 | Expect: DUPLICATE | Submit: ESP_OK | Uptime: 161776 ms
+[TX] Case: 115 | STALE_SEQ | Session: 5D895BD9 | Seq: 100 | Len: 28 | Expect: STALE | Submit: ESP_OK | Uptime: 162778 ms
+[TX] Case: 116 | INTENTIONAL_GAP | Session: 5D895BD9 | Seq: 103 | Len: 28 | Expect: OK | Submit: ESP_OK | Uptime: 163779 ms
+[TX] Case: 117 | AFTER_GAP | Session: 5D895BD9 | Seq: 104 | Len: 28 | Expect: OK | Submit: ESP_OK | Uptime: 164780 ms
+[TX] Case: 118 | NEW_SESSION | Session: 7704F9E5 | Seq: 1 | Len: 28 | Expect: OK | Submit: ESP_OK | Uptime: 165781 ms
+[TX] Case: 119 | NEW_SESSION | Session: 7704F9E5 | Seq: 2 | Len: 28 | Expect: OK | Submit: ESP_OK | Uptime: 166782 ms
+[TX] Case: 120 | NEW_SESSION | Session: 7704F9E5 | Seq: 3 | Len: 28 | Expect: OK | Submit: ESP_OK | Uptime: 167783 ms
+[TX] Case: 121 | NEW_SESSION | Session: 7704F9E5 | Seq: 4 | Len: 28 | Expect: OK | Submit: ESP_OK | Uptime: 168784 ms
+[TX] Case: 122 | NEW_SESSION | Session: 7704F9E5 | Seq: 5 | Len: 28 | Expect: OK | Submit: ESP_OK | Uptime: 169785 ms
+[TX] Case: 123 | OLD_SESSION_REPLAY | Session: 5D895BD9 | Seq: 1 | Len: 28 | Expect: RETIRED_SESSION | Submit: ESP_OK | Uptime: 170786 ms
+[DONE] Attempts: 123 | Submitted: 123 | Expected accept: 108 | Expected reject: 15

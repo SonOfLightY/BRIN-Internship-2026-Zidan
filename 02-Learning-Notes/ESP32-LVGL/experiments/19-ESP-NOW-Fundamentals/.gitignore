@@ -1,0 +1,7 @@
+.pio/
+.vscode/
+logs/
+src/peer_mac.h
+src/peer_config.h
+protocol_test.exe
+protocol_test

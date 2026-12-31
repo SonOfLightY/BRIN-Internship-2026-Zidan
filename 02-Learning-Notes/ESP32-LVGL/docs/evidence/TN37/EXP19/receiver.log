@@ -1,0 +1,152 @@
+0x1 (POWERON_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+
+configsip: 0, SPIWP:0xee
+
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+
+mode:DIO, clock div:2
+
+load:0x3fff0040,len:4632
+
+load:0x40078000,len:15612
+
+ho 0 tail 12 room 4
+
+load:0x40080400,len:3248
+
+entry 0x4008059c
+
+
+========================
+
+Experiment 19 - ESP-NOW
+
+========================
+
+[INFO] MAC: 00:00:00:00:00:00
+[INFO] Channel: 6
+[PASS] Receiver ready
+
+[RX] Seq: 1 | Received: 1 | Sender uptime: 2652 ms
+[RX] Seq: 2 | Received: 2 | Sender uptime: 3653 ms
+[RX] Seq: 3 | Received: 3 | Sender uptime: 4654 ms
+[RX] Seq: 4 | Received: 4 | Sender uptime: 5655 ms
+[RX] Seq: 5 | Received: 5 | Sender uptime: 6656 ms
+[RX] Seq: 6 | Received: 6 | Sender uptime: 7657 ms
+[RX] Seq: 7 | Received: 7 | Sender uptime: 8658 ms
+[RX] Seq: 8 | Received: 8 | Sender uptime: 9659 ms
+[RX] Seq: 9 | Received: 9 | Sender uptime: 10660 ms
+[RX] Seq: 10 | Received: 10 | Sender uptime: 11661 ms
+[RX] Seq: 11 | Received: 11 | Sender uptime: 12662 ms
+[RX] Seq: 12 | Received: 12 | Sender uptime: 13663 ms
+[RX] Seq: 13 | Received: 13 | Sender uptime: 14664 ms
+[RX] Seq: 14 | Received: 14 | Sender uptime: 15665 ms
+[RX] Seq: 15 | Received: 15 | Sender uptime: 16666 ms
+[RX] Seq: 16 | Received: 16 | Sender uptime: 17667 ms
+[RX] Seq: 17 | Received: 17 | Sender uptime: 18668 ms
+[RX] Seq: 18 | Received: 18 | Sender uptime: 19669 ms
+[RX] Seq: 19 | Received: 19 | Sender uptime: 20670 ms
+[RX] Seq: 20 | Received: 20 | Sender uptime: 21671 ms
+[RX] Seq: 21 | Received: 21 | Sender uptime: 22672 ms
+[RX] Seq: 22 | Received: 22 | Sender uptime: 23673 ms
+[RX] Seq: 23 | Received: 23 | Sender uptime: 24674 ms
+[RX] Seq: 1 | Received: 24 | Sender uptime: 2562 ms
+[RX] Seq: 2 | Received: 25 | Sender uptime: 3563 ms
+[RX] Seq: 3 | Received: 26 | Sender uptime: 4564 ms
+[RX] Seq: 4 | Received: 27 | Sender uptime: 5565 ms
+[RX] Seq: 5 | Received: 28 | Sender uptime: 6566 ms
+[RX] Seq: 6 | Received: 29 | Sender uptime: 7567 ms
+[RX] Seq: 7 | Received: 30 | Sender uptime: 8568 ms
+[RX] Seq: 8 | Received: 31 | Sender uptime: 9569 ms
+[RX] Seq: 9 | Received: 32 | Sender uptime: 10570 ms
+[RX] Seq: 10 | Received: 33 | Sender uptime: 11571 ms
+[RX] Seq: 11 | Received: 34 | Sender uptime: 12572 ms
+[RX] Seq: 12 | Received: 35 | Sender uptime: 13573 ms
+[RX] Seq: 13 | Received: 36 | Sender uptime: 14574 ms
+[RX] Seq: 14 | Received: 37 | Sender uptime: 15575 ms
+[RX] Seq: 15 | Received: 38 | Sender uptime: 16576 ms
+[RX] Seq: 16 | Received: 39 | Sender uptime: 17577 ms
+[RX] Seq: 17 | Received: 40 | Sender uptime: 18578 ms
+[RX] Seq: 18 | Received: 41 | Sender uptime: 19579 ms
+[RX] Seq: 19 | Received: 42 | Sender uptime: 20580 ms
+[RX] Seq: 20 | Received: 43 | Sender uptime: 21581 ms
+[RX] Seq: 21 | Received: 44 | Sender uptime: 22582 ms
+[RX] Seq: 22 | Received: 45 | Sender uptime: 23583 ms
+[RX] Seq: 23 | Received: 46 | Sender uptime: 24584 ms
+[RX] Seq: 24 | Received: 47 | Sender uptime: 25585 ms
+[RX] Seq: 25 | Received: 48 | Sender uptime: 26586 ms
+[RX] Seq: 26 | Received: 49 | Sender uptime: 27587 ms
+[RX] Seq: 27 | Received: 50 | Sender uptime: 28588 ms
+[RX] Seq: 28 | Received: 51 | Sender uptime: 29589 ms
+[RX] Seq: 29 | Received: 52 | Sender uptime: 30590 ms
+[RX] Seq: 30 | Received: 53 | Sender uptime: 31591 ms
+[RX] Seq: 31 | Received: 54 | Sender uptime: 32592 ms
+[RX] Seq: 32 | Received: 55 | Sender uptime: 33593 ms
+[RX] Seq: 33 | Received: 56 | Sender uptime: 34594 ms
+[RX] Seq: 34 | Received: 57 | Sender uptime: 35595 ms
+[RX] Seq: 35 | Received: 58 | Sender uptime: 36596 ms
+[RX] Seq: 36 | Received: 59 | Sender uptime: 37597 ms
+[RX] Seq: 37 | Received: 60 | Sender uptime: 38598 ms
+[RX] Seq: 38 | Received: 61 | Sender uptime: 39599 ms
+[RX] Seq: 39 | Received: 62 | Sender uptime: 40600 ms
+[RX] Seq: 40 | Received: 63 | Sender uptime: 41601 ms
+[RX] Seq: 41 | Received: 64 | Sender uptime: 42602 ms
+[RX] Seq: 42 | Received: 65 | Sender uptime: 43603 ms
+[RX] Seq: 43 | Received: 66 | Sender uptime: 44604 ms
+[RX] Seq: 44 | Received: 67 | Sender uptime: 45605 ms
+[RX] Seq: 45 | Received: 68 | Sender uptime: 46606 ms
+[RX] Seq: 46 | Received: 69 | Sender uptime: 47607 ms
+[RX] Seq: 47 | Received: 70 | Sender uptime: 48608 ms
+[RX] Seq: 48 | Received: 71 | Sender uptime: 49609 ms
+[RX] Seq: 49 | Received: 72 | Sender uptime: 50610 ms
+[RX] Seq: 50 | Received: 73 | Sender uptime: 51611 ms
+[RX] Seq: 51 | Received: 74 | Sender uptime: 52612 ms
+[RX] Seq: 52 | Received: 75 | Sender uptime: 53613 ms
+[RX] Seq: 53 | Received: 76 | Sender uptime: 54614 ms
+[RX] Seq: 54 | Received: 77 | Sender uptime: 55615 ms
+[RX] Seq: 55 | Received: 78 | Sender uptime: 56616 ms
+[RX] Seq: 56 | Received: 79 | Sender uptime: 57617 ms
+[RX] Seq: 57 | Received: 80 | Sender uptime: 58618 ms
+[RX] Seq: 58 | Received: 81 | Sender uptime: 59619 ms
+[RX] Seq: 59 | Received: 82 | Sender uptime: 60620 ms
+[RX] Seq: 60 | Received: 83 | Sender uptime: 61621 ms
+[RX] Seq: 61 | Received: 84 | Sender uptime: 62622 ms
+[RX] Seq: 62 | Received: 85 | Sender uptime: 63623 ms
+[RX] Seq: 63 | Received: 86 | Sender uptime: 64624 ms
+[RX] Seq: 64 | Received: 87 | Sender uptime: 65625 ms
+[RX] Seq: 65 | Received: 88 | Sender uptime: 66626 ms
+[RX] Seq: 66 | Received: 89 | Sender uptime: 67627 ms
+[RX] Seq: 67 | Received: 90 | Sender uptime: 68628 ms
+[RX] Seq: 68 | Received: 91 | Sender uptime: 69629 ms
+[RX] Seq: 69 | Received: 92 | Sender uptime: 70630 ms
+[RX] Seq: 70 | Received: 93 | Sender uptime: 71631 ms
+[RX] Seq: 71 | Received: 94 | Sender uptime: 72632 ms
+[RX] Seq: 72 | Received: 95 | Sender uptime: 73633 ms
+[RX] Seq: 73 | Received: 96 | Sender uptime: 74634 ms
+[RX] Seq: 74 | Received: 97 | Sender uptime: 75635 ms
+[RX] Seq: 75 | Received: 98 | Sender uptime: 76636 ms
+[RX] Seq: 76 | Received: 99 | Sender uptime: 77637 ms
+[RX] Seq: 77 | Received: 100 | Sender uptime: 78638 ms
+[RX] Seq: 78 | Received: 101 | Sender uptime: 79639 ms
+[RX] Seq: 79 | Received: 102 | Sender uptime: 80640 ms
+[RX] Seq: 80 | Received: 103 | Sender uptime: 81641 ms
+[RX] Seq: 81 | Received: 104 | Sender uptime: 82642 ms
+[RX] Seq: 82 | Received: 105 | Sender uptime: 83643 ms
+[RX] Seq: 83 | Received: 106 | Sender uptime: 84644 ms
+[RX] Seq: 84 | Received: 107 | Sender uptime: 85645 ms
+[RX] Seq: 85 | Received: 108 | Sender uptime: 86646 ms
+[RX] Seq: 86 | Received: 109 | Sender uptime: 87647 ms
+[RX] Seq: 87 | Received: 110 | Sender uptime: 88648 ms
+[RX] Seq: 88 | Received: 111 | Sender uptime: 89649 ms
+[RX] Seq: 89 | Received: 112 | Sender uptime: 90650 ms
+[RX] Seq: 90 | Received: 113 | Sender uptime: 91651 ms
+[RX] Seq: 91 | Received: 114 | Sender uptime: 92652 ms
+[RX] Seq: 92 | Received: 115 | Sender uptime: 93653 ms
+[RX] Seq: 93 | Received: 116 | Sender uptime: 94654 ms
+[RX] Seq: 94 | Received: 117 | Sender uptime: 95655 ms
+[RX] Seq: 95 | Received: 118 | Sender uptime: 96656 ms
+[RX] Seq: 96 | Received: 119 | Sender uptime: 97657 ms
+[RX] Seq: 97 | Received: 120 | Sender uptime: 98658 ms
+[RX] Seq: 98 | Received: 121 | Sender uptime: 99659 ms
+[RX] Seq: 99 | Received: 122 | Sender uptime: 100660 ms
+[RX] Seq: 100 | Received: 123 | Sender uptime: 101661 ms

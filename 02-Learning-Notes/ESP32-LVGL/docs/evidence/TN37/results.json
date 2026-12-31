@@ -1,0 +1,118 @@
+{
+  "EXP19": {
+    "tx_complete": 100,
+    "rx_total": 123,
+    "rx_sessions": [
+      23,
+      100
+    ],
+    "unique_complete": 100,
+    "loss_complete": 0,
+    "timing": {
+      "n": 99,
+      "mean_ms": 1001,
+      "min_ms": 1001,
+      "max_ms": 1001,
+      "population_sd_ms": 0.0,
+      "span_ms": 99099,
+      "distribution": {
+        "1001": 99
+      }
+    }
+  },
+  "EXP20": {
+    "sessions": [
+      {
+        "session": "90AEC7D3",
+        "tx": 100,
+        "csq_flags_valid": 100,
+        "stages": {
+          "BOOTING": 5,
+          "SEARCHING": 20,
+          "REGISTERED": 10,
+          "GPRS_READY": 10,
+          "ONLINE": 45,
+          "MQTT_DOWN": 10
+        },
+        "timing": {
+          "n": 99,
+          "mean_ms": 1002,
+          "min_ms": 1002,
+          "max_ms": 1002,
+          "population_sd_ms": 0.0,
+          "span_ms": 99198,
+          "distribution": {
+            "1002": 99
+          }
+        }
+      },
+      {
+        "session": "491546E8",
+        "tx": 100,
+        "csq_flags_valid": 100,
+        "stages": {
+          "BOOTING": 5,
+          "SEARCHING": 20,
+          "REGISTERED": 10,
+          "GPRS_READY": 10,
+          "ONLINE": 45,
+          "MQTT_DOWN": 10
+        },
+        "timing": {
+          "n": 99,
+          "mean_ms": 1002,
+          "min_ms": 1002,
+          "max_ms": 1002,
+          "population_sd_ms": 0.0,
+          "span_ms": 99198,
+          "distribution": {
+            "1002": 99
+          }
+        }
+      }
+    ],
+    "rx2_extract_matches": 99,
+    "rx_final_counters": [
+      100,
+      100
+    ],
+    "rx_counter_source": "screenshots; RX1 full log unavailable, RX2 sequence 1 screenshot only"
+  },
+  "EXP21": {
+    "cases": 123,
+    "accepted": 108,
+    "rejected": 15,
+    "reason_counts": {
+      "LENGTH": 1,
+      "CRC": 1,
+      "MAGIC": 1,
+      "VERSION": 1,
+      "STAGE": 1,
+      "CSQ": 1,
+      "SIGNAL": 1,
+      "RSSI": 1,
+      "RESERVED_FLAGS": 1,
+      "FLAGS": 1,
+      "ZERO_SEQ": 1,
+      "ZERO_SESSION": 1,
+      "DUPLICATE": 1,
+      "STALE": 1,
+      "RETIRED_SESSION": 1
+    },
+    "gap_intentional": 1,
+    "queue_drops": 0,
+    "sessions": 2,
+    "timing": {
+      "n": 122,
+      "mean_ms": 1001.0327868852459,
+      "min_ms": 1001,
+      "max_ms": 1002,
+      "population_sd_ms": 0.17807836870820026,
+      "span_ms": 122126,
+      "distribution": {
+        "1001": 118,
+        "1002": 4
+      }
+    }
+  }
+}

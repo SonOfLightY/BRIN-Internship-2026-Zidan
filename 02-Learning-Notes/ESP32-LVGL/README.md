@@ -255,3 +255,18 @@ acknowledgment, communication timeout, dan recovery.
 
 - [Engineering Learning Hub](../README.md)
 - [Repository utama](../../README.md)
+
+<!-- TN37-ESP-NOW-START -->
+
+## ESP-NOW standalone communication — Experiment 19–21
+
+The next communication phase uses ESP-NOW between the gateway and HMI boards; cellular telemetry remains simulated. No LVGL integration or application ACK in these experiments.
+
+- [Experiment 19 — ESP NOW Fundamentals](experiments/19-ESP-NOW-Fundamentals/README.md)
+- [Experiment 20 — ESP NOW Structured Telemetry](experiments/20-ESP-NOW-Structured-Telemetry/README.md)
+- [Experiment 21 — ESP NOW Payload Validation](experiments/21-ESP-NOW-Payload-Validation/README.md)
+- [TN37 engineering evidence](docs/evidence/TN37/README.md)
+
+![Experiment 21 validation](experiments/21-ESP-NOW-Payload-Validation/images/04-rejection-and-final.png)
+
+<!-- TN37-ESP-NOW-END -->

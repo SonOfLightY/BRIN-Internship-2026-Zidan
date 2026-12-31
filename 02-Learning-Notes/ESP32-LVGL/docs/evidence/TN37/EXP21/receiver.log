@@ -1,0 +1,269 @@
+0x1 (POWERON_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+
+configsip: 0, SPIWP:0xee
+
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+
+mode:DIO, clock div:2
+
+load:0x3fff0040,len:4632
+
+load:0x40078000,len:15612
+
+ho 0 tail 12 room 4
+
+load:0x40080400,len:3248
+
+entry 0x4008059c
+
+
+Experiment 21 - ESP-NOW Payload Validation | SIMULATION
+
+[PASS] CRC32 self-test: CBF43926
+
+[PASS] Local MAC verified | Channel: 6 | Wire: 28 bytes
+[READY] Receiver | Awaiting packets
+
+[SUMMARY] RX: 0 | Accepted: 0 | Rejected: 0 | Sessions: 0 | Gap: 0 | Queue drops: 0
+[REASONS]
+
+[SUMMARY] RX: 0 | Accepted: 0 | Rejected: 0 | Sessions: 0 | Gap: 0 | Queue drops: 0
+[REASONS]
+
+[SUMMARY] RX: 0 | Accepted: 0 | Rejected: 0 | Sessions: 0 | Gap: 0 | Queue drops: 0
+[REASONS]
+
+[SUMMARY] RX: 0 | Accepted: 0 | Rejected: 0 | Sessions: 0 | Gap: 0 | Queue drops: 0
+[REASONS]
+
+[SUMMARY] RX: 0 | Accepted: 0 | Rejected: 0 | Sessions: 0 | Gap: 0 | Queue drops: 0
+[REASONS]
+
+[SESSION] New: 5D895BD9
+[ACCEPT] RX: 1 | Session: 5D895BD9 | Seq: 1 | Stage: 0 | CSQ: 99 | Signal: -1 | RSSI_EST: -32768 | Flags: 0 | Sender uptime: 48660 ms
+[ACCEPT] RX: 2 | Session: 5D895BD9 | Seq: 2 | Stage: 1 | CSQ: 99 | Signal: -1 | RSSI_EST: -32768 | Flags: 0 | Sender uptime: 49661 ms
+[ACCEPT] RX: 3 | Session: 5D895BD9 | Seq: 3 | Stage: 1 | CSQ: 4 | Signal: 13 | RSSI_EST: -105 | Flags: 0 | Sender uptime: 50662 ms
+[ACCEPT] RX: 4 | Session: 5D895BD9 | Seq: 4 | Stage: 2 | CSQ: 12 | Signal: 39 | RSSI_EST: -89 | Flags: 1 | Sender uptime: 51663 ms
+[ACCEPT] RX: 5 | Session: 5D895BD9 | Seq: 5 | Stage: 3 | CSQ: 18 | Signal: 58 | RSSI_EST: -77 | Flags: 3 | Sender uptime: 52664 ms
+[SUMMARY] RX: 5 | Accepted: 5 | Rejected: 0 | Sessions: 1 | Gap: 0 | Queue drops: 0
+[REASONS]
+
+[ACCEPT] RX: 6 | Session: 5D895BD9 | Seq: 6 | Stage: 4 | CSQ: 22 | Signal: 71 | RSSI_EST: -69 | Flags: 7 | Sender uptime: 53665 ms
+[ACCEPT] RX: 7 | Session: 5D895BD9 | Seq: 7 | Stage: 4 | CSQ: 26 | Signal: 84 | RSSI_EST: -61 | Flags: 7 | Sender uptime: 54666 ms
+[ACCEPT] RX: 8 | Session: 5D895BD9 | Seq: 8 | Stage: 4 | CSQ: 31 | Signal: 100 | RSSI_EST: -51 | Flags: 7 | Sender uptime: 55667 ms
+[ACCEPT] RX: 9 | Session: 5D895BD9 | Seq: 9 | Stage: 4 | CSQ: 24 | Signal: 77 | RSSI_EST: -65 | Flags: 7 | Sender uptime: 56668 ms
+[ACCEPT] RX: 10 | Session: 5D895BD9 | Seq: 10 | Stage: 4 | CSQ: 18 | Signal: 58 | RSSI_EST: -77 | Flags: 7 | Sender uptime: 57669 ms
+[ACCEPT] RX: 11 | Session: 5D895BD9 | Seq: 11 | Stage: 4 | CSQ: 9 | Signal: 29 | RSSI_EST: -95 | Flags: 7 | Sender uptime: 58670 ms
+[ACCEPT] RX: 12 | Session: 5D895BD9 | Seq: 12 | Stage: 5 | CSQ: 5 | Signal: 16 | RSSI_EST: -103 | Flags: 3 | Sender uptime: 59671 ms
+[ACCEPT] RX: 13 | Session: 5D895BD9 | Seq: 13 | Stage: 5 | CSQ: 0 | Signal: 0 | RSSI_EST: -113 | Flags: 3 | Sender uptime: 60672 ms
+[ACCEPT] RX: 14 | Session: 5D895BD9 | Seq: 14 | Stage: 1 | CSQ: 99 | Signal: -1 | RSSI_EST: -32768 | Flags: 0 | Sender uptime: 61673 ms
+[ACCEPT] RX: 15 | Session: 5D895BD9 | Seq: 15 | Stage: 1 | CSQ: 7 | Signal: 23 | RSSI_EST: -99 | Flags: 0 | Sender uptime: 62674 ms
+[SUMMARY] RX: 15 | Accepted: 15 | Rejected: 0 | Sessions: 1 | Gap: 0 | Queue drops: 0
+[REASONS]
+
+[ACCEPT] RX: 16 | Session: 5D895BD9 | Seq: 16 | Stage: 2 | CSQ: 14 | Signal: 45 | RSSI_EST: -85 | Flags: 1 | Sender uptime: 63675 ms
+[ACCEPT] RX: 17 | Session: 5D895BD9 | Seq: 17 | Stage: 3 | CSQ: 20 | Signal: 65 | RSSI_EST: -73 | Flags: 3 | Sender uptime: 64676 ms
+[ACCEPT] RX: 18 | Session: 5D895BD9 | Seq: 18 | Stage: 4 | CSQ: 22 | Signal: 71 | RSSI_EST: -69 | Flags: 7 | Sender uptime: 65677 ms
+[ACCEPT] RX: 19 | Session: 5D895BD9 | Seq: 19 | Stage: 4 | CSQ: 25 | Signal: 81 | RSSI_EST: -63 | Flags: 7 | Sender uptime: 66678 ms
+[ACCEPT] RX: 20 | Session: 5D895BD9 | Seq: 20 | Stage: 4 | CSQ: 23 | Signal: 74 | RSSI_EST: -67 | Flags: 7 | Sender uptime: 67679 ms
+[ACCEPT] RX: 21 | Session: 5D895BD9 | Seq: 21 | Stage: 0 | CSQ: 99 | Signal: -1 | RSSI_EST: -32768 | Flags: 0 | Sender uptime: 68680 ms
+[ACCEPT] RX: 22 | Session: 5D895BD9 | Seq: 22 | Stage: 1 | CSQ: 99 | Signal: -1 | RSSI_EST: -32768 | Flags: 0 | Sender uptime: 69681 ms
+[ACCEPT] RX: 23 | Session: 5D895BD9 | Seq: 23 | Stage: 1 | CSQ: 4 | Signal: 13 | RSSI_EST: -105 | Flags: 0 | Sender uptime: 70682 ms
+[ACCEPT] RX: 24 | Session: 5D895BD9 | Seq: 24 | Stage: 2 | CSQ: 12 | Signal: 39 | RSSI_EST: -89 | Flags: 1 | Sender uptime: 71683 ms
+[ACCEPT] RX: 25 | Session: 5D895BD9 | Seq: 25 | Stage: 3 | CSQ: 18 | Signal: 58 | RSSI_EST: -77 | Flags: 3 | Sender uptime: 72684 ms
+[SUMMARY] RX: 25 | Accepted: 25 | Rejected: 0 | Sessions: 1 | Gap: 0 | Queue drops: 0
+[REASONS]
+
+[ACCEPT] RX: 26 | Session: 5D895BD9 | Seq: 26 | Stage: 4 | CSQ: 22 | Signal: 71 | RSSI_EST: -69 | Flags: 7 | Sender uptime: 73685 ms
+[ACCEPT] RX: 27 | Session: 5D895BD9 | Seq: 27 | Stage: 4 | CSQ: 26 | Signal: 84 | RSSI_EST: -61 | Flags: 7 | Sender uptime: 74686 ms
+[ACCEPT] RX: 28 | Session: 5D895BD9 | Seq: 28 | Stage: 4 | CSQ: 31 | Signal: 100 | RSSI_EST: -51 | Flags: 7 | Sender uptime: 75687 ms
+[ACCEPT] RX: 29 | Session: 5D895BD9 | Seq: 29 | Stage: 4 | CSQ: 24 | Signal: 77 | RSSI_EST: -65 | Flags: 7 | Sender uptime: 76688 ms
+[ACCEPT] RX: 30 | Session: 5D895BD9 | Seq: 30 | Stage: 4 | CSQ: 18 | Signal: 58 | RSSI_EST: -77 | Flags: 7 | Sender uptime: 77689 ms
+[ACCEPT] RX: 31 | Session: 5D895BD9 | Seq: 31 | Stage: 4 | CSQ: 9 | Signal: 29 | RSSI_EST: -95 | Flags: 7 | Sender uptime: 78690 ms
+[ACCEPT] RX: 32 | Session: 5D895BD9 | Seq: 32 | Stage: 5 | CSQ: 5 | Signal: 16 | RSSI_EST: -103 | Flags: 3 | Sender uptime: 79691 ms
+[ACCEPT] RX: 33 | Session: 5D895BD9 | Seq: 33 | Stage: 5 | CSQ: 0 | Signal: 0 | RSSI_EST: -113 | Flags: 3 | Sender uptime: 80692 ms
+[ACCEPT] RX: 34 | Session: 5D895BD9 | Seq: 34 | Stage: 1 | CSQ: 99 | Signal: -1 | RSSI_EST: -32768 | Flags: 0 | Sender uptime: 81693 ms
+[ACCEPT] RX: 35 | Session: 5D895BD9 | Seq: 35 | Stage: 1 | CSQ: 7 | Signal: 23 | RSSI_EST: -99 | Flags: 0 | Sender uptime: 82694 ms
+[SUMMARY] RX: 35 | Accepted: 35 | Rejected: 0 | Sessions: 1 | Gap: 0 | Queue drops: 0
+[REASONS]
+
+[ACCEPT] RX: 36 | Session: 5D895BD9 | Seq: 36 | Stage: 2 | CSQ: 14 | Signal: 45 | RSSI_EST: -85 | Flags: 1 | Sender uptime: 83695 ms
+[ACCEPT] RX: 37 | Session: 5D895BD9 | Seq: 37 | Stage: 3 | CSQ: 20 | Signal: 65 | RSSI_EST: -73 | Flags: 3 | Sender uptime: 84696 ms
+[ACCEPT] RX: 38 | Session: 5D895BD9 | Seq: 38 | Stage: 4 | CSQ: 22 | Signal: 71 | RSSI_EST: -69 | Flags: 7 | Sender uptime: 85697 ms
+[ACCEPT] RX: 39 | Session: 5D895BD9 | Seq: 39 | Stage: 4 | CSQ: 25 | Signal: 81 | RSSI_EST: -63 | Flags: 7 | Sender uptime: 86698 ms
+[ACCEPT] RX: 40 | Session: 5D895BD9 | Seq: 40 | Stage: 4 | CSQ: 23 | Signal: 74 | RSSI_EST: -67 | Flags: 7 | Sender uptime: 87699 ms
+[ACCEPT] RX: 41 | Session: 5D895BD9 | Seq: 41 | Stage: 0 | CSQ: 99 | Signal: -1 | RSSI_EST: -32768 | Flags: 0 | Sender uptime: 88700 ms
+[ACCEPT] RX: 42 | Session: 5D895BD9 | Seq: 42 | Stage: 1 | CSQ: 99 | Signal: -1 | RSSI_EST: -32768 | Flags: 0 | Sender uptime: 89701 ms
+[ACCEPT] RX: 43 | Session: 5D895BD9 | Seq: 43 | Stage: 1 | CSQ: 4 | Signal: 13 | RSSI_EST: -105 | Flags: 0 | Sender uptime: 90702 ms
+[ACCEPT] RX: 44 | Session: 5D895BD9 | Seq: 44 | Stage: 2 | CSQ: 12 | Signal: 39 | RSSI_EST: -89 | Flags: 1 | Sender uptime: 91703 ms
+[ACCEPT] RX: 45 | Session: 5D895BD9 | Seq: 45 | Stage: 3 | CSQ: 18 | Signal: 58 | RSSI_EST: -77 | Flags: 3 | Sender uptime: 92704 ms
+[SUMMARY] RX: 45 | Accepted: 45 | Rejected: 0 | Sessions: 1 | Gap: 0 | Queue drops: 0
+[REASONS]
+
+[ACCEPT] RX: 46 | Session: 5D895BD9 | Seq: 46 | Stage: 4 | CSQ: 22 | Signal: 71 | RSSI_EST: -69 | Flags: 7 | Sender uptime: 93705 ms
+[ACCEPT] RX: 47 | Session: 5D895BD9 | Seq: 47 | Stage: 4 | CSQ: 26 | Signal: 84 | RSSI_EST: -61 | Flags: 7 | Sender uptime: 94706 ms
+[ACCEPT] RX: 48 | Session: 5D895BD9 | Seq: 48 | Stage: 4 | CSQ: 31 | Signal: 100 | RSSI_EST: -51 | Flags: 7 | Sender uptime: 95707 ms
+[ACCEPT] RX: 49 | Session: 5D895BD9 | Seq: 49 | Stage: 4 | CSQ: 24 | Signal: 77 | RSSI_EST: -65 | Flags: 7 | Sender uptime: 96708 ms
+[ACCEPT] RX: 50 | Session: 5D895BD9 | Seq: 50 | Stage: 4 | CSQ: 18 | Signal: 58 | RSSI_EST: -77 | Flags: 7 | Sender uptime: 97709 ms
+[ACCEPT] RX: 51 | Session: 5D895BD9 | Seq: 51 | Stage: 4 | CSQ: 9 | Signal: 29 | RSSI_EST: -95 | Flags: 7 | Sender uptime: 98710 ms
+[ACCEPT] RX: 52 | Session: 5D895BD9 | Seq: 52 | Stage: 5 | CSQ: 5 | Signal: 16 | RSSI_EST: -103 | Flags: 3 | Sender uptime: 99711 ms
+[ACCEPT] RX: 53 | Session: 5D895BD9 | Seq: 53 | Stage: 5 | CSQ: 0 | Signal: 0 | RSSI_EST: -113 | Flags: 3 | Sender uptime: 100712 ms
+[ACCEPT] RX: 54 | Session: 5D895BD9 | Seq: 54 | Stage: 1 | CSQ: 99 | Signal: -1 | RSSI_EST: -32768 | Flags: 0 | Sender uptime: 101713 ms
+[ACCEPT] RX: 55 | Session: 5D895BD9 | Seq: 55 | Stage: 1 | CSQ: 7 | Signal: 23 | RSSI_EST: -99 | Flags: 0 | Sender uptime: 102714 ms
+[SUMMARY] RX: 55 | Accepted: 55 | Rejected: 0 | Sessions: 1 | Gap: 0 | Queue drops: 0
+[REASONS]
+
+[ACCEPT] RX: 56 | Session: 5D895BD9 | Seq: 56 | Stage: 2 | CSQ: 14 | Signal: 45 | RSSI_EST: -85 | Flags: 1 | Sender uptime: 103715 ms
+[ACCEPT] RX: 57 | Session: 5D895BD9 | Seq: 57 | Stage: 3 | CSQ: 20 | Signal: 65 | RSSI_EST: -73 | Flags: 3 | Sender uptime: 104716 ms
+[ACCEPT] RX: 58 | Session: 5D895BD9 | Seq: 58 | Stage: 4 | CSQ: 22 | Signal: 71 | RSSI_EST: -69 | Flags: 7 | Sender uptime: 105717 ms
+[ACCEPT] RX: 59 | Session: 5D895BD9 | Seq: 59 | Stage: 4 | CSQ: 25 | Signal: 81 | RSSI_EST: -63 | Flags: 7 | Sender uptime: 106718 ms
+[ACCEPT] RX: 60 | Session: 5D895BD9 | Seq: 60 | Stage: 4 | CSQ: 23 | Signal: 74 | RSSI_EST: -67 | Flags: 7 | Sender uptime: 107719 ms
+[ACCEPT] RX: 61 | Session: 5D895BD9 | Seq: 61 | Stage: 0 | CSQ: 99 | Signal: -1 | RSSI_EST: -32768 | Flags: 0 | Sender uptime: 108720 ms
+[ACCEPT] RX: 62 | Session: 5D895BD9 | Seq: 62 | Stage: 1 | CSQ: 99 | Signal: -1 | RSSI_EST: -32768 | Flags: 0 | Sender uptime: 109721 ms
+[ACCEPT] RX: 63 | Session: 5D895BD9 | Seq: 63 | Stage: 1 | CSQ: 4 | Signal: 13 | RSSI_EST: -105 | Flags: 0 | Sender uptime: 110722 ms
+[ACCEPT] RX: 64 | Session: 5D895BD9 | Seq: 64 | Stage: 2 | CSQ: 12 | Signal: 39 | RSSI_EST: -89 | Flags: 1 | Sender uptime: 111723 ms
+[ACCEPT] RX: 65 | Session: 5D895BD9 | Seq: 65 | Stage: 3 | CSQ: 18 | Signal: 58 | RSSI_EST: -77 | Flags: 3 | Sender uptime: 112724 ms
+[SUMMARY] RX: 65 | Accepted: 65 | Rejected: 0 | Sessions: 1 | Gap: 0 | Queue drops: 0
+[REASONS]
+
+[ACCEPT] RX: 66 | Session: 5D895BD9 | Seq: 66 | Stage: 4 | CSQ: 22 | Signal: 71 | RSSI_EST: -69 | Flags: 7 | Sender uptime: 113725 ms
+[ACCEPT] RX: 67 | Session: 5D895BD9 | Seq: 67 | Stage: 4 | CSQ: 26 | Signal: 84 | RSSI_EST: -61 | Flags: 7 | Sender uptime: 114726 ms
+[ACCEPT] RX: 68 | Session: 5D895BD9 | Seq: 68 | Stage: 4 | CSQ: 31 | Signal: 100 | RSSI_EST: -51 | Flags: 7 | Sender uptime: 115727 ms
+[ACCEPT] RX: 69 | Session: 5D895BD9 | Seq: 69 | Stage: 4 | CSQ: 24 | Signal: 77 | RSSI_EST: -65 | Flags: 7 | Sender uptime: 116728 ms
+[ACCEPT] RX: 70 | Session: 5D895BD9 | Seq: 70 | Stage: 4 | CSQ: 18 | Signal: 58 | RSSI_EST: -77 | Flags: 7 | Sender uptime: 117729 ms
+[ACCEPT] RX: 71 | Session: 5D895BD9 | Seq: 71 | Stage: 4 | CSQ: 9 | Signal: 29 | RSSI_EST: -95 | Flags: 7 | Sender uptime: 118730 ms
+[ACCEPT] RX: 72 | Session: 5D895BD9 | Seq: 72 | Stage: 5 | CSQ: 5 | Signal: 16 | RSSI_EST: -103 | Flags: 3 | Sender uptime: 119731 ms
+[ACCEPT] RX: 73 | Session: 5D895BD9 | Seq: 73 | Stage: 5 | CSQ: 0 | Signal: 0 | RSSI_EST: -113 | Flags: 3 | Sender uptime: 120732 ms
+[ACCEPT] RX: 74 | Session: 5D895BD9 | Seq: 74 | Stage: 1 | CSQ: 99 | Signal: -1 | RSSI_EST: -32768 | Flags: 0 | Sender uptime: 121733 ms
+[ACCEPT] RX: 75 | Session: 5D895BD9 | Seq: 75 | Stage: 1 | CSQ: 7 | Signal: 23 | RSSI_EST: -99 | Flags: 0 | Sender uptime: 122734 ms
+[SUMMARY] RX: 75 | Accepted: 75 | Rejected: 0 | Sessions: 1 | Gap: 0 | Queue drops: 0
+[REASONS]
+
+[ACCEPT] RX: 76 | Session: 5D895BD9 | Seq: 76 | Stage: 2 | CSQ: 14 | Signal: 45 | RSSI_EST: -85 | Flags: 1 | Sender uptime: 123735 ms
+[ACCEPT] RX: 77 | Session: 5D895BD9 | Seq: 77 | Stage: 3 | CSQ: 20 | Signal: 65 | RSSI_EST: -73 | Flags: 3 | Sender uptime: 124736 ms
+[ACCEPT] RX: 78 | Session: 5D895BD9 | Seq: 78 | Stage: 4 | CSQ: 22 | Signal: 71 | RSSI_EST: -69 | Flags: 7 | Sender uptime: 125737 ms
+[ACCEPT] RX: 79 | Session: 5D895BD9 | Seq: 79 | Stage: 4 | CSQ: 25 | Signal: 81 | RSSI_EST: -63 | Flags: 7 | Sender uptime: 126738 ms
+[ACCEPT] RX: 80 | Session: 5D895BD9 | Seq: 80 | Stage: 4 | CSQ: 23 | Signal: 74 | RSSI_EST: -67 | Flags: 7 | Sender uptime: 127739 ms
+[ACCEPT] RX: 81 | Session: 5D895BD9 | Seq: 81 | Stage: 0 | CSQ: 99 | Signal: -1 | RSSI_EST: -32768 | Flags: 0 | Sender uptime: 128740 ms
+[ACCEPT] RX: 82 | Session: 5D895BD9 | Seq: 82 | Stage: 1 | CSQ: 99 | Signal: -1 | RSSI_EST: -32768 | Flags: 0 | Sender uptime: 129741 ms
+[ACCEPT] RX: 83 | Session: 5D895BD9 | Seq: 83 | Stage: 1 | CSQ: 4 | Signal: 13 | RSSI_EST: -105 | Flags: 0 | Sender uptime: 130742 ms
+[ACCEPT] RX: 84 | Session: 5D895BD9 | Seq: 84 | Stage: 2 | CSQ: 12 | Signal: 39 | RSSI_EST: -89 | Flags: 1 | Sender uptime: 131743 ms
+[ACCEPT] RX: 85 | Session: 5D895BD9 | Seq: 85 | Stage: 3 | CSQ: 18 | Signal: 58 | RSSI_EST: -77 | Flags: 3 | Sender uptime: 132744 ms
+[SUMMARY] RX: 85 | Accepted: 85 | Rejected: 0 | Sessions: 1 | Gap: 0 | Queue drops: 0
+[REASONS]
+
+[ACCEPT] RX: 86 | Session: 5D895BD9 | Seq: 86 | Stage: 4 | CSQ: 22 | Signal: 71 | RSSI_EST: -69 | Flags: 7 | Sender uptime: 133745 ms
+[ACCEPT] RX: 87 | Session: 5D895BD9 | Seq: 87 | Stage: 4 | CSQ: 26 | Signal: 84 | RSSI_EST: -61 | Flags: 7 | Sender uptime: 134746 ms
+[ACCEPT] RX: 88 | Session: 5D895BD9 | Seq: 88 | Stage: 4 | CSQ: 31 | Signal: 100 | RSSI_EST: -51 | Flags: 7 | Sender uptime: 135747 ms
+[ACCEPT] RX: 89 | Session: 5D895BD9 | Seq: 89 | Stage: 4 | CSQ: 24 | Signal: 77 | RSSI_EST: -65 | Flags: 7 | Sender uptime: 136748 ms
+[ACCEPT] RX: 90 | Session: 5D895BD9 | Seq: 90 | Stage: 4 | CSQ: 18 | Signal: 58 | RSSI_EST: -77 | Flags: 7 | Sender uptime: 137749 ms
+[ACCEPT] RX: 91 | Session: 5D895BD9 | Seq: 91 | Stage: 4 | CSQ: 9 | Signal: 29 | RSSI_EST: -95 | Flags: 7 | Sender uptime: 138750 ms
+[ACCEPT] RX: 92 | Session: 5D895BD9 | Seq: 92 | Stage: 5 | CSQ: 5 | Signal: 16 | RSSI_EST: -103 | Flags: 3 | Sender uptime: 139751 ms
+[ACCEPT] RX: 93 | Session: 5D895BD9 | Seq: 93 | Stage: 5 | CSQ: 0 | Signal: 0 | RSSI_EST: -113 | Flags: 3 | Sender uptime: 140752 ms
+[ACCEPT] RX: 94 | Session: 5D895BD9 | Seq: 94 | Stage: 1 | CSQ: 99 | Signal: -1 | RSSI_EST: -32768 | Flags: 0 | Sender uptime: 141753 ms
+[ACCEPT] RX: 95 | Session: 5D895BD9 | Seq: 95 | Stage: 1 | CSQ: 7 | Signal: 23 | RSSI_EST: -99 | Flags: 0 | Sender uptime: 142754 ms
+[SUMMARY] RX: 95 | Accepted: 95 | Rejected: 0 | Sessions: 1 | Gap: 0 | Queue drops: 0
+[REASONS]
+
+[ACCEPT] RX: 96 | Session: 5D895BD9 | Seq: 96 | Stage: 2 | CSQ: 14 | Signal: 45 | RSSI_EST: -85 | Flags: 1 | Sender uptime: 143755 ms
+[ACCEPT] RX: 97 | Session: 5D895BD9 | Seq: 97 | Stage: 3 | CSQ: 20 | Signal: 65 | RSSI_EST: -73 | Flags: 3 | Sender uptime: 144756 ms
+[ACCEPT] RX: 98 | Session: 5D895BD9 | Seq: 98 | Stage: 4 | CSQ: 22 | Signal: 71 | RSSI_EST: -69 | Flags: 7 | Sender uptime: 145757 ms
+[ACCEPT] RX: 99 | Session: 5D895BD9 | Seq: 99 | Stage: 4 | CSQ: 25 | Signal: 81 | RSSI_EST: -63 | Flags: 7 | Sender uptime: 146758 ms
+[ACCEPT] RX: 100 | Session: 5D895BD9 | Seq: 100 | Stage: 4 | CSQ: 23 | Signal: 74 | RSSI_EST: -67 | Flags: 7 | Sender uptime: 147759 ms
+[REJECT] RX: 101 | Reason: LENGTH | Len: 27
+[REJECT] RX: 102 | Reason: CRC | Len: 28
+[REJECT] RX: 103 | Reason: MAGIC | Len: 28
+[REJECT] RX: 104 | Reason: VERSION | Len: 28
+[REJECT] RX: 105 | Reason: STAGE | Len: 28
+[SUMMARY] RX: 105 | Accepted: 100 | Rejected: 5 | Sessions: 1 | Gap: 0 | Queue drops: 0
+[REASONS] LENGTH=1 CRC=1 MAGIC=1 VERSION=1 STAGE=1
+
+[REJECT] RX: 106 | Reason: CSQ | Len: 28
+[REJECT] RX: 107 | Reason: SIGNAL | Len: 28
+[REJECT] RX: 108 | Reason: RSSI | Len: 28
+[REJECT] RX: 109 | Reason: RESERVED_FLAGS | Len: 28
+[REJECT] RX: 110 | Reason: FLAGS | Len: 28
+[REJECT] RX: 111 | Reason: ZERO_SEQ | Len: 28
+[REJECT] RX: 112 | Reason: ZERO_SESSION | Len: 28
+[ACCEPT] RX: 113 | Session: 5D895BD9 | Seq: 101 | Stage: 0 | CSQ: 99 | Signal: -1 | RSSI_EST: -32768 | Flags: 0 | Sender uptime: 160775 ms
+[REJECT] RX: 114 | Reason: DUPLICATE | Len: 28
+[REJECT] RX: 115 | Reason: STALE | Len: 28
+[SUMMARY] RX: 115 | Accepted: 101 | Rejected: 14 | Sessions: 1 | Gap: 0 | Queue drops: 0
+[REASONS] LENGTH=1 CRC=1 MAGIC=1 VERSION=1 STAGE=1 CSQ=1 SIGNAL=1 RSSI=1 RESERVED_FLAGS=1 FLAGS=1 ZERO_SEQ=1 ZERO_SESSION=1 DUPLICATE=1 STALE=1
+
+[GAP] Missing: 1
+[ACCEPT] RX: 116 | Session: 5D895BD9 | Seq: 103 | Stage: 1 | CSQ: 4 | Signal: 13 | RSSI_EST: -105 | Flags: 0 | Sender uptime: 163779 ms
+[ACCEPT] RX: 117 | Session: 5D895BD9 | Seq: 104 | Stage: 2 | CSQ: 12 | Signal: 39 | RSSI_EST: -89 | Flags: 1 | Sender uptime: 164780 ms
+[SESSION] New: 7704F9E5
+[ACCEPT] RX: 118 | Session: 7704F9E5 | Seq: 1 | Stage: 0 | CSQ: 99 | Signal: -1 | RSSI_EST: -32768 | Flags: 0 | Sender uptime: 165781 ms
+[ACCEPT] RX: 119 | Session: 7704F9E5 | Seq: 2 | Stage: 1 | CSQ: 99 | Signal: -1 | RSSI_EST: -32768 | Flags: 0 | Sender uptime: 166782 ms
+[ACCEPT] RX: 120 | Session: 7704F9E5 | Seq: 3 | Stage: 1 | CSQ: 4 | Signal: 13 | RSSI_EST: -105 | Flags: 0 | Sender uptime: 167783 ms
+[ACCEPT] RX: 121 | Session: 7704F9E5 | Seq: 4 | Stage: 2 | CSQ: 12 | Signal: 39 | RSSI_EST: -89 | Flags: 1 | Sender uptime: 168784 ms
+[ACCEPT] RX: 122 | Session: 7704F9E5 | Seq: 5 | Stage: 3 | CSQ: 18 | Signal: 58 | RSSI_EST: -77 | Flags: 3 | Sender uptime: 169785 ms
+[REJECT] RX: 123 | Reason: RETIRED_SESSION | Len: 28
+[SUMMARY] RX: 123 | Accepted: 108 | Rejected: 15 | Sessions: 2 | Gap: 1 | Queue drops: 0
+[REASONS] LENGTH=1 CRC=1 MAGIC=1 VERSION=1 STAGE=1 CSQ=1 SIGNAL=1 RSSI=1 RESERVED_FLAGS=1 FLAGS=1 ZERO_SEQ=1 ZERO_SESSION=1 DUPLICATE=1 STALE=1 RETIRED_SESSION=1
+
+[SUMMARY] RX: 123 | Accepted: 108 | Rejected: 15 | Sessions: 2 | Gap: 1 | Queue drops: 0
+[REASONS] LENGTH=1 CRC=1 MAGIC=1 VERSION=1 STAGE=1 CSQ=1 SIGNAL=1 RSSI=1 RESERVED_FLAGS=1 FLAGS=1 ZERO_SEQ=1 ZERO_SESSION=1 DUPLICATE=1 STALE=1 RETIRED_SESSION=1
+
+[SUMMARY] RX: 123 | Accepted: 108 | Rejected: 15 | Sessions: 2 | Gap: 1 | Queue drops: 0
+[REASONS] LENGTH=1 CRC=1 MAGIC=1 VERSION=1 STAGE=1 CSQ=1 SIGNAL=1 RSSI=1 RESERVED_FLAGS=1 FLAGS=1 ZERO_SEQ=1 ZERO_SESSION=1 DUPLICATE=1 STALE=1 RETIRED_SESSION=1
+
+[SUMMARY] RX: 123 | Accepted: 108 | Rejected: 15 | Sessions: 2 | Gap: 1 | Queue drops: 0
+[REASONS] LENGTH=1 CRC=1 MAGIC=1 VERSION=1 STAGE=1 CSQ=1 SIGNAL=1 RSSI=1 RESERVED_FLAGS=1 FLAGS=1 ZERO_SEQ=1 ZERO_SESSION=1 DUPLICATE=1 STALE=1 RETIRED_SESSION=1
+
+[SUMMARY] RX: 123 | Accepted: 108 | Rejected: 15 | Sessions: 2 | Gap: 1 | Queue drops: 0
+[REASONS] LENGTH=1 CRC=1 MAGIC=1 VERSION=1 STAGE=1 CSQ=1 SIGNAL=1 RSSI=1 RESERVED_FLAGS=1 FLAGS=1 ZERO_SEQ=1 ZERO_SESSION=1 DUPLICATE=1 STALE=1 RETIRED_SESSION=1
+
+[SUMMARY] RX: 123 | Accepted: 108 | Rejected: 15 | Sessions: 2 | Gap: 1 | Queue drops: 0
+[REASONS] LENGTH=1 CRC=1 MAGIC=1 VERSION=1 STAGE=1 CSQ=1 SIGNAL=1 RSSI=1 RESERVED_FLAGS=1 FLAGS=1 ZERO_SEQ=1 ZERO_SESSION=1 DUPLICATE=1 STALE=1 RETIRED_SESSION=1
+
+[SUMMARY] RX: 123 | Accepted: 108 | Rejected: 15 | Sessions: 2 | Gap: 1 | Queue drops: 0
+[REASONS] LENGTH=1 CRC=1 MAGIC=1 VERSION=1 STAGE=1 CSQ=1 SIGNAL=1 RSSI=1 RESERVED_FLAGS=1 FLAGS=1 ZERO_SEQ=1 ZERO_SESSION=1 DUPLICATE=1 STALE=1 RETIRED_SESSION=1
+
+[SUMMARY] RX: 123 | Accepted: 108 | Rejected: 15 | Sessions: 2 | Gap: 1 | Queue drops: 0
+[REASONS] LENGTH=1 CRC=1 MAGIC=1 VERSION=1 STAGE=1 CSQ=1 SIGNAL=1 RSSI=1 RESERVED_FLAGS=1 FLAGS=1 ZERO_SEQ=1 ZERO_SESSION=1 DUPLICATE=1 STALE=1 RETIRED_SESSION=1
+
+[SUMMARY] RX: 123 | Accepted: 108 | Rejected: 15 | Sessions: 2 | Gap: 1 | Queue drops: 0
+[REASONS] LENGTH=1 CRC=1 MAGIC=1 VERSION=1 STAGE=1 CSQ=1 SIGNAL=1 RSSI=1 RESERVED_FLAGS=1 FLAGS=1 ZERO_SEQ=1 ZERO_SESSION=1 DUPLICATE=1 STALE=1 RETIRED_SESSION=1
+
+[SUMMARY] RX: 123 | Accepted: 108 | Rejected: 15 | Sessions: 2 | Gap: 1 | Queue drops: 0
+[REASONS] LENGTH=1 CRC=1 MAGIC=1 VERSION=1 STAGE=1 CSQ=1 SIGNAL=1 RSSI=1 RESERVED_FLAGS=1 FLAGS=1 ZERO_SEQ=1 ZERO_SESSION=1 DUPLICATE=1 STALE=1 RETIRED_SESSION=1
+
+[SUMMARY] RX: 123 | Accepted: 108 | Rejected: 15 | Sessions: 2 | Gap: 1 | Queue drops: 0
+[REASONS] LENGTH=1 CRC=1 MAGIC=1 VERSION=1 STAGE=1 CSQ=1 SIGNAL=1 RSSI=1 RESERVED_FLAGS=1 FLAGS=1 ZERO_SEQ=1 ZERO_SESSION=1 DUPLICATE=1 STALE=1 RETIRED_SESSION=1
+
+[SUMMARY] RX: 123 | Accepted: 108 | Rejected: 15 | Sessions: 2 | Gap: 1 | Queue drops: 0
+[REASONS] LENGTH=1 CRC=1 MAGIC=1 VERSION=1 STAGE=1 CSQ=1 SIGNAL=1 RSSI=1 RESERVED_FLAGS=1 FLAGS=1 ZERO_SEQ=1 ZERO_SESSION=1 DUPLICATE=1 STALE=1 RETIRED_SESSION=1
+
+[SUMMARY] RX: 123 | Accepted: 108 | Rejected: 15 | Sessions: 2 | Gap: 1 | Queue drops: 0
+[REASONS] LENGTH=1 CRC=1 MAGIC=1 VERSION=1 STAGE=1 CSQ=1 SIGNAL=1 RSSI=1 RESERVED_FLAGS=1 FLAGS=1 ZERO_SEQ=1 ZERO_SESSION=1 DUPLICATE=1 STALE=1 RETIRED_SESSION=1
+
+[SUMMARY] RX: 123 | Accepted: 108 | Rejected: 15 | Sessions: 2 | Gap: 1 | Queue drops: 0
+[REASONS] LENGTH=1 CRC=1 MAGIC=1 VERSION=1 STAGE=1 CSQ=1 SIGNAL=1 RSSI=1 RESERVED_FLAGS=1 FLAGS=1 ZERO_SEQ=1 ZERO_SESSION=1 DUPLICATE=1 STALE=1 RETIRED_SESSION=1
+
+[SUMMARY] RX: 123 | Accepted: 108 | Rejected: 15 | Sessions: 2 | Gap: 1 | Queue drops: 0
+[REASONS] LENGTH=1 CRC=1 MAGIC=1 VERSION=1 STAGE=1 CSQ=1 SIGNAL=1 RSSI=1 RESERVED_FLAGS=1 FLAGS=1 ZERO_SEQ=1 ZERO_SESSION=1 DUPLICATE=1 STALE=1 RETIRED_SESSION=1
+
+[SUMMARY] RX: 123 | Accepted: 108 | Rejected: 15 | Sessions: 2 | Gap: 1 | Queue drops: 0
+[REASONS] LENGTH=1 CRC=1 MAGIC=1 VERSION=1 STAGE=1 CSQ=1 SIGNAL=1 RSSI=1 RESERVED_FLAGS=1 FLAGS=1 ZERO_SEQ=1 ZERO_SESSION=1 DUPLICATE=1 STALE=1 RETIRED_SESSION=1
+
+[SUMMARY] RX: 123 | Accepted: 108 | Rejected: 15 | Sessions: 2 | Gap: 1 | Queue drops: 0
+[REASONS] LENGTH=1 CRC=1 MAGIC=1 VERSION=1 STAGE=1 CSQ=1 SIGNAL=1 RSSI=1 RESERVED_FLAGS=1 FLAGS=1 ZERO_SEQ=1 ZERO_SESSION=1 DUPLICATE=1 STALE=1 RETIRED_SESSION=1
+
+[SUMMARY] RX: 123 | Accepted: 108 | Rejected: 15 | Sessions: 2 | Gap: 1 | Queue drops: 0
+[REASONS] LENGTH=1 CRC=1 MAGIC=1 VERSION=1 STAGE=1 CSQ=1 SIGNAL=1 RSSI=1 RESERVED_FLAGS=1 FLAGS=1 ZERO_SEQ=1 ZERO_SESSION=1 DUPLICATE=1 STALE=1 RETIRED_SESSION=1
+
+[SUMMARY] RX: 123 | Accepted: 108 | Rejected: 15 | Sessions: 2 | Gap: 1 | Queue drops: 0
+[REASONS] LENGTH=1 CRC=1 MAGIC=1 VERSION=1 STAGE=1 CSQ=1 SIGNAL=1 RSSI=1 RESERVED_FLAGS=1 FLAGS=1 ZERO_SEQ=1 ZERO_SESSION=1 DUPLICATE=1 STALE=1 RETIRED_SESSION=1
+
+[SUMMARY] RX: 123 | Accepted: 108 | Rejected: 15 | Sessions: 2 | Gap: 1 | Queue drops: 0
+[REASONS] LENGTH=1 CRC=1 MAGIC=1 VERSION=1 STAGE=1 CSQ=1 SIGNAL=1 RSSI=1 RESERVED_FLAGS=1 FLAGS=1 ZERO_SEQ=1 ZERO_SESSION=1 DUPLICATE=1 STALE=1 RETIRED_SESSION=1
+
+[SUMMARY] RX: 123 | Accepted: 108 | Rejected: 15 | Sessions: 2 | Gap: 1 | Queue drops: 0
+[REASONS] LENGTH=1 CRC=1 MAGIC=1 VERSION=1 STAGE=1 CSQ=1 SIGNAL=1 RSSI=1 RESERVED_FLAGS=1 FLAGS=1 ZERO_SEQ=1 ZERO_SESSION=1 DUPLICATE=1 STALE=1 RETIRED_SESSION=1
+
+[SUMMARY] RX: 123 | Accepted: 108 | Rejected: 15 | Sessions: 2 | Gap: 1 | Queue drops: 0
+[REASONS] LENGTH=1 CRC=1 MAGIC=1 VERSION=1 STAGE=1 CSQ=1 SIGNAL=1 RSSI=1 RESERVED_FLAGS=1 FLAGS=1 ZERO_SEQ=1 ZERO_SESSION=1 DUPLICATE=1 STALE=1 RETIRED_SESSION=1
+

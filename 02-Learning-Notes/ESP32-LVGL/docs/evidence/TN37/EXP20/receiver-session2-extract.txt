@@ -1,0 +1,207 @@
+[COUNT] Received: 1
+[RX] Session: 491546E8 | Seq: 2 | Stage: SEARCHING | CSQ: 99 | Signal: -1 | RSSI_EST: -32768 | GSM: 0 | GPRS: 0 | MQTT: 0 | Uptime: 18949 ms
+[COUNT] Received: 2
+[RX] Session: 491546E8 | Seq: 3 | Stage: SEARCHING | CSQ: 4 | Signal: 13 | RSSI_EST: -105 | GSM: 0 | GPRS: 0 | MQTT: 0 | Uptime: 19951 ms
+[COUNT] Received: 3
+[RX] Session: 491546E8 | Seq: 4 | Stage: REGISTERED | CSQ: 12 | Signal: 39 | RSSI_EST: -89 | GSM: 1 | GPRS: 0 | MQTT: 0 | Uptime: 20953 ms
+[COUNT] Received: 4
+[RX] Session: 491546E8 | Seq: 5 | Stage: GPRS_READY | CSQ: 18 | Signal: 58 | RSSI_EST: -77 | GSM: 1 | GPRS: 1 | MQTT: 0 | Uptime: 21955 ms
+[COUNT] Received: 5
+[RX] Session: 491546E8 | Seq: 6 | Stage: ONLINE | CSQ: 22 | Signal: 71 | RSSI_EST: -69 | GSM: 1 | GPRS: 1 | MQTT: 1 | Uptime: 22957 ms
+[COUNT] Received: 6
+[RX] Session: 491546E8 | Seq: 7 | Stage: ONLINE | CSQ: 26 | Signal: 84 | RSSI_EST: -61 | GSM: 1 | GPRS: 1 | MQTT: 1 | Uptime: 23959 ms
+[COUNT] Received: 7
+[RX] Session: 491546E8 | Seq: 8 | Stage: ONLINE | CSQ: 31 | Signal: 100 | RSSI_EST: -51 | GSM: 1 | GPRS: 1 | MQTT: 1 | Uptime: 24961 ms
+[COUNT] Received: 8
+[RX] Session: 491546E8 | Seq: 9 | Stage: ONLINE | CSQ: 24 | Signal: 77 | RSSI_EST: -65 | GSM: 1 | GPRS: 1 | MQTT: 1 | Uptime: 25963 ms
+[COUNT] Received: 9
+[RX] Session: 491546E8 | Seq: 10 | Stage: ONLINE | CSQ: 18 | Signal: 58 | RSSI_EST: -77 | GSM: 1 | GPRS: 1 | MQTT: 1 | Uptime: 26965 ms
+[COUNT] Received: 10
+[RX] Session: 491546E8 | Seq: 11 | Stage: ONLINE | CSQ: 9 | Signal: 29 | RSSI_EST: -95 | GSM: 1 | GPRS: 1 | MQTT: 1 | Uptime: 27967 ms
+[COUNT] Received: 11
+[RX] Session: 491546E8 | Seq: 12 | Stage: MQTT_DOWN | CSQ: 5 | Signal: 16 | RSSI_EST: -103 | GSM: 1 | GPRS: 1 | MQTT: 0 | Uptime: 28969 ms
+[COUNT] Received: 12
+[RX] Session: 491546E8 | Seq: 13 | Stage: MQTT_DOWN | CSQ: 0 | Signal: 0 | RSSI_EST: -113 | GSM: 1 | GPRS: 1 | MQTT: 0 | Uptime: 29971 ms
+[COUNT] Received: 13
+[RX] Session: 491546E8 | Seq: 14 | Stage: SEARCHING | CSQ: 99 | Signal: -1 | RSSI_EST: -32768 | GSM: 0 | GPRS: 0 | MQTT: 0 | Uptime: 30973 ms
+[COUNT] Received: 14
+[RX] Session: 491546E8 | Seq: 15 | Stage: SEARCHING | CSQ: 7 | Signal: 23 | RSSI_EST: -99 | GSM: 0 | GPRS: 0 | MQTT: 0 | Uptime: 31975 ms
+[COUNT] Received: 15
+[RX] Session: 491546E8 | Seq: 16 | Stage: REGISTERED | CSQ: 14 | Signal: 45 | RSSI_EST: -85 | GSM: 1 | GPRS: 0 | MQTT: 0 | Uptime: 32977 ms
+[COUNT] Received: 16
+[RX] Session: 491546E8 | Seq: 17 | Stage: GPRS_READY | CSQ: 20 | Signal: 65 | RSSI_EST: -73 | GSM: 1 | GPRS: 1 | MQTT: 0 | Uptime: 33979 ms
+[COUNT] Received: 17
+[RX] Session: 491546E8 | Seq: 18 | Stage: ONLINE | CSQ: 22 | Signal: 71 | RSSI_EST: -69 | GSM: 1 | GPRS: 1 | MQTT: 1 | Uptime: 34981 ms
+[COUNT] Received: 18
+[RX] Session: 491546E8 | Seq: 19 | Stage: ONLINE | CSQ: 25 | Signal: 81 | RSSI_EST: -63 | GSM: 1 | GPRS: 1 | MQTT: 1 | Uptime: 35983 ms
+[COUNT] Received: 19
+[RX] Session: 491546E8 | Seq: 20 | Stage: ONLINE | CSQ: 23 | Signal: 74 | RSSI_EST: -67 | GSM: 1 | GPRS: 1 | MQTT: 1 | Uptime: 36985 ms
+[COUNT] Received: 20
+[RX] Session: 491546E8 | Seq: 21 | Stage: BOOTING | CSQ: 99 | Signal: -1 | RSSI_EST: -32768 | GSM: 0 | GPRS: 0 | MQTT: 0 | Uptime: 37987 ms
+[COUNT] Received: 21
+[RX] Session: 491546E8 | Seq: 22 | Stage: SEARCHING | CSQ: 99 | Signal: -1 | RSSI_EST: -32768 | GSM: 0 | GPRS: 0 | MQTT: 0 | Uptime: 38989 ms
+[COUNT] Received: 22
+[RX] Session: 491546E8 | Seq: 23 | Stage: SEARCHING | CSQ: 4 | Signal: 13 | RSSI_EST: -105 | GSM: 0 | GPRS: 0 | MQTT: 0 | Uptime: 39991 ms
+[COUNT] Received: 23
+[RX] Session: 491546E8 | Seq: 24 | Stage: REGISTERED | CSQ: 12 | Signal: 39 | RSSI_EST: -89 | GSM: 1 | GPRS: 0 | MQTT: 0 | Uptime: 40993 ms
+[COUNT] Received: 24
+[RX] Session: 491546E8 | Seq: 25 | Stage: GPRS_READY | CSQ: 18 | Signal: 58 | RSSI_EST: -77 | GSM: 1 | GPRS: 1 | MQTT: 0 | Uptime: 41995 ms
+[COUNT] Received: 25
+[RX] Session: 491546E8 | Seq: 26 | Stage: ONLINE | CSQ: 22 | Signal: 71 | RSSI_EST: -69 | GSM: 1 | GPRS: 1 | MQTT: 1 | Uptime: 42997 ms
+[COUNT] Received: 26
+[RX] Session: 491546E8 | Seq: 27 | Stage: ONLINE | CSQ: 26 | Signal: 84 | RSSI_EST: -61 | GSM: 1 | GPRS: 1 | MQTT: 1 | Uptime: 43999 ms
+[COUNT] Received: 27
+[RX] Session: 491546E8 | Seq: 28 | Stage: ONLINE | CSQ: 31 | Signal: 100 | RSSI_EST: -51 | GSM: 1 | GPRS: 1 | MQTT: 1 | Uptime: 45001 ms
+[COUNT] Received: 28
+[RX] Session: 491546E8 | Seq: 29 | Stage: ONLINE | CSQ: 24 | Signal: 77 | RSSI_EST: -65 | GSM: 1 | GPRS: 1 | MQTT: 1 | Uptime: 46003 ms
+[COUNT] Received: 29
+[RX] Session: 491546E8 | Seq: 30 | Stage: ONLINE | CSQ: 18 | Signal: 58 | RSSI_EST: -77 | GSM: 1 | GPRS: 1 | MQTT: 1 | Uptime: 47005 ms
+[COUNT] Received: 30
+[RX] Session: 491546E8 | Seq: 31 | Stage: ONLINE | CSQ: 9 | Signal: 29 | RSSI_EST: -95 | GSM: 1 | GPRS: 1 | MQTT: 1 | Uptime: 48007 ms
+[COUNT] Received: 31
+[RX] Session: 491546E8 | Seq: 32 | Stage: MQTT_DOWN | CSQ: 5 | Signal: 16 | RSSI_EST: -103 | GSM: 1 | GPRS: 1 | MQTT: 0 | Uptime: 49009 ms
+[COUNT] Received: 32
+[RX] Session: 491546E8 | Seq: 33 | Stage: MQTT_DOWN | CSQ: 0 | Signal: 0 | RSSI_EST: -113 | GSM: 1 | GPRS: 1 | MQTT: 0 | Uptime: 50011 ms
+[COUNT] Received: 33
+[RX] Session: 491546E8 | Seq: 34 | Stage: SEARCHING | CSQ: 99 | Signal: -1 | RSSI_EST: -32768 | GSM: 0 | GPRS: 0 | MQTT: 0 | Uptime: 51013 ms
+[COUNT] Received: 34
+[RX] Session: 491546E8 | Seq: 35 | Stage: SEARCHING | CSQ: 7 | Signal: 23 | RSSI_EST: -99 | GSM: 0 | GPRS: 0 | MQTT: 0 | Uptime: 52015 ms
+[COUNT] Received: 35
+[RX] Session: 491546E8 | Seq: 36 | Stage: REGISTERED | CSQ: 14 | Signal: 45 | RSSI_EST: -85 | GSM: 1 | GPRS: 0 | MQTT: 0 | Uptime: 53017 ms
+[COUNT] Received: 36
+[RX] Session: 491546E8 | Seq: 37 | Stage: GPRS_READY | CSQ: 20 | Signal: 65 | RSSI_EST: -73 | GSM: 1 | GPRS: 1 | MQTT: 0 | Uptime: 54019 ms
+[COUNT] Received: 37
+[RX] Session: 491546E8 | Seq: 38 | Stage: ONLINE | CSQ: 22 | Signal: 71 | RSSI_EST: -69 | GSM: 1 | GPRS: 1 | MQTT: 1 | Uptime: 55021 ms
+[COUNT] Received: 38
+[RX] Session: 491546E8 | Seq: 39 | Stage: ONLINE | CSQ: 25 | Signal: 81 | RSSI_EST: -63 | GSM: 1 | GPRS: 1 | MQTT: 1 | Uptime: 56023 ms
+[COUNT] Received: 39
+[RX] Session: 491546E8 | Seq: 40 | Stage: ONLINE | CSQ: 23 | Signal: 74 | RSSI_EST: -67 | GSM: 1 | GPRS: 1 | MQTT: 1 | Uptime: 57025 ms
+[COUNT] Received: 40
+[RX] Session: 491546E8 | Seq: 41 | Stage: BOOTING | CSQ: 99 | Signal: -1 | RSSI_EST: -32768 | GSM: 0 | GPRS: 0 | MQTT: 0 | Uptime: 58027 ms
+[COUNT] Received: 41
+[RX] Session: 491546E8 | Seq: 42 | Stage: SEARCHING | CSQ: 99 | Signal: -1 | RSSI_EST: -32768 | GSM: 0 | GPRS: 0 | MQTT: 0 | Uptime: 59029 ms
+[COUNT] Received: 42
+[RX] Session: 491546E8 | Seq: 43 | Stage: SEARCHING | CSQ: 4 | Signal: 13 | RSSI_EST: -105 | GSM: 0 | GPRS: 0 | MQTT: 0 | Uptime: 60031 ms
+[COUNT] Received: 43
+[RX] Session: 491546E8 | Seq: 44 | Stage: REGISTERED | CSQ: 12 | Signal: 39 | RSSI_EST: -89 | GSM: 1 | GPRS: 0 | MQTT: 0 | Uptime: 61033 ms
+[COUNT] Received: 44
+[RX] Session: 491546E8 | Seq: 45 | Stage: GPRS_READY | CSQ: 18 | Signal: 58 | RSSI_EST: -77 | GSM: 1 | GPRS: 1 | MQTT: 0 | Uptime: 62035 ms
+[COUNT] Received: 45
+[RX] Session: 491546E8 | Seq: 46 | Stage: ONLINE | CSQ: 22 | Signal: 71 | RSSI_EST: -69 | GSM: 1 | GPRS: 1 | MQTT: 1 | Uptime: 63037 ms
+[COUNT] Received: 46
+[RX] Session: 491546E8 | Seq: 47 | Stage: ONLINE | CSQ: 26 | Signal: 84 | RSSI_EST: -61 | GSM: 1 | GPRS: 1 | MQTT: 1 | Uptime: 64039 ms
+[COUNT] Received: 47
+[RX] Session: 491546E8 | Seq: 48 | Stage: ONLINE | CSQ: 31 | Signal: 100 | RSSI_EST: -51 | GSM: 1 | GPRS: 1 | MQTT: 1 | Uptime: 65041 ms
+[COUNT] Received: 48
+[RX] Session: 491546E8 | Seq: 49 | Stage: ONLINE | CSQ: 24 | Signal: 77 | RSSI_EST: -65 | GSM: 1 | GPRS: 1 | MQTT: 1 | Uptime: 66043 ms
+[COUNT] Received: 49
+[RX] Session: 491546E8 | Seq: 50 | Stage: ONLINE | CSQ: 18 | Signal: 58 | RSSI_EST: -77 | GSM: 1 | GPRS: 1 | MQTT: 1 | Uptime: 67045 ms
+[COUNT] Received: 50
+[RX] Session: 491546E8 | Seq: 51 | Stage: ONLINE | CSQ: 9 | Signal: 29 | RSSI_EST: -95 | GSM: 1 | GPRS: 1 | MQTT: 1 | Uptime: 68047 ms
+[COUNT] Received: 51
+[RX] Session: 491546E8 | Seq: 52 | Stage: MQTT_DOWN | CSQ: 5 | Signal: 16 | RSSI_EST: -103 | GSM: 1 | GPRS: 1 | MQTT: 0 | Uptime: 69049 ms
+[COUNT] Received: 52
+[RX] Session: 491546E8 | Seq: 53 | Stage: MQTT_DOWN | CSQ: 0 | Signal: 0 | RSSI_EST: -113 | GSM: 1 | GPRS: 1 | MQTT: 0 | Uptime: 70051 ms
+[COUNT] Received: 53
+[RX] Session: 491546E8 | Seq: 54 | Stage: SEARCHING | CSQ: 99 | Signal: -1 | RSSI_EST: -32768 | GSM: 0 | GPRS: 0 | MQTT: 0 | Uptime: 71053 ms
+[COUNT] Received: 54
+[RX] Session: 491546E8 | Seq: 55 | Stage: SEARCHING | CSQ: 7 | Signal: 23 | RSSI_EST: -99 | GSM: 0 | GPRS: 0 | MQTT: 0 | Uptime: 72055 ms
+[COUNT] Received: 55
+[RX] Session: 491546E8 | Seq: 56 | Stage: REGISTERED | CSQ: 14 | Signal: 45 | RSSI_EST: -85 | GSM: 1 | GPRS: 0 | MQTT: 0 | Uptime: 73057 ms
+[COUNT] Received: 56
+[RX] Session: 491546E8 | Seq: 57 | Stage: GPRS_READY | CSQ: 20 | Signal: 65 | RSSI_EST: -73 | GSM: 1 | GPRS: 1 | MQTT: 0 | Uptime: 74059 ms
+[COUNT] Received: 57
+[RX] Session: 491546E8 | Seq: 58 | Stage: ONLINE | CSQ: 22 | Signal: 71 | RSSI_EST: -69 | GSM: 1 | GPRS: 1 | MQTT: 1 | Uptime: 75061 ms
+[COUNT] Received: 58
+[RX] Session: 491546E8 | Seq: 59 | Stage: ONLINE | CSQ: 25 | Signal: 81 | RSSI_EST: -63 | GSM: 1 | GPRS: 1 | MQTT: 1 | Uptime: 76063 ms
+[COUNT] Received: 59
+[RX] Session: 491546E8 | Seq: 60 | Stage: ONLINE | CSQ: 23 | Signal: 74 | RSSI_EST: -67 | GSM: 1 | GPRS: 1 | MQTT: 1 | Uptime: 77065 ms
+[COUNT] Received: 60
+[RX] Session: 491546E8 | Seq: 61 | Stage: BOOTING | CSQ: 99 | Signal: -1 | RSSI_EST: -32768 | GSM: 0 | GPRS: 0 | MQTT: 0 | Uptime: 78067 ms
+[COUNT] Received: 61
+[RX] Session: 491546E8 | Seq: 62 | Stage: SEARCHING | CSQ: 99 | Signal: -1 | RSSI_EST: -32768 | GSM: 0 | GPRS: 0 | MQTT: 0 | Uptime: 79069 ms
+[COUNT] Received: 62
+[RX] Session: 491546E8 | Seq: 63 | Stage: SEARCHING | CSQ: 4 | Signal: 13 | RSSI_EST: -105 | GSM: 0 | GPRS: 0 | MQTT: 0 | Uptime: 80071 ms
+[COUNT] Received: 63
+[RX] Session: 491546E8 | Seq: 64 | Stage: REGISTERED | CSQ: 12 | Signal: 39 | RSSI_EST: -89 | GSM: 1 | GPRS: 0 | MQTT: 0 | Uptime: 81073 ms
+[COUNT] Received: 64
+[RX] Session: 491546E8 | Seq: 65 | Stage: GPRS_READY | CSQ: 18 | Signal: 58 | RSSI_EST: -77 | GSM: 1 | GPRS: 1 | MQTT: 0 | Uptime: 82075 ms
+[COUNT] Received: 65
+[RX] Session: 491546E8 | Seq: 66 | Stage: ONLINE | CSQ: 22 | Signal: 71 | RSSI_EST: -69 | GSM: 1 | GPRS: 1 | MQTT: 1 | Uptime: 83077 ms
+[COUNT] Received: 66
+[RX] Session: 491546E8 | Seq: 67 | Stage: ONLINE | CSQ: 26 | Signal: 84 | RSSI_EST: -61 | GSM: 1 | GPRS: 1 | MQTT: 1 | Uptime: 84079 ms
+[COUNT] Received: 67
+[RX] Session: 491546E8 | Seq: 68 | Stage: ONLINE | CSQ: 31 | Signal: 100 | RSSI_EST: -51 | GSM: 1 | GPRS: 1 | MQTT: 1 | Uptime: 85081 ms
+[COUNT] Received: 68
+[RX] Session: 491546E8 | Seq: 69 | Stage: ONLINE | CSQ: 24 | Signal: 77 | RSSI_EST: -65 | GSM: 1 | GPRS: 1 | MQTT: 1 | Uptime: 86083 ms
+[COUNT] Received: 69
+[RX] Session: 491546E8 | Seq: 70 | Stage: ONLINE | CSQ: 18 | Signal: 58 | RSSI_EST: -77 | GSM: 1 | GPRS: 1 | MQTT: 1 | Uptime: 87085 ms
+[COUNT] Received: 70
+[RX] Session: 491546E8 | Seq: 71 | Stage: ONLINE | CSQ: 9 | Signal: 29 | RSSI_EST: -95 | GSM: 1 | GPRS: 1 | MQTT: 1 | Uptime: 88087 ms
+[COUNT] Received: 71
+[RX] Session: 491546E8 | Seq: 72 | Stage: MQTT_DOWN | CSQ: 5 | Signal: 16 | RSSI_EST: -103 | GSM: 1 | GPRS: 1 | MQTT: 0 | Uptime: 89089 ms
+[COUNT] Received: 72
+[RX] Session: 491546E8 | Seq: 73 | Stage: MQTT_DOWN | CSQ: 0 | Signal: 0 | RSSI_EST: -113 | GSM: 1 | GPRS: 1 | MQTT: 0 | Uptime: 90091 ms
+[COUNT] Received: 73
+[RX] Session: 491546E8 | Seq: 74 | Stage: SEARCHING | CSQ: 99 | Signal: -1 | RSSI_EST: -32768 | GSM: 0 | GPRS: 0 | MQTT: 0 | Uptime: 91093 ms
+[COUNT] Received: 74
+[RX] Session: 491546E8 | Seq: 75 | Stage: SEARCHING | CSQ: 7 | Signal: 23 | RSSI_EST: -99 | GSM: 0 | GPRS: 0 | MQTT: 0 | Uptime: 92095 ms
+[COUNT] Received: 75
+[RX] Session: 491546E8 | Seq: 76 | Stage: REGISTERED | CSQ: 14 | Signal: 45 | RSSI_EST: -85 | GSM: 1 | GPRS: 0 | MQTT: 0 | Uptime: 93097 ms
+[COUNT] Received: 76
+[RX] Session: 491546E8 | Seq: 77 | Stage: GPRS_READY | CSQ: 20 | Signal: 65 | RSSI_EST: -73 | GSM: 1 | GPRS: 1 | MQTT: 0 | Uptime: 94099 ms
+[COUNT] Received: 77
+[RX] Session: 491546E8 | Seq: 78 | Stage: ONLINE | CSQ: 22 | Signal: 71 | RSSI_EST: -69 | GSM: 1 | GPRS: 1 | MQTT: 1 | Uptime: 95101 ms
+[COUNT] Received: 78
+[RX] Session: 491546E8 | Seq: 79 | Stage: ONLINE | CSQ: 25 | Signal: 81 | RSSI_EST: -63 | GSM: 1 | GPRS: 1 | MQTT: 1 | Uptime: 96103 ms
+[COUNT] Received: 79
+[RX] Session: 491546E8 | Seq: 80 | Stage: ONLINE | CSQ: 23 | Signal: 74 | RSSI_EST: -67 | GSM: 1 | GPRS: 1 | MQTT: 1 | Uptime: 97105 ms
+[COUNT] Received: 80
+[RX] Session: 491546E8 | Seq: 81 | Stage: BOOTING | CSQ: 99 | Signal: -1 | RSSI_EST: -32768 | GSM: 0 | GPRS: 0 | MQTT: 0 | Uptime: 98107 ms
+[COUNT] Received: 81
+[RX] Session: 491546E8 | Seq: 82 | Stage: SEARCHING | CSQ: 99 | Signal: -1 | RSSI_EST: -32768 | GSM: 0 | GPRS: 0 | MQTT: 0 | Uptime: 99109 ms
+[COUNT] Received: 82
+[RX] Session: 491546E8 | Seq: 83 | Stage: SEARCHING | CSQ: 4 | Signal: 13 | RSSI_EST: -105 | GSM: 0 | GPRS: 0 | MQTT: 0 | Uptime: 100111 ms
+[COUNT] Received: 83
+[RX] Session: 491546E8 | Seq: 84 | Stage: REGISTERED | CSQ: 12 | Signal: 39 | RSSI_EST: -89 | GSM: 1 | GPRS: 0 | MQTT: 0 | Uptime: 101113 ms
+[COUNT] Received: 84
+[RX] Session: 491546E8 | Seq: 85 | Stage: GPRS_READY | CSQ: 18 | Signal: 58 | RSSI_EST: -77 | GSM: 1 | GPRS: 1 | MQTT: 0 | Uptime: 102115 ms
+[COUNT] Received: 85
+[RX] Session: 491546E8 | Seq: 86 | Stage: ONLINE | CSQ: 22 | Signal: 71 | RSSI_EST: -69 | GSM: 1 | GPRS: 1 | MQTT: 1 | Uptime: 103117 ms
+[COUNT] Received: 86
+[RX] Session: 491546E8 | Seq: 87 | Stage: ONLINE | CSQ: 26 | Signal: 84 | RSSI_EST: -61 | GSM: 1 | GPRS: 1 | MQTT: 1 | Uptime: 104119 ms
+[COUNT] Received: 87
+[RX] Session: 491546E8 | Seq: 88 | Stage: ONLINE | CSQ: 31 | Signal: 100 | RSSI_EST: -51 | GSM: 1 | GPRS: 1 | MQTT: 1 | Uptime: 105121 ms
+[COUNT] Received: 88
+[RX] Session: 491546E8 | Seq: 89 | Stage: ONLINE | CSQ: 24 | Signal: 77 | RSSI_EST: -65 | GSM: 1 | GPRS: 1 | MQTT: 1 | Uptime: 106123 ms
+[COUNT] Received: 89
+[RX] Session: 491546E8 | Seq: 90 | Stage: ONLINE | CSQ: 18 | Signal: 58 | RSSI_EST: -77 | GSM: 1 | GPRS: 1 | MQTT: 1 | Uptime: 107125 ms
+[COUNT] Received: 90
+[RX] Session: 491546E8 | Seq: 91 | Stage: ONLINE | CSQ: 9 | Signal: 29 | RSSI_EST: -95 | GSM: 1 | GPRS: 1 | MQTT: 1 | Uptime: 108127 ms
+[COUNT] Received: 91
+[RX] Session: 491546E8 | Seq: 92 | Stage: MQTT_DOWN | CSQ: 5 | Signal: 16 | RSSI_EST: -103 | GSM: 1 | GPRS: 1 | MQTT: 0 | Uptime: 109129 ms
+[COUNT] Received: 92
+[RX] Session: 491546E8 | Seq: 93 | Stage: MQTT_DOWN | CSQ: 0 | Signal: 0 | RSSI_EST: -113 | GSM: 1 | GPRS: 1 | MQTT: 0 | Uptime: 110131 ms
+[COUNT] Received: 93
+[RX] Session: 491546E8 | Seq: 94 | Stage: SEARCHING | CSQ: 99 | Signal: -1 | RSSI_EST: -32768 | GSM: 0 | GPRS: 0 | MQTT: 0 | Uptime: 111133 ms
+[COUNT] Received: 94
+[RX] Session: 491546E8 | Seq: 95 | Stage: SEARCHING | CSQ: 7 | Signal: 23 | RSSI_EST: -99 | GSM: 0 | GPRS: 0 | MQTT: 0 | Uptime: 112135 ms
+[COUNT] Received: 95
+[RX] Session: 491546E8 | Seq: 96 | Stage: REGISTERED | CSQ: 14 | Signal: 45 | RSSI_EST: -85 | GSM: 1 | GPRS: 0 | MQTT: 0 | Uptime: 113137 ms
+[COUNT] Received: 96
+[RX] Session: 491546E8 | Seq: 97 | Stage: GPRS_READY | CSQ: 20 | Signal: 65 | RSSI_EST: -73 | GSM: 1 | GPRS: 1 | MQTT: 0 | Uptime: 114139 ms
+[COUNT] Received: 97
+[RX] Session: 491546E8 | Seq: 98 | Stage: ONLINE | CSQ: 22 | Signal: 71 | RSSI_EST: -69 | GSM: 1 | GPRS: 1 | MQTT: 1 | Uptime: 115141 ms
+[COUNT] Received: 98
+[RX] Session: 491546E8 | Seq: 99 | Stage: ONLINE | CSQ: 25 | Signal: 81 | RSSI_EST: -63 | GSM: 1 | GPRS: 1 | MQTT: 1 | Uptime: 116143 ms
+[COUNT] Received: 99
+[RX] Session: 491546E8 | Seq: 100 | Stage: ONLINE | CSQ: 23 | Signal: 74 | RSSI_EST: -67 | GSM: 1 | GPRS: 1 | MQTT: 1 | Uptime: 117145 ms
+[COUNT] Received: 100
+
+
+
+
+
+
+
+
