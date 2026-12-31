@@ -7,10 +7,10 @@
 
 ### Zidan Fadil Yahya
 
-**PRE — Asisten Periset Pengolahan Data untuk IoT Dashboard Digital**
-
 **Organisasi Riset Elektronika dan Informatika (OREI)**  
 **Kawasan Sains dan Teknologi (KST) Serpong**
+
+**PRE — Asisten Periset Pengolahan Data untuk IoT Dashboard Digital**
 
 `Batch 3` · `Angkatan 2` · `2026`
 
