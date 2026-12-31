@@ -1,0 +1,15 @@
+checkpoint	value	unit	observation	image_stem
+build	40.14	s	incremental; RAM 104076 B; flash 618925 B	01-build
+upload	64.02	s	625360 B; four verified hashes	02-upload
+initialization	252984	B	free heap after initialization; before 255428 B	03-initialization
+home	73	samples	30%; history 60/60	04-home-running
+data	93	samples	25%; chart populated	05-data-telemetry
+diagnostics	135	s	heap 252984 B; LVGL free 34316 B; frag 4%; touch errors 0	06-diagnostics
+settings	2	switches	both ON	07-settings
+modem off	263	samples	running NO; history 60/60; sample count frozen in visible reports	08-modem-off
+pause	272	samples	85%; running NO; history 60/60	09-paused
+reset	0	samples	history 0/60; 2 cumulative resets	10-reset-history
+resume	16	samples	85%; chart populated again	11-resumed
+before stress	15	navigation events	uptime 687 s; DIAG	14-diagnostics-before-stress
+navigation	61	navigation events	cumulative; last visible sample 743136 ms; full retest log absent	12-navigation
+idle	904363	ms	DIAG not DATA; last sample ID 247; nav count 61; last status touch OK 41588, errors 0; free heap 252984 B; min heap 223240 B; largest 110580 B; LVGL free 34312 B; frag 4%	13-idle-diagnostics

@@ -1,0 +1,27 @@
+Compressed 23584 bytes to 15191...
+Wrote 23584 bytes (15191 compressed) at 0x00001000 in 1.6 seconds (115.0 kbit/s).
+Hash of data verified.
+Compressed 3072 bytes to 146...
+Wrote 3072 bytes (146 compressed) at 0x00008000 in 0.1 seconds (396.1 kbit/s).
+Hash of data verified.
+Compressed 8192 bytes to 47...
+Wrote 8192 bytes (47 compressed) at 0x0000e000 in 0.1 seconds (819.5 kbit/s).
+Hash of data verified.
+Compressed 625360 bytes to 387165...
+Wrote 625360 bytes (387165 compressed) at 0x00010000 in 35.2 seconds (142.0 kbit/s).
+Hash of data verified.
+============================= [SUCCESS] Took 60.68 seconds =============================
+Heap before initialization: 255428 B
+[PASS] TFT initialization
+[PASS] I2C initialization
+[PASS] LVGL initialized
+[PASS] Display registered: 320 x 240
+[PASS] Touch input registered
+[PASS] HOME screen created
+[PASS] DATA screen created
+[PASS] DIAG screen created
+[PASS] SET screen created
+[PASS] Four screens initialized
+[PASS] Telemetry timer: 1000 ms
+[PASS] Diagnostics timer: 1000 ms
+Heap after initialization: 252984 B

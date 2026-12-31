@@ -1,0 +1,3 @@
+experiment	published_extract	input_filename	input_sha256	records	selection
+18	historical/EXP18_capture_01.txt	device-monitor-261229-141448.log	bb4f1c19b2cb300702ae6d61f8737de01d0cb9b7ffb8fd4d7aebf0dbb7d038f1	928	structured lines only; terminal context omitted
+18	historical/EXP18_capture_02_extract.txt	Teks yang ditempel (1)(20261229-073234).txt	27b938b4685ca3919680988acae8b2936044db339f2066f5f6cfcdd9bc46b555	231	only records after actual 143042 log marker; earlier overlapping copy excluded

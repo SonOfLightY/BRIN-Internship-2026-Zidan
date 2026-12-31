@@ -142,6 +142,24 @@ Sepuluh klik dan pengamatan idle nominal 125 detik; tidak ada failed reads atau 
 
 <!-- TN34-GALLERY-END -->
 
+<!-- TN35-TN36-GALLERY-START -->
+## Galeri Multi-Screen dan Standalone HMI
+
+Experiment 15 retest 31 Desember 2026; foto HMI final adalah evidence bersama Experiment 17/18 tanpa identitas sesi pasti. Seluruh status jaringan disimulasikan.
+
+| Multi-screen HMI | Cellular Gateway HMI (SIM) |
+|:--:|:--:|
+| [![HOME](experiments/15-LVGL-Multi-Screen-Interface/images/04-home-running.jpg)](experiments/15-LVGL-Multi-Screen-Interface/README.md) | [![ONLINE](shared-evidence/cellular-gateway-hmi/images/05-online-47.jpg)](shared-evidence/cellular-gateway-hmi/README.md) |
+
+- [Experiment 15](experiments/15-LVGL-Multi-Screen-Interface/README.md)
+- [Experiment 16](experiments/16-LVGL-Modular-HMI-Architecture/README.md)
+- [Experiment 17](experiments/17-Cellular-Gateway-HMI-Finalization/README.md)
+- [Experiment 18](experiments/18-Standalone-HMI-Validation/README.md)
+- [TN35 evidence](docs/evidence/TN35/README.md)
+- [TN36 evidence](docs/evidence/TN36/README.md)
+
+<!-- TN35-TN36-GALLERY-END -->
+
 ## Experiment Index
 
 | No. | Experiment | Materi |

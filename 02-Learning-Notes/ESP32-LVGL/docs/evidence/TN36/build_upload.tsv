@@ -1,0 +1,2 @@
+experiment	date	ram_bytes	flash_bytes	binary_bytes	reported_result	basis
+18	2026-12-29	104324	619225	625440	PASS per existing Experiment 18 README	build up-to-date; source SHA-256 10/10 per README; not independent new build

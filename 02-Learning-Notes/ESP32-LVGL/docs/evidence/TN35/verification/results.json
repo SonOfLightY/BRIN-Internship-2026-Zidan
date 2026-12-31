@@ -1,0 +1,177 @@
+{
+  "15": {
+    "unique_samples": 222,
+    "first_sample": [
+      2992,
+      1
+    ],
+    "last_sample": [
+      269889,
+      46
+    ],
+    "forward_id_gaps": [
+      {
+        "previous_id": 42,
+        "next_id": 47,
+        "missing_ids": 4,
+        "elapsed_ms": 5017
+      },
+      {
+        "previous_id": 52,
+        "next_id": 56,
+        "missing_ids": 3,
+        "elapsed_ms": 4012
+      }
+    ],
+    "interval_ms": {
+      "count": 217,
+      "mean": 1004.576037,
+      "min": 998,
+      "max": 1124,
+      "population_sd": 13.285069
+    },
+    "ui_update_us": {
+      "DATA": {
+        "count": 73,
+        "mean": 2794.986301,
+        "min": 2610,
+        "max": 3012,
+        "population_sd": 78.02941
+      },
+      "DIAG": {
+        "count": 56,
+        "mean": 163.553571,
+        "min": 112,
+        "max": 271,
+        "population_sd": 55.135521
+      },
+      "HOME": {
+        "count": 47,
+        "mean": 2108.829787,
+        "min": 1949,
+        "max": 2297,
+        "population_sd": 72.033774
+      },
+      "SET": {
+        "count": 46,
+        "mean": 188.347826,
+        "min": 144,
+        "max": 280,
+        "population_sd": 42.731323
+      }
+    },
+    "status_records": 51,
+    "navigation_records": 63,
+    "last_status": "[STATUS] Flushes: 1859 | Pixels: 8118002 | Last flush: 4235 us | Touch OK: 11937 | Failed: 0 | Invalid: 0 | Heap: 252984 B | Min heap: 223240 B | Largest: 110580 B",
+    "last_memory": "[LVGL MEM] Total: 61196 B | Free: 34312 B | Largest: 33260 B | Used: 44% | Fragmentation: 4% | Peak used: 28804 B",
+    "last_events": "[EVENTS] Navigation: 63 | Power: 2 | Sampling: 2 | Reset: 2"
+  },
+  "16": {
+    "unique_samples": 130,
+    "first_sample": [
+      2982,
+      1
+    ],
+    "last_sample": [
+      142810,
+      81
+    ],
+    "forward_id_gaps": [],
+    "interval_ms": {
+      "count": 125,
+      "mean": 1006.904,
+      "min": 998,
+      "max": 1124,
+      "population_sd": 17.846198
+    },
+    "ui_update_us": {
+      "DATA": {
+        "count": 38,
+        "mean": 2707.447368,
+        "min": 2424,
+        "max": 2896,
+        "population_sd": 89.851251
+      },
+      "DIAG": {
+        "count": 30,
+        "mean": 177.5,
+        "min": 128,
+        "max": 260,
+        "population_sd": 52.286231
+      },
+      "HOME": {
+        "count": 12,
+        "mean": 1991.416667,
+        "min": 1881,
+        "max": 2239,
+        "population_sd": 106.710245
+      },
+      "SET": {
+        "count": 50,
+        "mean": 186.94,
+        "min": 148,
+        "max": 267,
+        "population_sd": 38.244691
+      }
+    },
+    "status_records": 28,
+    "navigation_records": 64,
+    "last_status": "[STATUS] Flushes: 1359 | Pixels: 6665214 | Last flush: 5515 us | Touch OK: 6141 | Failed: 0 | Invalid: 0 | Heap: 252984 B | Min heap: 223240 B | Largest: 110580 B",
+    "last_memory": "[LVGL MEM] Total: 61192 B | Free: 34312 B | Largest: 33260 B | Used: 44% | Fragmentation: 4% | Peak used: 28804 B",
+    "last_events": "[EVENTS] Navigation: 64 | Power: 4 | Sampling: 2 | Reset: 1"
+  },
+  "17": {
+    "unique_samples": 243,
+    "first_sample": [
+      57958,
+      56
+    ],
+    "last_sample": [
+      362856,
+      132
+    ],
+    "forward_id_gaps": [],
+    "interval_ms": {
+      "count": 240,
+      "mean": 1004.75,
+      "min": 1000,
+      "max": 1147,
+      "population_sd": 14.157595
+    },
+    "ui_update_us": {
+      "DATA": {
+        "count": 57,
+        "mean": 3306.052632,
+        "min": 2075,
+        "max": 3670,
+        "population_sd": 349.486562
+      },
+      "DIAG": {
+        "count": 30,
+        "mean": 2.166667,
+        "min": 0,
+        "max": 21,
+        "population_sd": 4.531985
+      },
+      "HOME": {
+        "count": 121,
+        "mean": 1838.710744,
+        "min": 1381,
+        "max": 2433,
+        "population_sd": 232.968144
+      },
+      "SET": {
+        "count": 35,
+        "mean": 12.342857,
+        "min": 5,
+        "max": 26,
+        "population_sd": 9.180547
+      }
+    },
+    "status_records": 61,
+    "navigation_records": 52,
+    "last_status": "[STATUS] Uptime: 362 s | Page: HOME | Flushes: 2350 | Pixels: 9121748 | Last flush: 4471 us | Touch OK: 16281 | Failed: 0 | Invalid: 0 | Heap: 252736 B | Min heap: 222992 B | Largest: 110580 B",
+    "last_memory": "[LVGL MEM] Total: 61172 B | Free: 34076 B | Largest: 33024 B | Used: 45% | Fragmentation: 4% | Peak used: 28976 B",
+    "last_events": "[EVENTS] Navigation: 52 | Power: 2 | Sampling: 2 | Reset: 1"
+  }
+}

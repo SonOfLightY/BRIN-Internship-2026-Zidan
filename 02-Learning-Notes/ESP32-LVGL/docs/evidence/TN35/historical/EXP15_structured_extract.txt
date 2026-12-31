@@ -1,0 +1,547 @@
+[NAV] Initial page: HOME
+[SAMPLE] Time: 2992 ms | ID: 1 | Signal: 72% | History: 1/60 | Page: HOME | Update: 2056 us
+[SAMPLE] Time: 3994 ms | ID: 2 | Signal: 80% | History: 2/60 | Page: HOME | Update: 2123 us
+[SAMPLE] Time: 4998 ms | ID: 3 | Signal: 90% | History: 3/60 | Page: HOME | Update: 2133 us
+[NAV] Event: 1 | HOME -> DATA | Samples: 3 | Visits: 1
+[SAMPLE] Time: 5998 ms | ID: 4 | Signal: 100% | History: 4/60 | Page: DATA | Update: 2765 us
+[SAMPLE] Time: 7002 ms | ID: 5 | Signal: 85% | History: 5/60 | Page: DATA | Update: 2782 us
+[STATUS] Flushes: 52 | Pixels: 245224 | Last flush: 2383 us | Touch OK: 222 | Failed: 0 | Invalid: 0 | Heap: 252984 B | Min heap: 223240 B | Largest: 110580 B
+[APP] Page: DATA | Power: ON | Sampling requested: YES | Running: YES | Has sample: YES | Samples: 5 | History: 5/60 | Signal: 85%
+[EVENTS] Navigation: 1 | Power: 0 | Sampling: 0 | Reset: 0
+[VISITS] HOME: 1 | DATA: 1 | DIAG: 0 | SET: 0
+[LVGL MEM] Total: 61204 B | Free: 34328 B | Largest: 33260 B | Used: 44% | Fragmentation: 4% | Peak used: 28804 B
+[SAMPLE] Time: 8006 ms | ID: 6 | Signal: 60% | History: 6/60 | Page: DATA | Update: 2935 us
+[SAMPLE] Time: 9007 ms | ID: 7 | Signal: 59% | History: 7/60 | Page: DATA | Update: 2753 us
+[SAMPLE] Time: 10009 ms | ID: 8 | Signal: 45% | History: 8/60 | Page: DATA | Update: 2707 us
+[SAMPLE] Time: 11009 ms | ID: 9 | Signal: 30% | History: 9/60 | Page: DATA | Update: 2728 us
+[SAMPLE] Time: 12009 ms | ID: 10 | Signal: 29% | History: 10/60 | Page: DATA | Update: 2739 us
+[STATUS] Flushes: 81 | Pixels: 393052 | Last flush: 4384 us | Touch OK: 450 | Failed: 0 | Invalid: 0 | Heap: 252984 B | Min heap: 223240 B | Largest: 110580 B
+[APP] Page: DATA | Power: ON | Sampling requested: YES | Running: YES | Has sample: YES | Samples: 10 | History: 10/60 | Signal: 29%
+[EVENTS] Navigation: 1 | Power: 0 | Sampling: 0 | Reset: 0
+[VISITS] HOME: 1 | DATA: 1 | DIAG: 0 | SET: 0
+[LVGL MEM] Total: 61204 B | Free: 34328 B | Largest: 33260 B | Used: 44% | Fragmentation: 4% | Peak used: 28804 B
+[NAV] Event: 2 | DATA -> DIAG | Samples: 10 | Visits: 1
+[SAMPLE] Time: 13009 ms | ID: 11 | Signal: 15% | History: 11/60 | Page: DIAG | Update: 120 us
+[SAMPLE] Time: 14009 ms | ID: 12 | Signal: 0% | History: 12/60 | Page: DIAG | Update: 116 us
+[SAMPLE] Time: 15012 ms | ID: 13 | Signal: 25% | History: 13/60 | Page: DIAG | Update: 124 us
+[SAMPLE] Time: 16015 ms | ID: 14 | Signal: 45% | History: 14/60 | Page: DIAG | Update: 120 us
+[SAMPLE] Time: 17017 ms | ID: 15 | Signal: 70% | History: 15/60 | Page: DIAG | Update: 124 us
+[STATUS] Flushes: 124 | Pixels: 499828 | Last flush: 487 us | Touch OK: 676 | Failed: 0 | Invalid: 0 | Heap: 252984 B | Min heap: 223240 B | Largest: 110580 B
+[APP] Page: DIAG | Power: ON | Sampling requested: YES | Running: YES | Has sample: YES | Samples: 15 | History: 15/60 | Signal: 70%
+[EVENTS] Navigation: 2 | Power: 0 | Sampling: 0 | Reset: 0
+[VISITS] HOME: 1 | DATA: 1 | DIAG: 1 | SET: 0
+[LVGL MEM] Total: 61200 B | Free: 34316 B | Largest: 33260 B | Used: 44% | Fragmentation: 4% | Peak used: 28804 B
+[SAMPLE] Time: 18018 ms | ID: 16 | Signal: 85% | History: 16/60 | Page: DIAG | Update: 132 us
+[NAV] Event: 3 | DIAG -> SET | Samples: 16 | Visits: 1
+[SAMPLE] Time: 19023 ms | ID: 17 | Signal: 72% | History: 17/60 | Page: SET | Update: 232 us
+[SAMPLE] Time: 20027 ms | ID: 18 | Signal: 80% | History: 18/60 | Page: SET | Update: 160 us
+[SAMPLE] Time: 21030 ms | ID: 19 | Signal: 90% | History: 19/60 | Page: SET | Update: 156 us
+[SAMPLE] Time: 22034 ms | ID: 20 | Signal: 100% | History: 20/60 | Page: SET | Update: 152 us
+[STATUS] Flushes: 143 | Pixels: 584356 | Last flush: 5517 us | Touch OK: 906 | Failed: 0 | Invalid: 0 | Heap: 252984 B | Min heap: 223240 B | Largest: 110580 B
+[APP] Page: SET | Power: ON | Sampling requested: YES | Running: YES | Has sample: YES | Samples: 20 | History: 20/60 | Signal: 100%
+[EVENTS] Navigation: 3 | Power: 0 | Sampling: 0 | Reset: 0
+[VISITS] HOME: 1 | DATA: 1 | DIAG: 1 | SET: 1
+[LVGL MEM] Total: 61196 B | Free: 34304 B | Largest: 33260 B | Used: 44% | Fragmentation: 4% | Peak used: 28804 B
+[NAV] Event: 4 | SET -> DIAG | Samples: 20 | Visits: 2
+[SAMPLE] Time: 23087 ms | ID: 21 | Signal: 85% | History: 21/60 | Page: DIAG | Update: 116 us
+[SAMPLE] Time: 24089 ms | ID: 22 | Signal: 60% | History: 22/60 | Page: DIAG | Update: 120 us
+[SAMPLE] Time: 25093 ms | ID: 23 | Signal: 59% | History: 23/60 | Page: DIAG | Update: 128 us
+[NAV] Event: 5 | DIAG -> DATA | Samples: 23 | Visits: 2
+[SAMPLE] Time: 26098 ms | ID: 24 | Signal: 45% | History: 24/60 | Page: DATA | Update: 2803 us
+[STATUS] Flushes: 192 | Pixels: 788842 | Last flush: 5555 us | Touch OK: 1127 | Failed: 0 | Invalid: 0 | Heap: 252984 B | Min heap: 223240 B | Largest: 110580 B
+[APP] Page: DATA | Power: ON | Sampling requested: YES | Running: YES | Has sample: YES | Samples: 24 | History: 24/60 | Signal: 45%
+[EVENTS] Navigation: 5 | Power: 0 | Sampling: 0 | Reset: 0
+[VISITS] HOME: 1 | DATA: 2 | DIAG: 2 | SET: 1
+[LVGL MEM] Total: 61196 B | Free: 34304 B | Largest: 33260 B | Used: 44% | Fragmentation: 4% | Peak used: 28804 B
+[SAMPLE] Time: 27104 ms | ID: 25 | Signal: 30% | History: 25/60 | Page: DATA | Update: 2915 us
+[SAMPLE] Time: 28106 ms | ID: 26 | Signal: 29% | History: 26/60 | Page: DATA | Update: 2747 us
+[SAMPLE] Time: 29109 ms | ID: 27 | Signal: 15% | History: 27/60 | Page: DATA | Update: 2731 us
+[SAMPLE] Time: 30109 ms | ID: 28 | Signal: 0% | History: 28/60 | Page: DATA | Update: 2612 us
+[NAV] Event: 6 | DATA -> HOME | Samples: 28 | Visits: 2
+[SAMPLE] Time: 31113 ms | ID: 29 | Signal: 25% | History: 29/60 | Page: HOME | Update: 2133 us
+[NAV] Event: 7 | HOME -> DATA | Samples: 29 | Visits: 3
+[STATUS] Flushes: 245 | Pixels: 1076124 | Last flush: 5508 us | Touch OK: 1346 | Failed: 0 | Invalid: 0 | Heap: 252984 B | Min heap: 223240 B | Largest: 110580 B
+[APP] Page: DATA | Power: ON | Sampling requested: YES | Running: YES | Has sample: YES | Samples: 29 | History: 29/60 | Signal: 25%
+[EVENTS] Navigation: 7 | Power: 0 | Sampling: 0 | Reset: 0
+[VISITS] HOME: 2 | DATA: 3 | DIAG: 2 | SET: 1
+[LVGL MEM] Total: 61196 B | Free: 34312 B | Largest: 33260 B | Used: 44% | Fragmentation: 4% | Peak used: 28804 B
+[SAMPLE] Time: 32174 ms | ID: 30 | Signal: 45% | History: 30/60 | Page: DATA | Update: 2811 us
+[SAMPLE] Time: 33174 ms | ID: 31 | Signal: 70% | History: 31/60 | Page: DATA | Update: 2801 us
+[SAMPLE] Time: 34177 ms | ID: 32 | Signal: 85% | History: 32/60 | Page: DATA | Update: 2833 us
+[NAV] Event: 8 | DATA -> DIAG | Samples: 32 | Visits: 3
+[SAMPLE] Time: 35178 ms | ID: 33 | Signal: 72% | History: 33/60 | Page: DIAG | Update: 116 us
+[SAMPLE] Time: 36180 ms | ID: 34 | Signal: 80% | History: 34/60 | Page: DIAG | Update: 120 us
+[STATUS] Flushes: 287 | Pixels: 1255996 | Last flush: 520 us | Touch OK: 1569 | Failed: 0 | Invalid: 0 | Heap: 252984 B | Min heap: 223240 B | Largest: 110580 B
+[APP] Page: DIAG | Power: ON | Sampling requested: YES | Running: YES | Has sample: YES | Samples: 34 | History: 34/60 | Signal: 80%
+[EVENTS] Navigation: 8 | Power: 0 | Sampling: 0 | Reset: 0
+[VISITS] HOME: 2 | DATA: 3 | DIAG: 3 | SET: 1
+[LVGL MEM] Total: 61196 B | Free: 34312 B | Largest: 33260 B | Used: 44% | Fragmentation: 4% | Peak used: 28804 B
+[SAMPLE] Time: 37183 ms | ID: 35 | Signal: 90% | History: 35/60 | Page: DIAG | Update: 132 us
+[NAV] Event: 9 | DIAG -> SET | Samples: 35 | Visits: 2
+[SAMPLE] Time: 38187 ms | ID: 36 | Signal: 100% | History: 36/60 | Page: SET | Update: 248 us
+[SAMPLE] Time: 39191 ms | ID: 37 | Signal: 85% | History: 37/60 | Page: SET | Update: 168 us
+[SAMPLE] Time: 40195 ms | ID: 38 | Signal: 60% | History: 38/60 | Page: SET | Update: 152 us
+[SAMPLE] Time: 41199 ms | ID: 39 | Signal: 59% | History: 39/60 | Page: SET | Update: 156 us
+[STATUS] Flushes: 306 | Pixels: 1340572 | Last flush: 5511 us | Touch OK: 1799 | Failed: 0 | Invalid: 0 | Heap: 252984 B | Min heap: 223240 B | Largest: 110580 B
+[APP] Page: SET | Power: ON | Sampling requested: YES | Running: YES | Has sample: YES | Samples: 39 | History: 39/60 | Signal: 59%
+[EVENTS] Navigation: 9 | Power: 0 | Sampling: 0 | Reset: 0
+[VISITS] HOME: 2 | DATA: 3 | DIAG: 3 | SET: 2
+[LVGL MEM] Total: 61196 B | Free: 34312 B | Largest: 33260 B | Used: 44% | Fragmentation: 4% | Peak used: 28804 B
+[SAMPLE] Time: 42201 ms | ID: 40 | Signal: 45% | History: 40/60 | Page: SET | Update: 188 us
+[SAMPLE] Time: 43204 ms | ID: 41 | Signal: 30% | History: 41/60 | Page: SET | Update: 152 us
+[SAMPLE] Time: 44208 ms | ID: 42 | Signal: 29% | History: 42/60 | Page: SET | Update: 152 us
+[SAMPLE] Time: 49225 ms | ID: 47 | Signal: 70% | History: 47/60 | Page: SET | Update: 152 us
+[SAMPLE] Time: 50229 ms | ID: 48 | Signal: 85% | History: 48/60 | Page: SET | Update: 148 us
+[SAMPLE] Time: 51232 ms | ID: 49 | Signal: 72% | History: 49/60 | Page: SET | Update: 148 us
+[STATUS] Flushes: 306 | Pixels: 1340572 | Last flush: 5511 us | Touch OK: 2273 | Failed: 0 | Invalid: 0 | Heap: 252984 B | Min heap: 223240 B | Largest: 110580 B
+[APP] Page: SET | Power: ON | Sampling requested: YES | Running: YES | Has sample: YES | Samples: 49 | History: 49/60 | Signal: 72%
+[EVENTS] Navigation: 9 | Power: 0 | Sampling: 0 | Reset: 0
+[VISITS] HOME: 2 | DATA: 3 | DIAG: 3 | SET: 2
+[LVGL MEM] Total: 61196 B | Free: 34312 B | Largest: 33260 B | Used: 44% | Fragmentation: 4% | Peak used: 28804 B
+[SAMPLE] Time: 52235 ms | ID: 50 | Signal: 80% | History: 50/60 | Page: SET | Update: 212 us
+[NAV] Event: 10 | SET -> HOME | Samples: 50 | Visits: 3
+[SAMPLE] Time: 53240 ms | ID: 51 | Signal: 90% | History: 51/60 | Page: HOME | Update: 2125 us
+[SAMPLE] Time: 54243 ms | ID: 52 | Signal: 100% | History: 52/60 | Page: HOME | Update: 2099 us
+[SAMPLE] Time: 58255 ms | ID: 56 | Signal: 45% | History: 56/60 | Page: HOME | Update: 2078 us
+[SAMPLE] Time: 59258 ms | ID: 57 | Signal: 30% | History: 57/60 | Page: HOME | Update: 2090 us
+[SAMPLE] Time: 60261 ms | ID: 58 | Signal: 29% | History: 58/60 | Page: HOME | Update: 2086 us
+[SAMPLE] Time: 61264 ms | ID: 59 | Signal: 15% | History: 59/60 | Page: HOME | Update: 2078 us
+[STATUS] Flushes: 364 | Pixels: 1514020 | Last flush: 4237 us | Touch OK: 2734 | Failed: 0 | Invalid: 0 | Heap: 252984 B | Min heap: 223240 B | Largest: 110580 B
+[APP] Page: HOME | Power: ON | Sampling requested: YES | Running: YES | Has sample: YES | Samples: 59 | History: 59/60 | Signal: 15%
+[EVENTS] Navigation: 10 | Power: 0 | Sampling: 0 | Reset: 0
+[VISITS] HOME: 3 | DATA: 3 | DIAG: 3 | SET: 2
+[LVGL MEM] Total: 61196 B | Free: 34312 B | Largest: 33260 B | Used: 44% | Fragmentation: 4% | Peak used: 28804 B
+[SAMPLE] Time: 62267 ms | ID: 60 | Signal: 0% | History: 60/60 | Page: HOME | Update: 2274 us
+[SAMPLE] Time: 63270 ms | ID: 61 | Signal: 25% | History: 60/60 | Page: HOME | Update: 2105 us
+[SAMPLE] Time: 64274 ms | ID: 62 | Signal: 45% | History: 60/60 | Page: HOME | Update: 2118 us
+[SAMPLE] Time: 65278 ms | ID: 63 | Signal: 70% | History: 60/60 | Page: HOME | Update: 2098 us
+[SAMPLE] Time: 66280 ms | ID: 64 | Signal: 85% | History: 60/60 | Page: HOME | Update: 2157 us
+[STATUS] Flushes: 389 | Pixels: 1566460 | Last flush: 4285 us | Touch OK: 2966 | Failed: 0 | Invalid: 0 | Heap: 252984 B | Min heap: 223240 B | Largest: 110580 B
+[APP] Page: HOME | Power: ON | Sampling requested: YES | Running: YES | Has sample: YES | Samples: 64 | History: 60/60 | Signal: 85%
+[EVENTS] Navigation: 10 | Power: 0 | Sampling: 0 | Reset: 0
+[VISITS] HOME: 3 | DATA: 3 | DIAG: 3 | SET: 2
+[LVGL MEM] Total: 61196 B | Free: 34312 B | Largest: 33260 B | Used: 44% | Fragmentation: 4% | Peak used: 28804 B
+[SAMPLE] Time: 67282 ms | ID: 65 | Signal: 72% | History: 60/60 | Page: HOME | Update: 2264 us
+[SAMPLE] Time: 68284 ms | ID: 66 | Signal: 80% | History: 60/60 | Page: HOME | Update: 2088 us
+[SAMPLE] Time: 69288 ms | ID: 67 | Signal: 90% | History: 60/60 | Page: HOME | Update: 2094 us
+[SAMPLE] Time: 70291 ms | ID: 68 | Signal: 100% | History: 60/60 | Page: HOME | Update: 2077 us
+[SAMPLE] Time: 71295 ms | ID: 69 | Signal: 85% | History: 60/60 | Page: HOME | Update: 2102 us
+[NAV] Event: 11 | HOME -> DATA | Samples: 69 | Visits: 4
+[STATUS] Flushes: 427 | Pixels: 1698316 | Last flush: 5509 us | Touch OK: 3192 | Failed: 0 | Invalid: 0 | Heap: 252984 B | Min heap: 223240 B | Largest: 110580 B
+[APP] Page: DATA | Power: ON | Sampling requested: YES | Running: YES | Has sample: YES | Samples: 69 | History: 60/60 | Signal: 85%
+[EVENTS] Navigation: 11 | Power: 0 | Sampling: 0 | Reset: 0
+[VISITS] HOME: 3 | DATA: 4 | DIAG: 3 | SET: 2
+[LVGL MEM] Total: 61196 B | Free: 34312 B | Largest: 33260 B | Used: 44% | Fragmentation: 4% | Peak used: 28804 B
+[SAMPLE] Time: 72298 ms | ID: 70 | Signal: 60% | History: 60/60 | Page: DATA | Update: 2960 us
+[SAMPLE] Time: 73302 ms | ID: 71 | Signal: 59% | History: 60/60 | Page: DATA | Update: 2781 us
+[SAMPLE] Time: 74305 ms | ID: 72 | Signal: 45% | History: 60/60 | Page: DATA | Update: 2783 us
+[SAMPLE] Time: 75305 ms | ID: 73 | Signal: 30% | History: 60/60 | Page: DATA | Update: 2775 us
+[SAMPLE] Time: 76309 ms | ID: 74 | Signal: 29% | History: 60/60 | Page: DATA | Update: 2820 us
+[STATUS] Flushes: 454 | Pixels: 1846692 | Last flush: 5554 us | Touch OK: 3417 | Failed: 0 | Invalid: 0 | Heap: 252984 B | Min heap: 223240 B | Largest: 110580 B
+[APP] Page: DATA | Power: ON | Sampling requested: YES | Running: YES | Has sample: YES | Samples: 74 | History: 60/60 | Signal: 29%
+[EVENTS] Navigation: 11 | Power: 0 | Sampling: 0 | Reset: 0
+[VISITS] HOME: 3 | DATA: 4 | DIAG: 3 | SET: 2
+[LVGL MEM] Total: 61196 B | Free: 34312 B | Largest: 33260 B | Used: 44% | Fragmentation: 4% | Peak used: 28804 B
+[SAMPLE] Time: 77310 ms | ID: 75 | Signal: 15% | History: 60/60 | Page: DATA | Update: 2944 us
+[SAMPLE] Time: 78312 ms | ID: 76 | Signal: 0% | History: 60/60 | Page: DATA | Update: 2744 us
+[SAMPLE] Time: 79313 ms | ID: 77 | Signal: 25% | History: 60/60 | Page: DATA | Update: 2778 us
+[SAMPLE] Time: 80315 ms | ID: 78 | Signal: 45% | History: 60/60 | Page: DATA | Update: 2756 us
+[NAV] Event: 12 | DATA -> DIAG | Samples: 78 | Visits: 4
+[SAMPLE] Time: 81340 ms | ID: 79 | Signal: 70% | History: 60/60 | Page: DIAG | Update: 208 us
+[STATUS] Flushes: 496 | Pixels: 2050696 | Last flush: 600 us | Touch OK: 3636 | Failed: 0 | Invalid: 0 | Heap: 252984 B | Min heap: 223240 B | Largest: 110580 B
+[APP] Page: DIAG | Power: ON | Sampling requested: YES | Running: YES | Has sample: YES | Samples: 79 | History: 60/60 | Signal: 70%
+[EVENTS] Navigation: 12 | Power: 0 | Sampling: 0 | Reset: 0
+[VISITS] HOME: 3 | DATA: 4 | DIAG: 4 | SET: 2
+[LVGL MEM] Total: 61196 B | Free: 34312 B | Largest: 33260 B | Used: 44% | Fragmentation: 4% | Peak used: 28804 B
+[SAMPLE] Time: 82345 ms | ID: 80 | Signal: 85% | History: 60/60 | Page: DIAG | Update: 192 us
+[SAMPLE] Time: 83346 ms | ID: 81 | Signal: 72% | History: 60/60 | Page: DIAG | Update: 204 us
+[SAMPLE] Time: 84348 ms | ID: 82 | Signal: 80% | History: 60/60 | Page: DIAG | Update: 200 us
+[SAMPLE] Time: 85350 ms | ID: 83 | Signal: 90% | History: 60/60 | Page: DIAG | Update: 219 us
+[SAMPLE] Time: 86352 ms | ID: 84 | Signal: 100% | History: 60/60 | Page: DIAG | Update: 207 us
+[STATUS] Flushes: 526 | Pixels: 2079448 | Last flush: 601 us | Touch OK: 3869 | Failed: 0 | Invalid: 0 | Heap: 252984 B | Min heap: 223240 B | Largest: 110580 B
+[APP] Page: DIAG | Power: ON | Sampling requested: YES | Running: YES | Has sample: YES | Samples: 84 | History: 60/60 | Signal: 100%
+[EVENTS] Navigation: 12 | Power: 0 | Sampling: 0 | Reset: 0
+[VISITS] HOME: 3 | DATA: 4 | DIAG: 4 | SET: 2
+[LVGL MEM] Total: 61196 B | Free: 34312 B | Largest: 33260 B | Used: 44% | Fragmentation: 4% | Peak used: 28804 B
+[SAMPLE] Time: 87352 ms | ID: 85 | Signal: 85% | History: 60/60 | Page: DIAG | Update: 227 us
+[SAMPLE] Time: 88354 ms | ID: 86 | Signal: 60% | History: 60/60 | Page: DIAG | Update: 203 us
+[NAV] Event: 13 | DIAG -> SET | Samples: 86 | Visits: 3
+[SAMPLE] Time: 89355 ms | ID: 87 | Signal: 59% | History: 60/60 | Page: SET | Update: 236 us
+[SAMPLE] Time: 90359 ms | ID: 88 | Signal: 45% | History: 60/60 | Page: SET | Update: 168 us
+[SAMPLE] Time: 91362 ms | ID: 89 | Signal: 30% | History: 60/60 | Page: SET | Update: 156 us
+[STATUS] Flushes: 551 | Pixels: 2169904 | Last flush: 5512 us | Touch OK: 4099 | Failed: 0 | Invalid: 0 | Heap: 252984 B | Min heap: 223240 B | Largest: 110580 B
+[APP] Page: SET | Power: ON | Sampling requested: YES | Running: YES | Has sample: YES | Samples: 89 | History: 60/60 | Signal: 30%
+[EVENTS] Navigation: 13 | Power: 0 | Sampling: 0 | Reset: 0
+[VISITS] HOME: 3 | DATA: 4 | DIAG: 4 | SET: 3
+[LVGL MEM] Total: 61196 B | Free: 34312 B | Largest: 33260 B | Used: 44% | Fragmentation: 4% | Peak used: 28804 B
+[SAMPLE] Time: 92365 ms | ID: 90 | Signal: 29% | History: 60/60 | Page: SET | Update: 188 us
+[SAMPLE] Time: 93369 ms | ID: 91 | Signal: 15% | History: 60/60 | Page: SET | Update: 156 us
+[SAMPLE] Time: 94373 ms | ID: 92 | Signal: 0% | History: 60/60 | Page: SET | Update: 148 us
+[SAMPLE] Time: 95376 ms | ID: 93 | Signal: 25% | History: 60/60 | Page: SET | Update: 148 us
+[SAMPLE] Time: 96380 ms | ID: 94 | Signal: 45% | History: 60/60 | Page: SET | Update: 148 us
+[STATUS] Flushes: 551 | Pixels: 2169904 | Last flush: 5512 us | Touch OK: 4336 | Failed: 0 | Invalid: 0 | Heap: 252984 B | Min heap: 223240 B | Largest: 110580 B
+[APP] Page: SET | Power: ON | Sampling requested: YES | Running: YES | Has sample: YES | Samples: 94 | History: 60/60 | Signal: 45%
+[EVENTS] Navigation: 13 | Power: 0 | Sampling: 0 | Reset: 0
+[VISITS] HOME: 3 | DATA: 4 | DIAG: 4 | SET: 3
+[LVGL MEM] Total: 61196 B | Free: 34312 B | Largest: 33260 B | Used: 44% | Fragmentation: 4% | Peak used: 28804 B
+[SAMPLE] Time: 97382 ms | ID: 95 | Signal: 70% | History: 60/60 | Page: SET | Update: 192 us
+[NAV] Event: 14 | SET -> HOME | Samples: 95 | Visits: 4
+[NAV] Event: 15 | HOME -> DATA | Samples: 95 | Visits: 5
+[SAMPLE] Time: 98385 ms | ID: 96 | Signal: 85% | History: 60/60 | Page: DATA | Update: 2838 us
+[NAV] Event: 16 | DATA -> DIAG | Samples: 96 | Visits: 5
+[NAV] Event: 17 | DIAG -> SET | Samples: 96 | Visits: 4
+[SAMPLE] Time: 99383 ms | ID: 97 | Signal: 72% | History: 60/60 | Page: SET | Update: 248 us
+[SAMPLE] Time: 100383 ms | ID: 98 | Signal: 80% | History: 60/60 | Page: SET | Update: 184 us
+[NAV] Event: 18 | SET -> HOME | Samples: 98 | Visits: 5
+[SAMPLE] Time: 101387 ms | ID: 99 | Signal: 90% | History: 60/60 | Page: HOME | Update: 2141 us
+[NAV] Event: 19 | HOME -> DATA | Samples: 99 | Visits: 6
+[STATUS] Flushes: 640 | Pixels: 2684064 | Last flush: 5510 us | Touch OK: 4535 | Failed: 0 | Invalid: 0 | Heap: 252984 B | Min heap: 223240 B | Largest: 110580 B
+[APP] Page: DATA | Power: ON | Sampling requested: YES | Running: YES | Has sample: YES | Samples: 99 | History: 60/60 | Signal: 90%
+[EVENTS] Navigation: 19 | Power: 0 | Sampling: 0 | Reset: 0
+[VISITS] HOME: 5 | DATA: 6 | DIAG: 5 | SET: 4
+[LVGL MEM] Total: 61196 B | Free: 34312 B | Largest: 33260 B | Used: 44% | Fragmentation: 4% | Peak used: 28804 B
+[SAMPLE] Time: 102388 ms | ID: 100 | Signal: 100% | History: 60/60 | Page: DATA | Update: 2942 us
+[NAV] Event: 20 | DATA -> DIAG | Samples: 100 | Visits: 6
+[NAV] Event: 21 | DIAG -> SET | Samples: 100 | Visits: 5
+[SAMPLE] Time: 103387 ms | ID: 101 | Signal: 85% | History: 60/60 | Page: SET | Update: 248 us
+[NAV] Event: 22 | SET -> HOME | Samples: 101 | Visits: 6
+[NAV] Event: 23 | HOME -> DATA | Samples: 101 | Visits: 7
+[SAMPLE] Time: 104391 ms | ID: 102 | Signal: 60% | History: 60/60 | Page: DATA | Update: 2786 us
+[NAV] Event: 24 | DATA -> DIAG | Samples: 102 | Visits: 7
+[SAMPLE] Time: 105398 ms | ID: 103 | Signal: 59% | History: 60/60 | Page: DIAG | Update: 112 us
+[NAV] Event: 25 | DIAG -> SET | Samples: 103 | Visits: 6
+[NAV] Event: 26 | SET -> HOME | Samples: 103 | Visits: 7
+[SAMPLE] Time: 106493 ms | ID: 104 | Signal: 45% | History: 60/60 | Page: HOME | Update: 1976 us
+[STATUS] Flushes: 754 | Pixels: 3313408 | Last flush: 4383 us | Touch OK: 4726 | Failed: 0 | Invalid: 0 | Heap: 252984 B | Min heap: 223240 B | Largest: 110580 B
+[APP] Page: HOME | Power: ON | Sampling requested: YES | Running: YES | Has sample: YES | Samples: 104 | History: 60/60 | Signal: 45%
+[EVENTS] Navigation: 26 | Power: 0 | Sampling: 0 | Reset: 0
+[VISITS] HOME: 7 | DATA: 7 | DIAG: 7 | SET: 6
+[LVGL MEM] Total: 61192 B | Free: 34308 B | Largest: 33260 B | Used: 44% | Fragmentation: 4% | Peak used: 28804 B
+[SAMPLE] Time: 107497 ms | ID: 105 | Signal: 30% | History: 60/60 | Page: HOME | Update: 2297 us
+[SAMPLE] Time: 108499 ms | ID: 106 | Signal: 29% | History: 60/60 | Page: HOME | Update: 2138 us
+[SAMPLE] Time: 109502 ms | ID: 107 | Signal: 15% | History: 60/60 | Page: HOME | Update: 2113 us
+[SAMPLE] Time: 110502 ms | ID: 108 | Signal: 0% | History: 60/60 | Page: HOME | Update: 2108 us
+[SAMPLE] Time: 111503 ms | ID: 109 | Signal: 25% | History: 60/60 | Page: HOME | Update: 2159 us
+[STATUS] Flushes: 779 | Pixels: 3366496 | Last flush: 4380 us | Touch OK: 4958 | Failed: 0 | Invalid: 0 | Heap: 252984 B | Min heap: 223240 B | Largest: 110580 B
+[APP] Page: HOME | Power: ON | Sampling requested: YES | Running: YES | Has sample: YES | Samples: 109 | History: 60/60 | Signal: 25%
+[EVENTS] Navigation: 26 | Power: 0 | Sampling: 0 | Reset: 0
+[VISITS] HOME: 7 | DATA: 7 | DIAG: 7 | SET: 6
+[LVGL MEM] Total: 61192 B | Free: 34308 B | Largest: 33260 B | Used: 44% | Fragmentation: 4% | Peak used: 28804 B
+[NAV] Event: 27 | HOME -> DATA | Samples: 109 | Visits: 8
+[SAMPLE] Time: 112503 ms | ID: 110 | Signal: 45% | History: 60/60 | Page: DATA | Update: 2794 us
+[SAMPLE] Time: 113506 ms | ID: 111 | Signal: 70% | History: 60/60 | Page: DATA | Update: 2781 us
+[SAMPLE] Time: 114508 ms | ID: 112 | Signal: 85% | History: 60/60 | Page: DATA | Update: 2853 us
+[SAMPLE] Time: 115510 ms | ID: 113 | Signal: 72% | History: 60/60 | Page: DATA | Update: 2779 us
+[SAMPLE] Time: 116512 ms | ID: 114 | Signal: 80% | History: 60/60 | Page: DATA | Update: 2846 us
+[STATUS] Flushes: 821 | Pixels: 3595056 | Last flush: 2383 us | Touch OK: 5175 | Failed: 0 | Invalid: 0 | Heap: 252984 B | Min heap: 223240 B | Largest: 110580 B
+[APP] Page: DATA | Power: ON | Sampling requested: YES | Running: YES | Has sample: YES | Samples: 114 | History: 60/60 | Signal: 80%
+[EVENTS] Navigation: 27 | Power: 0 | Sampling: 0 | Reset: 0
+[VISITS] HOME: 7 | DATA: 8 | DIAG: 7 | SET: 6
+[LVGL MEM] Total: 61192 B | Free: 34308 B | Largest: 33260 B | Used: 44% | Fragmentation: 4% | Peak used: 28804 B
+[SAMPLE] Time: 117513 ms | ID: 115 | Signal: 90% | History: 60/60 | Page: DATA | Update: 2930 us
+[SAMPLE] Time: 118517 ms | ID: 116 | Signal: 100% | History: 60/60 | Page: DATA | Update: 2721 us
+[SAMPLE] Time: 119521 ms | ID: 117 | Signal: 85% | History: 60/60 | Page: DATA | Update: 2735 us
+[NAV] Event: 28 | DATA -> HOME | Samples: 117 | Visits: 8
+[SAMPLE] Time: 120523 ms | ID: 118 | Signal: 60% | History: 60/60 | Page: HOME | Update: 2089 us
+[SAMPLE] Time: 121527 ms | ID: 119 | Signal: 59% | History: 60/60 | Page: HOME | Update: 2068 us
+[STATUS] Flushes: 862 | Pixels: 3784800 | Last flush: 4302 us | Touch OK: 5397 | Failed: 0 | Invalid: 0 | Heap: 252984 B | Min heap: 223240 B | Largest: 110580 B
+[APP] Page: HOME | Power: ON | Sampling requested: YES | Running: YES | Has sample: YES | Samples: 119 | History: 60/60 | Signal: 59%
+[EVENTS] Navigation: 28 | Power: 0 | Sampling: 0 | Reset: 0
+[VISITS] HOME: 8 | DATA: 8 | DIAG: 7 | SET: 6
+[LVGL MEM] Total: 61192 B | Free: 34308 B | Largest: 33260 B | Used: 44% | Fragmentation: 4% | Peak used: 28804 B
+[SAMPLE] Time: 122529 ms | ID: 120 | Signal: 45% | History: 60/60 | Page: HOME | Update: 2275 us
+[SAMPLE] Time: 123531 ms | ID: 121 | Signal: 30% | History: 60/60 | Page: HOME | Update: 2095 us
+[SAMPLE] Time: 124534 ms | ID: 122 | Signal: 29% | History: 60/60 | Page: HOME | Update: 2096 us
+[SAMPLE] Time: 125537 ms | ID: 123 | Signal: 15% | History: 60/60 | Page: HOME | Update: 2083 us
+[SAMPLE] Time: 126540 ms | ID: 124 | Signal: 0% | History: 60/60 | Page: HOME | Update: 2084 us
+[STATUS] Flushes: 887 | Pixels: 3837720 | Last flush: 4360 us | Touch OK: 5629 | Failed: 0 | Invalid: 0 | Heap: 252984 B | Min heap: 223240 B | Largest: 110580 B
+[APP] Page: HOME | Power: ON | Sampling requested: YES | Running: YES | Has sample: YES | Samples: 124 | History: 60/60 | Signal: 0%
+[EVENTS] Navigation: 28 | Power: 0 | Sampling: 0 | Reset: 0
+[VISITS] HOME: 8 | DATA: 8 | DIAG: 7 | SET: 6
+[LVGL MEM] Total: 61192 B | Free: 34308 B | Largest: 33260 B | Used: 44% | Fragmentation: 4% | Peak used: 28804 B
+[SAMPLE] Time: 127543 ms | ID: 125 | Signal: 25% | History: 60/60 | Page: HOME | Update: 2250 us
+[SAMPLE] Time: 128546 ms | ID: 126 | Signal: 45% | History: 60/60 | Page: HOME | Update: 2052 us
+[SAMPLE] Time: 129550 ms | ID: 127 | Signal: 70% | History: 60/60 | Page: HOME | Update: 2064 us
+[SAMPLE] Time: 130553 ms | ID: 128 | Signal: 85% | History: 60/60 | Page: HOME | Update: 2074 us
+[NAV] Event: 29 | HOME -> DATA | Samples: 128 | Visits: 9
+[SAMPLE] Time: 131553 ms | ID: 129 | Signal: 72% | History: 60/60 | Page: DATA | Update: 2774 us
+[STATUS] Flushes: 926 | Pixels: 3989072 | Last flush: 2384 us | Touch OK: 5853 | Failed: 0 | Invalid: 0 | Heap: 252984 B | Min heap: 223240 B | Largest: 110580 B
+[APP] Page: DATA | Power: ON | Sampling requested: YES | Running: YES | Has sample: YES | Samples: 129 | History: 60/60 | Signal: 72%
+[EVENTS] Navigation: 29 | Power: 0 | Sampling: 0 | Reset: 0
+[VISITS] HOME: 8 | DATA: 9 | DIAG: 7 | SET: 6
+[LVGL MEM] Total: 61192 B | Free: 34308 B | Largest: 33260 B | Used: 44% | Fragmentation: 4% | Peak used: 28804 B
+[SAMPLE] Time: 132553 ms | ID: 130 | Signal: 80% | History: 60/60 | Page: DATA | Update: 2957 us
+[SAMPLE] Time: 133557 ms | ID: 131 | Signal: 90% | History: 60/60 | Page: DATA | Update: 2781 us
+[SAMPLE] Time: 134559 ms | ID: 132 | Signal: 100% | History: 60/60 | Page: DATA | Update: 2743 us
+[SAMPLE] Time: 135562 ms | ID: 133 | Signal: 85% | History: 60/60 | Page: DATA | Update: 2786 us
+[SAMPLE] Time: 136564 ms | ID: 134 | Signal: 60% | History: 60/60 | Page: DATA | Update: 2789 us
+[STATUS] Flushes: 956 | Pixels: 4138824 | Last flush: 2384 us | Touch OK: 6077 | Failed: 0 | Invalid: 0 | Heap: 252984 B | Min heap: 223240 B | Largest: 110580 B
+[APP] Page: DATA | Power: ON | Sampling requested: YES | Running: YES | Has sample: YES | Samples: 134 | History: 60/60 | Signal: 60%
+[EVENTS] Navigation: 29 | Power: 0 | Sampling: 0 | Reset: 0
+[VISITS] HOME: 8 | DATA: 9 | DIAG: 7 | SET: 6
+[LVGL MEM] Total: 61192 B | Free: 34308 B | Largest: 33260 B | Used: 44% | Fragmentation: 4% | Peak used: 28804 B
+[SAMPLE] Time: 137566 ms | ID: 135 | Signal: 59% | History: 60/60 | Page: DATA | Update: 2934 us
+[SAMPLE] Time: 138570 ms | ID: 136 | Signal: 45% | History: 60/60 | Page: DATA | Update: 2761 us
+[SAMPLE] Time: 139570 ms | ID: 137 | Signal: 30% | History: 60/60 | Page: DATA | Update: 2758 us
+[SAMPLE] Time: 140570 ms | ID: 138 | Signal: 29% | History: 60/60 | Page: DATA | Update: 2781 us
+[SAMPLE] Time: 141571 ms | ID: 139 | Signal: 15% | History: 60/60 | Page: DATA | Update: 2765 us
+[STATUS] Flushes: 983 | Pixels: 4287552 | Last flush: 2361 us | Touch OK: 6301 | Failed: 0 | Invalid: 0 | Heap: 252984 B | Min heap: 223240 B | Largest: 110580 B
+[APP] Page: DATA | Power: ON | Sampling requested: YES | Running: YES | Has sample: YES | Samples: 139 | History: 60/60 | Signal: 15%
+[EVENTS] Navigation: 29 | Power: 0 | Sampling: 0 | Reset: 0
+[VISITS] HOME: 8 | DATA: 9 | DIAG: 7 | SET: 6
+[LVGL MEM] Total: 61192 B | Free: 34308 B | Largest: 33260 B | Used: 44% | Fragmentation: 4% | Peak used: 28804 B
+[SAMPLE] Time: 142572 ms | ID: 140 | Signal: 0% | History: 60/60 | Page: DATA | Update: 2898 us
+[SAMPLE] Time: 143574 ms | ID: 141 | Signal: 25% | History: 60/60 | Page: DATA | Update: 2798 us
+[SAMPLE] Time: 144577 ms | ID: 142 | Signal: 45% | History: 60/60 | Page: DATA | Update: 2769 us
+[NAV] Event: 30 | DATA -> DIAG | Samples: 142 | Visits: 8
+[SAMPLE] Time: 145581 ms | ID: 143 | Signal: 70% | History: 60/60 | Page: DIAG | Update: 120 us
+[SAMPLE] Time: 146583 ms | ID: 144 | Signal: 85% | History: 60/60 | Page: DIAG | Update: 112 us
+[STATUS] Flushes: 1026 | Pixels: 4468440 | Last flush: 683 us | Touch OK: 6523 | Failed: 0 | Invalid: 0 | Heap: 252984 B | Min heap: 223240 B | Largest: 110580 B
+[APP] Page: DIAG | Power: ON | Sampling requested: YES | Running: YES | Has sample: YES | Samples: 144 | History: 60/60 | Signal: 85%
+[EVENTS] Navigation: 30 | Power: 0 | Sampling: 0 | Reset: 0
+[VISITS] HOME: 8 | DATA: 9 | DIAG: 8 | SET: 6
+[LVGL MEM] Total: 61192 B | Free: 34308 B | Largest: 33260 B | Used: 44% | Fragmentation: 4% | Peak used: 28804 B
+[SAMPLE] Time: 147584 ms | ID: 145 | Signal: 72% | History: 60/60 | Page: DIAG | Update: 124 us
+[SAMPLE] Time: 148586 ms | ID: 146 | Signal: 80% | History: 60/60 | Page: DIAG | Update: 117 us
+[SAMPLE] Time: 149589 ms | ID: 147 | Signal: 90% | History: 60/60 | Page: DIAG | Update: 124 us
+[SAMPLE] Time: 150591 ms | ID: 148 | Signal: 100% | History: 60/60 | Page: DIAG | Update: 120 us
+[SAMPLE] Time: 151593 ms | ID: 149 | Signal: 85% | History: 60/60 | Page: DIAG | Update: 124 us
+[STATUS] Flushes: 1056 | Pixels: 4498872 | Last flush: 680 us | Touch OK: 6756 | Failed: 0 | Invalid: 0 | Heap: 252984 B | Min heap: 223240 B | Largest: 110580 B
+[APP] Page: DIAG | Power: ON | Sampling requested: YES | Running: YES | Has sample: YES | Samples: 149 | History: 60/60 | Signal: 85%
+[EVENTS] Navigation: 30 | Power: 0 | Sampling: 0 | Reset: 0
+[VISITS] HOME: 8 | DATA: 9 | DIAG: 8 | SET: 6
+[LVGL MEM] Total: 61192 B | Free: 34308 B | Largest: 33260 B | Used: 44% | Fragmentation: 4% | Peak used: 28804 B
+[SAMPLE] Time: 152594 ms | ID: 150 | Signal: 60% | History: 60/60 | Page: DIAG | Update: 128 us
+[SAMPLE] Time: 153595 ms | ID: 151 | Signal: 59% | History: 60/60 | Page: DIAG | Update: 120 us
+[SAMPLE] Time: 154596 ms | ID: 152 | Signal: 45% | History: 60/60 | Page: DIAG | Update: 116 us
+[SAMPLE] Time: 155598 ms | ID: 153 | Signal: 30% | History: 60/60 | Page: DIAG | Update: 116 us
+[SAMPLE] Time: 156600 ms | ID: 154 | Signal: 29% | History: 60/60 | Page: DIAG | Update: 116 us
+[STATUS] Flushes: 1086 | Pixels: 4529184 | Last flush: 680 us | Touch OK: 6989 | Failed: 0 | Invalid: 0 | Heap: 252984 B | Min heap: 223240 B | Largest: 110580 B
+[APP] Page: DIAG | Power: ON | Sampling requested: YES | Running: YES | Has sample: YES | Samples: 154 | History: 60/60 | Signal: 29%
+[EVENTS] Navigation: 30 | Power: 0 | Sampling: 0 | Reset: 0
+[VISITS] HOME: 8 | DATA: 9 | DIAG: 8 | SET: 6
+[LVGL MEM] Total: 61192 B | Free: 34308 B | Largest: 33260 B | Used: 44% | Fragmentation: 4% | Peak used: 28804 B
+[SAMPLE] Time: 157601 ms | ID: 155 | Signal: 15% | History: 60/60 | Page: DIAG | Update: 132 us
+[SAMPLE] Time: 158602 ms | ID: 156 | Signal: 0% | History: 60/60 | Page: DIAG | Update: 120 us
+[SAMPLE] Time: 159604 ms | ID: 157 | Signal: 25% | History: 60/60 | Page: DIAG | Update: 124 us
+[SAMPLE] Time: 160606 ms | ID: 158 | Signal: 45% | History: 60/60 | Page: DIAG | Update: 116 us
+[SAMPLE] Time: 161608 ms | ID: 159 | Signal: 70% | History: 60/60 | Page: DIAG | Update: 120 us
+[STATUS] Flushes: 1116 | Pixels: 4559520 | Last flush: 680 us | Touch OK: 7222 | Failed: 0 | Invalid: 0 | Heap: 252984 B | Min heap: 223240 B | Largest: 110580 B
+[APP] Page: DIAG | Power: ON | Sampling requested: YES | Running: YES | Has sample: YES | Samples: 159 | History: 60/60 | Signal: 70%
+[EVENTS] Navigation: 30 | Power: 0 | Sampling: 0 | Reset: 0
+[VISITS] HOME: 8 | DATA: 9 | DIAG: 8 | SET: 6
+[LVGL MEM] Total: 61192 B | Free: 34308 B | Largest: 33260 B | Used: 44% | Fragmentation: 4% | Peak used: 28804 B
+[SAMPLE] Time: 162609 ms | ID: 160 | Signal: 85% | History: 60/60 | Page: DIAG | Update: 128 us
+[SAMPLE] Time: 163610 ms | ID: 161 | Signal: 72% | History: 60/60 | Page: DIAG | Update: 116 us
+[SAMPLE] Time: 164613 ms | ID: 162 | Signal: 80% | History: 60/60 | Page: DIAG | Update: 112 us
+[SAMPLE] Time: 165616 ms | ID: 163 | Signal: 90% | History: 60/60 | Page: DIAG | Update: 116 us
+[NAV] Event: 31 | DIAG -> DATA | Samples: 163 | Visits: 10
+[SAMPLE] Time: 166621 ms | ID: 164 | Signal: 100% | History: 60/60 | Page: DATA | Update: 2788 us
+[STATUS] Flushes: 1159 | Pixels: 4692800 | Last flush: 2387 us | Touch OK: 7446 | Failed: 0 | Invalid: 0 | Heap: 252984 B | Min heap: 223240 B | Largest: 110580 B
+[APP] Page: DATA | Power: ON | Sampling requested: YES | Running: YES | Has sample: YES | Samples: 164 | History: 60/60 | Signal: 100%
+[EVENTS] Navigation: 31 | Power: 0 | Sampling: 0 | Reset: 0
+[VISITS] HOME: 8 | DATA: 10 | DIAG: 8 | SET: 6
+[LVGL MEM] Total: 61192 B | Free: 34308 B | Largest: 33260 B | Used: 44% | Fragmentation: 4% | Peak used: 28804 B
+[SAMPLE] Time: 167623 ms | ID: 165 | Signal: 85% | History: 60/60 | Page: DATA | Update: 2947 us
+[SAMPLE] Time: 168626 ms | ID: 166 | Signal: 60% | History: 60/60 | Page: DATA | Update: 2791 us
+[SAMPLE] Time: 169629 ms | ID: 167 | Signal: 59% | History: 60/60 | Page: DATA | Update: 2777 us
+[SAMPLE] Time: 170633 ms | ID: 168 | Signal: 45% | History: 60/60 | Page: DATA | Update: 2775 us
+[SAMPLE] Time: 171634 ms | ID: 169 | Signal: 30% | History: 60/60 | Page: DATA | Update: 2754 us
+[STATUS] Flushes: 1187 | Pixels: 4841744 | Last flush: 5551 us | Touch OK: 7670 | Failed: 0 | Invalid: 0 | Heap: 252984 B | Min heap: 223240 B | Largest: 110580 B
+[APP] Page: DATA | Power: ON | Sampling requested: YES | Running: YES | Has sample: YES | Samples: 169 | History: 60/60 | Signal: 30%
+[EVENTS] Navigation: 31 | Power: 0 | Sampling: 0 | Reset: 0
+[VISITS] HOME: 8 | DATA: 10 | DIAG: 8 | SET: 6
+[LVGL MEM] Total: 61192 B | Free: 34308 B | Largest: 33260 B | Used: 44% | Fragmentation: 4% | Peak used: 28804 B
+[SAMPLE] Time: 172638 ms | ID: 170 | Signal: 29% | History: 60/60 | Page: DATA | Update: 3012 us
+[SAMPLE] Time: 173641 ms | ID: 171 | Signal: 15% | History: 60/60 | Page: DATA | Update: 2761 us
+[SAMPLE] Time: 174643 ms | ID: 172 | Signal: 0% | History: 60/60 | Page: DATA | Update: 2768 us
+[SAMPLE] Time: 175645 ms | ID: 173 | Signal: 25% | History: 60/60 | Page: DATA | Update: 2799 us
+[SAMPLE] Time: 176648 ms | ID: 174 | Signal: 45% | History: 60/60 | Page: DATA | Update: 2795 us
+[STATUS] Flushes: 1217 | Pixels: 4993436 | Last flush: 2149 us | Touch OK: 7894 | Failed: 0 | Invalid: 0 | Heap: 252984 B | Min heap: 223240 B | Largest: 110580 B
+[APP] Page: DATA | Power: ON | Sampling requested: YES | Running: YES | Has sample: YES | Samples: 174 | History: 60/60 | Signal: 45%
+[EVENTS] Navigation: 31 | Power: 0 | Sampling: 0 | Reset: 0
+[VISITS] HOME: 8 | DATA: 10 | DIAG: 8 | SET: 6
+[LVGL MEM] Total: 61192 B | Free: 34308 B | Largest: 33260 B | Used: 44% | Fragmentation: 4% | Peak used: 28804 B
+[NAV] Event: 32 | DATA -> SET | Samples: 174 | Visits: 7
+[SAMPLE] Time: 177649 ms | ID: 175 | Signal: 70% | History: 60/60 | Page: SET | Update: 244 us
+[SAMPLE] Time: 178652 ms | ID: 176 | Signal: 85% | History: 60/60 | Page: SET | Update: 160 us
+[SAMPLE] Time: 179656 ms | ID: 177 | Signal: 72% | History: 60/60 | Page: SET | Update: 152 us
+[SAMPLE] Time: 180660 ms | ID: 178 | Signal: 80% | History: 60/60 | Page: SET | Update: 148 us
+[SAMPLE] Time: 181665 ms | ID: 179 | Signal: 90% | History: 60/60 | Page: SET | Update: 184 us
+[POWER] Event: 1 | State: OFF | Samples: 179 | History: 60/60
+[STATUS] Flushes: 1237 | Pixels: 5085436 | Last flush: 1362 us | Touch OK: 8125 | Failed: 0 | Invalid: 0 | Heap: 252984 B | Min heap: 223240 B | Largest: 110580 B
+[APP] Page: SET | Power: OFF | Sampling requested: YES | Running: NO | Has sample: NO | Samples: 179 | History: 60/60 | Signal: 90%
+[EVENTS] Navigation: 32 | Power: 1 | Sampling: 0 | Reset: 0
+[VISITS] HOME: 8 | DATA: 10 | DIAG: 8 | SET: 7
+[LVGL MEM] Total: 61192 B | Free: 34292 B | Largest: 33260 B | Used: 44% | Fragmentation: 4% | Peak used: 28804 B
+[NAV] Event: 33 | SET -> HOME | Samples: 179 | Visits: 9
+[STATUS] Flushes: 1250 | Pixels: 5164396 | Last flush: 5510 us | Touch OK: 8356 | Failed: 0 | Invalid: 0 | Heap: 252984 B | Min heap: 223240 B | Largest: 110580 B
+[APP] Page: HOME | Power: OFF | Sampling requested: YES | Running: NO | Has sample: NO | Samples: 179 | History: 60/60 | Signal: 90%
+[EVENTS] Navigation: 33 | Power: 1 | Sampling: 0 | Reset: 0
+[VISITS] HOME: 9 | DATA: 10 | DIAG: 8 | SET: 7
+[LVGL MEM] Total: 61192 B | Free: 34292 B | Largest: 33260 B | Used: 44% | Fragmentation: 4% | Peak used: 28804 B
+[NAV] Event: 34 | HOME -> DATA | Samples: 179 | Visits: 11
+[STATUS] Flushes: 1263 | Pixels: 5243356 | Last flush: 5511 us | Touch OK: 8587 | Failed: 0 | Invalid: 0 | Heap: 252984 B | Min heap: 223240 B | Largest: 110580 B
+[APP] Page: DATA | Power: OFF | Sampling requested: YES | Running: NO | Has sample: NO | Samples: 179 | History: 60/60 | Signal: 90%
+[EVENTS] Navigation: 34 | Power: 1 | Sampling: 0 | Reset: 0
+[VISITS] HOME: 9 | DATA: 11 | DIAG: 8 | SET: 7
+[LVGL MEM] Total: 61192 B | Free: 34292 B | Largest: 33260 B | Used: 44% | Fragmentation: 4% | Peak used: 28804 B
+[STATUS] Flushes: 1263 | Pixels: 5243356 | Last flush: 5511 us | Touch OK: 8824 | Failed: 0 | Invalid: 0 | Heap: 252984 B | Min heap: 223240 B | Largest: 110580 B
+[APP] Page: DATA | Power: OFF | Sampling requested: YES | Running: NO | Has sample: NO | Samples: 179 | History: 60/60 | Signal: 90%
+[EVENTS] Navigation: 34 | Power: 1 | Sampling: 0 | Reset: 0
+[VISITS] HOME: 9 | DATA: 11 | DIAG: 8 | SET: 7
+[LVGL MEM] Total: 61192 B | Free: 34292 B | Largest: 33260 B | Used: 44% | Fragmentation: 4% | Peak used: 28804 B
+[NAV] Event: 35 | DATA -> SET | Samples: 179 | Visits: 8
+[POWER] Event: 2 | State: ON | Samples: 179 | History: 60/60
+[STATUS] Flushes: 1284 | Pixels: 5337516 | Last flush: 1363 us | Touch OK: 9055 | Failed: 0 | Invalid: 0 | Heap: 252984 B | Min heap: 223240 B | Largest: 110580 B
+[APP] Page: SET | Power: ON | Sampling requested: YES | Running: YES | Has sample: NO | Samples: 179 | History: 60/60 | Signal: 90%
+[EVENTS] Navigation: 35 | Power: 2 | Sampling: 0 | Reset: 0
+[VISITS] HOME: 9 | DATA: 11 | DIAG: 8 | SET: 8
+[LVGL MEM] Total: 61192 B | Free: 34308 B | Largest: 33260 B | Used: 44% | Fragmentation: 4% | Peak used: 28804 B
+[SAMPLE] Time: 202609 ms | ID: 180 | Signal: 100% | History: 60/60 | Page: SET | Update: 280 us
+[SAMPLE] Time: 203613 ms | ID: 181 | Signal: 85% | History: 60/60 | Page: SET | Update: 144 us
+[SAMPLE] Time: 204617 ms | ID: 182 | Signal: 60% | History: 60/60 | Page: SET | Update: 156 us
+[SAMPLE] Time: 205620 ms | ID: 183 | Signal: 59% | History: 60/60 | Page: SET | Update: 148 us
+[SAMPLING] Event: 1 | Requested: OFF | Effective: PAUSED | Samples: 183
+[STATUS] Flushes: 1292 | Pixels: 5350244 | Last flush: 1366 us | Touch OK: 9291 | Failed: 0 | Invalid: 0 | Heap: 252984 B | Min heap: 223240 B | Largest: 110580 B
+[APP] Page: SET | Power: ON | Sampling requested: NO | Running: NO | Has sample: YES | Samples: 183 | History: 60/60 | Signal: 59%
+[EVENTS] Navigation: 35 | Power: 2 | Sampling: 1 | Reset: 0
+[VISITS] HOME: 9 | DATA: 11 | DIAG: 8 | SET: 8
+[LVGL MEM] Total: 61192 B | Free: 34308 B | Largest: 33260 B | Used: 44% | Fragmentation: 4% | Peak used: 28804 B
+[STATUS] Flushes: 1292 | Pixels: 5350244 | Last flush: 1366 us | Touch OK: 9528 | Failed: 0 | Invalid: 0 | Heap: 252984 B | Min heap: 223240 B | Largest: 110580 B
+[APP] Page: SET | Power: ON | Sampling requested: NO | Running: NO | Has sample: YES | Samples: 183 | History: 60/60 | Signal: 59%
+[EVENTS] Navigation: 35 | Power: 2 | Sampling: 1 | Reset: 0
+[VISITS] HOME: 9 | DATA: 11 | DIAG: 8 | SET: 8
+[LVGL MEM] Total: 61192 B | Free: 34308 B | Largest: 33260 B | Used: 44% | Fragmentation: 4% | Peak used: 28804 B
+[RESET] Event: 1 | Samples: 0 | History: 0/60 | Running: NO
+[RESET] Event: 2 | Samples: 0 | History: 0/60 | Running: NO
+[STATUS] Flushes: 1302 | Pixels: 5392772 | Last flush: 2867 us | Touch OK: 9763 | Failed: 0 | Invalid: 0 | Heap: 252984 B | Min heap: 223240 B | Largest: 110580 B
+[APP] Page: SET | Power: ON | Sampling requested: NO | Running: NO | Has sample: NO | Samples: 0 | History: 0/60 | Signal: 0%
+[EVENTS] Navigation: 35 | Power: 2 | Sampling: 1 | Reset: 2
+[VISITS] HOME: 9 | DATA: 11 | DIAG: 8 | SET: 8
+[LVGL MEM] Total: 61192 B | Free: 34308 B | Largest: 33260 B | Used: 44% | Fragmentation: 4% | Peak used: 28804 B
+[NAV] Event: 36 | SET -> DATA | Samples: 0 | Visits: 12
+[NAV] Event: 37 | DATA -> SET | Samples: 0 | Visits: 9
+[STATUS] Flushes: 1328 | Pixels: 5550692 | Last flush: 5512 us | Touch OK: 9989 | Failed: 0 | Invalid: 0 | Heap: 252984 B | Min heap: 223240 B | Largest: 110580 B
+[APP] Page: SET | Power: ON | Sampling requested: NO | Running: NO | Has sample: NO | Samples: 0 | History: 0/60 | Signal: 0%
+[EVENTS] Navigation: 37 | Power: 2 | Sampling: 1 | Reset: 2
+[VISITS] HOME: 9 | DATA: 12 | DIAG: 8 | SET: 9
+[LVGL MEM] Total: 61196 B | Free: 34312 B | Largest: 33260 B | Used: 44% | Fragmentation: 4% | Peak used: 28804 B
+[SAMPLING] Event: 2 | Requested: ON | Effective: RUNNING | Samples: 0
+[SAMPLE] Time: 224551 ms | ID: 1 | Signal: 72% | History: 1/60 | Page: SET | Update: 232 us
+[SAMPLE] Time: 225555 ms | ID: 2 | Signal: 80% | History: 2/60 | Page: SET | Update: 160 us
+[NAV] Event: 38 | SET -> DATA | Samples: 2 | Visits: 13
+[SAMPLE] Time: 226558 ms | ID: 3 | Signal: 90% | History: 3/60 | Page: DATA | Update: 2756 us
+[STATUS] Flushes: 1355 | Pixels: 5672004 | Last flush: 2388 us | Touch OK: 10218 | Failed: 0 | Invalid: 0 | Heap: 252984 B | Min heap: 223240 B | Largest: 110580 B
+[APP] Page: DATA | Power: ON | Sampling requested: YES | Running: YES | Has sample: YES | Samples: 3 | History: 3/60 | Signal: 90%
+[EVENTS] Navigation: 38 | Power: 2 | Sampling: 2 | Reset: 2
+[VISITS] HOME: 9 | DATA: 13 | DIAG: 8 | SET: 9
+[LVGL MEM] Total: 61196 B | Free: 34312 B | Largest: 33260 B | Used: 44% | Fragmentation: 4% | Peak used: 28804 B
+[SAMPLE] Time: 227561 ms | ID: 4 | Signal: 100% | History: 4/60 | Page: DATA | Update: 2870 us
+[SAMPLE] Time: 228561 ms | ID: 5 | Signal: 85% | History: 5/60 | Page: DATA | Update: 2706 us
+[SAMPLE] Time: 229561 ms | ID: 6 | Signal: 60% | History: 6/60 | Page: DATA | Update: 2732 us
+[SAMPLE] Time: 230562 ms | ID: 7 | Signal: 59% | History: 7/60 | Page: DATA | Update: 2717 us
+[SAMPLE] Time: 231564 ms | ID: 8 | Signal: 45% | History: 8/60 | Page: DATA | Update: 2702 us
+[STATUS] Flushes: 1385 | Pixels: 5819884 | Last flush: 2106 us | Touch OK: 10446 | Failed: 0 | Invalid: 0 | Heap: 252984 B | Min heap: 223240 B | Largest: 110580 B
+[APP] Page: DATA | Power: ON | Sampling requested: YES | Running: YES | Has sample: YES | Samples: 8 | History: 8/60 | Signal: 45%
+[EVENTS] Navigation: 38 | Power: 2 | Sampling: 2 | Reset: 2
+[VISITS] HOME: 9 | DATA: 13 | DIAG: 8 | SET: 9
+[LVGL MEM] Total: 61196 B | Free: 34312 B | Largest: 33260 B | Used: 44% | Fragmentation: 4% | Peak used: 28804 B
+[SAMPLE] Time: 232568 ms | ID: 9 | Signal: 30% | History: 9/60 | Page: DATA | Update: 2891 us
+[SAMPLE] Time: 233572 ms | ID: 10 | Signal: 29% | History: 10/60 | Page: DATA | Update: 2663 us
+[NAV] Event: 39 | DATA -> HOME | Samples: 10 | Visits: 10
+[SAMPLE] Time: 234574 ms | ID: 11 | Signal: 15% | History: 11/60 | Page: HOME | Update: 2093 us
+[NAV] Event: 40 | HOME -> DATA | Samples: 11 | Visits: 14
+[SAMPLE] Time: 235578 ms | ID: 12 | Signal: 0% | History: 12/60 | Page: DATA | Update: 2742 us
+[NAV] Event: 41 | DATA -> DIAG | Samples: 12 | Visits: 9
+[SAMPLE] Time: 236577 ms | ID: 13 | Signal: 25% | History: 13/60 | Page: DIAG | Update: 244 us
+[STATUS] Flushes: 1453 | Pixels: 6137924 | Last flush: 611 us | Touch OK: 10659 | Failed: 0 | Invalid: 0 | Heap: 252984 B | Min heap: 223240 B | Largest: 110580 B
+[APP] Page: DIAG | Power: ON | Sampling requested: YES | Running: YES | Has sample: YES | Samples: 13 | History: 13/60 | Signal: 25%
+[EVENTS] Navigation: 41 | Power: 2 | Sampling: 2 | Reset: 2
+[VISITS] HOME: 10 | DATA: 14 | DIAG: 9 | SET: 9
+[LVGL MEM] Total: 61196 B | Free: 34312 B | Largest: 33260 B | Used: 44% | Fragmentation: 4% | Peak used: 28804 B
+[SAMPLE] Time: 237577 ms | ID: 14 | Signal: 45% | History: 14/60 | Page: DIAG | Update: 271 us
+[SAMPLE] Time: 238579 ms | ID: 15 | Signal: 70% | History: 15/60 | Page: DIAG | Update: 236 us
+[SAMPLE] Time: 239581 ms | ID: 16 | Signal: 85% | History: 16/60 | Page: DIAG | Update: 224 us
+[SAMPLE] Time: 240582 ms | ID: 17 | Signal: 72% | History: 17/60 | Page: DIAG | Update: 228 us
+[NAV] Event: 42 | DIAG -> SET | Samples: 17 | Visits: 10
+[SAMPLE] Time: 241585 ms | ID: 18 | Signal: 80% | History: 18/60 | Page: SET | Update: 232 us
+[NAV] Event: 43 | SET -> HOME | Samples: 18 | Visits: 11
+[STATUS] Flushes: 1503 | Pixels: 6319628 | Last flush: 5507 us | Touch OK: 10882 | Failed: 0 | Invalid: 0 | Heap: 252984 B | Min heap: 223240 B | Largest: 110580 B
+[APP] Page: HOME | Power: ON | Sampling requested: YES | Running: YES | Has sample: YES | Samples: 18 | History: 18/60 | Signal: 80%
+[EVENTS] Navigation: 43 | Power: 2 | Sampling: 2 | Reset: 2
+[VISITS] HOME: 11 | DATA: 14 | DIAG: 9 | SET: 10
+[LVGL MEM] Total: 61196 B | Free: 34312 B | Largest: 33260 B | Used: 44% | Fragmentation: 4% | Peak used: 28804 B
+[NAV] Event: 44 | HOME -> DATA | Samples: 18 | Visits: 15
+[SAMPLE] Time: 242630 ms | ID: 19 | Signal: 90% | History: 19/60 | Page: DATA | Update: 2610 us
+[NAV] Event: 45 | DATA -> DIAG | Samples: 19 | Visits: 10
+[NAV] Event: 46 | DIAG -> SET | Samples: 19 | Visits: 11
+[SAMPLE] Time: 243628 ms | ID: 20 | Signal: 100% | History: 20/60 | Page: SET | Update: 244 us
+[NAV] Event: 47 | SET -> HOME | Samples: 20 | Visits: 12
+[SAMPLE] Time: 244715 ms | ID: 21 | Signal: 85% | History: 21/60 | Page: HOME | Update: 2006 us
+[NAV] Event: 48 | HOME -> DATA | Samples: 21 | Visits: 16
+[NAV] Event: 49 | DATA -> DIAG | Samples: 21 | Visits: 11
+[SAMPLE] Time: 245716 ms | ID: 22 | Signal: 60% | History: 22/60 | Page: DIAG | Update: 228 us
+[SAMPLE] Time: 246717 ms | ID: 23 | Signal: 59% | History: 23/60 | Page: DIAG | Update: 240 us
+[NAV] Event: 50 | DIAG -> SET | Samples: 23 | Visits: 12
+[STATUS] Flushes: 1617 | Pixels: 6924820 | Last flush: 5514 us | Touch OK: 11078 | Failed: 0 | Invalid: 0 | Heap: 252984 B | Min heap: 223240 B | Largest: 110580 B
+[APP] Page: SET | Power: ON | Sampling requested: YES | Running: YES | Has sample: YES | Samples: 23 | History: 23/60 | Signal: 59%
+[EVENTS] Navigation: 50 | Power: 2 | Sampling: 2 | Reset: 2
+[VISITS] HOME: 12 | DATA: 16 | DIAG: 11 | SET: 12
+[LVGL MEM] Total: 61196 B | Free: 34312 B | Largest: 33260 B | Used: 44% | Fragmentation: 4% | Peak used: 28804 B
+[SAMPLE] Time: 247721 ms | ID: 24 | Signal: 45% | History: 24/60 | Page: SET | Update: 272 us
+[NAV] Event: 51 | SET -> HOME | Samples: 24 | Visits: 13
+[NAV] Event: 52 | HOME -> DATA | Samples: 24 | Visits: 17
+[SAMPLE] Time: 248723 ms | ID: 25 | Signal: 30% | History: 25/60 | Page: DATA | Update: 2764 us
+[NAV] Event: 53 | DATA -> DIAG | Samples: 25 | Visits: 12
+[SAMPLE] Time: 249723 ms | ID: 26 | Signal: 29% | History: 26/60 | Page: DIAG | Update: 260 us
+[SAMPLE] Time: 250725 ms | ID: 27 | Signal: 15% | History: 27/60 | Page: DIAG | Update: 240 us
+[SAMPLE] Time: 251728 ms | ID: 28 | Signal: 0% | History: 28/60 | Page: DIAG | Update: 236 us
+[NAV] Event: 54 | DIAG -> SET | Samples: 28 | Visits: 13
+[STATUS] Flushes: 1686 | Pixels: 7282018 | Last flush: 5516 us | Touch OK: 11289 | Failed: 0 | Invalid: 0 | Heap: 252984 B | Min heap: 223240 B | Largest: 110580 B
+[APP] Page: SET | Power: ON | Sampling requested: YES | Running: YES | Has sample: YES | Samples: 28 | History: 28/60 | Signal: 0%
+[EVENTS] Navigation: 54 | Power: 2 | Sampling: 2 | Reset: 2
+[VISITS] HOME: 13 | DATA: 17 | DIAG: 12 | SET: 13
+[LVGL MEM] Total: 61196 B | Free: 34312 B | Largest: 33260 B | Used: 44% | Fragmentation: 4% | Peak used: 28804 B
+[SAMPLE] Time: 252729 ms | ID: 29 | Signal: 25% | History: 29/60 | Page: SET | Update: 272 us
+[NAV] Event: 55 | SET -> HOME | Samples: 29 | Visits: 14
+[NAV] Event: 56 | HOME -> DATA | Samples: 29 | Visits: 18
+[SAMPLE] Time: 253732 ms | ID: 30 | Signal: 45% | History: 30/60 | Page: DATA | Update: 2784 us
+[NAV] Event: 57 | DATA -> DIAG | Samples: 30 | Visits: 13
+[SAMPLE] Time: 254731 ms | ID: 31 | Signal: 70% | History: 31/60 | Page: DIAG | Update: 252 us
+[NAV] Event: 58 | DIAG -> SET | Samples: 31 | Visits: 14
+[SAMPLE] Time: 255731 ms | ID: 32 | Signal: 85% | History: 32/60 | Page: SET | Update: 244 us
+[NAV] Event: 59 | SET -> HOME | Samples: 32 | Visits: 15
+[NAV] Event: 60 | HOME -> DATA | Samples: 32 | Visits: 19
+[SAMPLE] Time: 256734 ms | ID: 33 | Signal: 72% | History: 33/60 | Page: DATA | Update: 2828 us
+[NAV] Event: 61 | DATA -> DIAG | Samples: 33 | Visits: 14
+[STATUS] Flushes: 1795 | Pixels: 7900322 | Last flush: 5509 us | Touch OK: 11480 | Failed: 0 | Invalid: 0 | Heap: 252984 B | Min heap: 223240 B | Largest: 110580 B
+[APP] Page: DIAG | Power: ON | Sampling requested: YES | Running: YES | Has sample: YES | Samples: 33 | History: 33/60 | Signal: 72%
+[EVENTS] Navigation: 61 | Power: 2 | Sampling: 2 | Reset: 2
+[VISITS] HOME: 15 | DATA: 19 | DIAG: 14 | SET: 14
+[LVGL MEM] Total: 61196 B | Free: 34312 B | Largest: 33260 B | Used: 44% | Fragmentation: 4% | Peak used: 28804 B
+[SAMPLE] Time: 257732 ms | ID: 34 | Signal: 80% | History: 34/60 | Page: DIAG | Update: 259 us
+[SAMPLE] Time: 258735 ms | ID: 35 | Signal: 90% | History: 35/60 | Page: DIAG | Update: 232 us
+[SAMPLE] Time: 259739 ms | ID: 36 | Signal: 100% | History: 36/60 | Page: DIAG | Update: 248 us
+[NAV] Event: 62 | DIAG -> SET | Samples: 36 | Visits: 15
+[SAMPLE] Time: 260741 ms | ID: 37 | Signal: 85% | History: 37/60 | Page: SET | Update: 240 us
+[SAMPLE] Time: 261744 ms | ID: 38 | Signal: 60% | History: 38/60 | Page: SET | Update: 164 us
+[STATUS] Flushes: 1826 | Pixels: 7997090 | Last flush: 5515 us | Touch OK: 11709 | Failed: 0 | Invalid: 0 | Heap: 252984 B | Min heap: 223240 B | Largest: 110580 B
+[APP] Page: SET | Power: ON | Sampling requested: YES | Running: YES | Has sample: YES | Samples: 38 | History: 38/60 | Signal: 60%
+[EVENTS] Navigation: 62 | Power: 2 | Sampling: 2 | Reset: 2
+[VISITS] HOME: 15 | DATA: 19 | DIAG: 14 | SET: 15
+[LVGL MEM] Total: 61196 B | Free: 34312 B | Largest: 33260 B | Used: 44% | Fragmentation: 4% | Peak used: 28804 B
+[SAMPLE] Time: 262746 ms | ID: 39 | Signal: 59% | History: 39/60 | Page: SET | Update: 192 us
+[NAV] Event: 63 | SET -> HOME | Samples: 39 | Visits: 16
+[SAMPLE] Time: 263870 ms | ID: 40 | Signal: 45% | History: 40/60 | Page: HOME | Update: 1949 us
+[SAMPLE] Time: 264873 ms | ID: 41 | Signal: 30% | History: 41/60 | Page: HOME | Update: 2045 us
+[SAMPLE] Time: 265877 ms | ID: 42 | Signal: 29% | History: 42/60 | Page: HOME | Update: 2050 us
+[SAMPLE] Time: 266880 ms | ID: 43 | Signal: 15% | History: 43/60 | Page: HOME | Update: 2050 us
+[STATUS] Flushes: 1859 | Pixels: 8118002 | Last flush: 4235 us | Touch OK: 11937 | Failed: 0 | Invalid: 0 | Heap: 252984 B | Min heap: 223240 B | Largest: 110580 B
+[APP] Page: HOME | Power: ON | Sampling requested: YES | Running: YES | Has sample: YES | Samples: 43 | History: 43/60 | Signal: 15%
+[EVENTS] Navigation: 63 | Power: 2 | Sampling: 2 | Reset: 2
+[VISITS] HOME: 16 | DATA: 19 | DIAG: 14 | SET: 15
+[LVGL MEM] Total: 61196 B | Free: 34312 B | Largest: 33260 B | Used: 44% | Fragmentation: 4% | Peak used: 28804 B
+[SAMPLE] Time: 267882 ms | ID: 44 | Signal: 0% | History: 44/60 | Page: HOME | Update: 2235 us
+[SAMPLE] Time: 268885 ms | ID: 45 | Signal: 25% | History: 45/60 | Page: HOME | Update: 2077 us
+[SAMPLE] Time: 269889 ms | ID: 46 | Signal: 45% | History: 46/60 | Page: HOME | Update: 2070 us

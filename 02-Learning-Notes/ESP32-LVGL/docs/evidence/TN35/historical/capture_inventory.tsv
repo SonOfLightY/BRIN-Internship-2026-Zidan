@@ -1,0 +1,4 @@
+experiment	published_extract	input_filename	input_sha256	records	selection
+15	historical/EXP15_structured_extract.txt	Teks yang ditempel (1)(20261229-042618).txt	758149a89690f3249bd070c9f48e3c28ede960d912b47f48bad5c8f0be6a37c1	547	structured lines only; terminal context omitted
+16	historical/EXP16_structured_extract.txt	Teks yang ditempel (1)(20261229-062557).txt	fe2d24806c4c6c20f19db8a1ab2fc5b6221cf245eccc2276cc15090418246727	342	structured lines only; terminal context omitted
+17	historical/EXP17_structured_extract.txt	Teks yang ditempel (1)(20261229-064800).txt	a526b133175fcfda04b7cf5e3ad47779867c9831e216c8ebc80ab9e1de59f786	544	structured lines only; terminal context omitted

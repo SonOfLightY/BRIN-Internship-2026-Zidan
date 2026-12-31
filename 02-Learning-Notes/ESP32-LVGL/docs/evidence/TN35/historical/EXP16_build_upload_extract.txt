@@ -1,0 +1,35 @@
+RAM:   [===       ]  31.8% (used 104076 bytes from 327680 bytes)
+Flash: [=====     ]  47.3% (used 619433 bytes from 1310720 bytes)
+============================= [SUCCESS] Took 309.12 seconds =============================
+RAM:   [===       ]  31.8% (used 104076 bytes from 327680 bytes)
+Flash: [=====     ]  47.3% (used 619433 bytes from 1310720 bytes)
+Compressed 23584 bytes to 15191...
+Wrote 23584 bytes (15191 compressed) at 0x00001000 in 1.6 seconds (117.6 kbit/s).
+Hash of data verified.
+Compressed 3072 bytes to 146...
+Wrote 3072 bytes (146 compressed) at 0x00008000 in 0.1 seconds (403.0 kbit/s).
+Hash of data verified.
+Compressed 8192 bytes to 47...
+Wrote 8192 bytes (47 compressed) at 0x0000e000 in 0.1 seconds (976.7 kbit/s).
+Hash of data verified.
+Compressed 626128 bytes to 387515...
+Wrote 626128 bytes (387515 compressed) at 0x00010000 in 35.2 seconds (142.3 kbit/s).
+Hash of data verified.
+============================= [SUCCESS] Took 62.27 seconds =============================
+Heap before initialization: 255428 B
+[PASS] TFT initialization
+[PASS] I2C initialization
+[PASS] LVGL initialized
+[PASS] Display registered: 320 x 240
+[PASS] Touch input registered
+[PASS] Hardware module ready
+[PASS] HOME screen created
+[PASS] DATA screen created
+[PASS] DIAG screen created
+[PASS] SET screen created
+[PASS] Four screens initialized
+[PASS] UI module ready
+[PASS] Telemetry timer: 1000 ms
+[PASS] Application module ready
+[PASS] Diagnostics timer: 1000 ms
+Heap after initialization: 252984 B

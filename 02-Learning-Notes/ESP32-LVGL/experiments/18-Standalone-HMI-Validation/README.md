@@ -51,3 +51,35 @@ Validation status: ACCEPTED WITH DOCUMENTED DEVIATION
 ## Release Baseline
 
 Standalone HMI v1.0.0
+
+
+<!-- TN36-EVIDENCE-START -->
+[Indonesia](README.md) | [English](README.en.md) | [Project index](../../README.md)
+
+Validasi standalone menggunakan baseline Experiment 17 tanpa perubahan 10 file firmware/config. Banner tetap Experiment 17. Capture historis memiliki gap 430 ID dan HOME endurance kurang dari target; diterima dengan deviasi terdokumentasi.
+
+Seluruh status jaringan dan sinyal merupakan simulasi, bukan hasil pengukuran modem fisik.
+
+## Source / Evidence
+
+- [`platformio.ini`](platformio.ini)
+- [`scripts/lvgl_xtensa_fix.py`](scripts/lvgl_xtensa_fix.py)
+- [`src/app.cpp`](src/app.cpp)
+- [`src/app.hpp`](src/app.hpp)
+- [`src/config.hpp`](src/config.hpp)
+- [`src/hardware.cpp`](src/hardware.cpp)
+- [`src/hardware.hpp`](src/hardware.hpp)
+- [`src/main.cpp`](src/main.cpp)
+- [`src/ui.cpp`](src/ui.cpp)
+- [`src/ui.hpp`](src/ui.hpp)
+- [TN36 engineering evidence](../../docs/evidence/TN36/README.md)
+- [Image provenance](../../docs/TN35_TN36_IMAGE_PROVENANCE.tsv)
+- [Baseline SHA-256 manifest](SOURCE_SHA256.txt)
+
+## Shared visual evidence
+
+[Shared gallery — exact run unknown](../../shared-evidence/cellular-gateway-hmi/README.md)
+
+[![Simulated ONLINE](../../shared-evidence/cellular-gateway-hmi/images/05-online-47.jpg)](../../shared-evidence/cellular-gateway-hmi/README.md)
+
+<!-- TN36-EVIDENCE-END -->
